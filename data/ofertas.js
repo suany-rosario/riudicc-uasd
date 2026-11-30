@@ -4,7 +4,7 @@
      una persona del equipo revisa y aprueba el cambio (ver agente/INSTRUCCIONES.md).
    - Formato: lo que va entre "window.OFERTAS=" y el ";" final es JSON válido.
    - Las convocatorias vencidas se ocultan solas; se pueden borrar de vez en cuando.
-   Última revisión: 2026-11-23. */
+   Última revisión: 2026-11-30. */
 window.OFERTAS=[
  {
   "id": "erasmus-mundus-maestrias-2027",
@@ -644,6 +644,46 @@ window.OFERTAS=[
   "descripcion": "Curso intensivo de japonés de seis meses (de octubre de 2027 a marzo de 2028) en Osaka. Para docentes e investigadores universitarios, investigadores de organismos públicos, bibliotecarios, conservadores de museos y estudiantes de maestría o doctorado con tesis sobre Japón. Pide japonés nivel N4 o superior (JLPT) y nacionalidad de un país con relaciones diplomáticas con Japón (incluye a República Dominicana). Se da prioridad a menores de 39 años. Se postula en línea en apply.jpf.go.jp. Cierre: 1 de diciembre de 2026 a las 13:00, hora de Japón (medianoche del 30 de noviembre al 1 de diciembre en RD).",
   "enlace": "https://www.jpf.go.jp/e/program/dl/japanese/pdf/KC-G2027_e.pdf",
   "contacto": "jpf-kansai@jpf.go.jp",
+  "apoyos_inclusion": false
+ },
+ {
+  "id": "erasmusmundus-glocal-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "titulo": "Becas Erasmus Mundus del máster GLOCAL – Global Markets, Local Creativities (ingreso 2027)",
+  "entidad": "Consorcio GLOCAL (Universidad de Glasgow, coordinadora) – Erasmus Mundus",
+  "tipo": "Beca",
+  "pais": "Reino Unido, Países Bajos, España, Suecia, Alemania, Japón y Colombia (según la ruta)",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Historia económica, economía y estudios culturales y de la creatividad",
+  "fecha_limite": "2027-01-14",
+  "plazas": "",
+  "cubre": "Matrícula completa, seguro médico, manutención mensual (1,400 € al mes durante 2 años, o 1,275 € al mes más 3 pagos de 1,000 € para viaje e instalación)",
+  "descripcion": "Máster conjunto de 2 años (Uppsala, Kyoto, Erasmus Rotterdam, Glasgow, Barcelona, Göttingen y Los Andes). Cierre de la beca: 14 de enero de 2027 a las 13:00 hora del Reino Unido; todos los documentos deben estar entregados antes. Requisito previo: tener oferta de admisión (condicional o incondicional) de la Universidad de Glasgow y no haber recibido antes una beca Erasmus Mundus. Abierta a estudiantes de cualquier región del mundo (máximo 6 becas por nacionalidad en cuatro ediciones). Resultados en abril de 2027. Ver 'How to Apply' en el sitio del programa.",
+  "enlace": "https://globallocal-erasmusmundus.eu/erasmus-mundus-scholarship/",
+  "contacto": "",
+  "apoyos_inclusion": false
+ },
+ {
+  "id": "erasmusmundus-densys-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "titulo": "Erasmus Mundus Joint Master DENSYS 2.0 – Decentralised Smart Energy Systems (cohorte 2027-2029)",
+  "entidad": "Consorcio DENSYS (Université de Lorraine, coordinadora; KTH, Politecnico di Torino, Universitat Politècnica de Catalunya) – Erasmus Mundus",
+  "tipo": "Beca",
+  "pais": "Francia, Suecia, Italia y España (según la ruta)",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Energía, sistemas energéticos inteligentes, ingeniería",
+  "fecha_limite": "2027-01-27",
+  "plazas": "",
+  "cubre": "Beca Erasmus Mundus: costos de participación (matrícula y seguro médico y de accidentes) y 1,400 € al mes durante los 2 años del máster. También hay becas parciales de reducción de costos.",
+  "descripcion": "Máster conjunto de 2 años en sistemas energéticos descentralizados e inteligentes. La campaña 2027-2029 abrió el 12 de octubre de 2026 y cierra el 27 de enero de 2027 a las 18:00 hora de París. Abierto a postulantes de todo el mundo (América Latina figura entre las regiones prioritarias); no puede recibir la beca quien ya haya tenido una beca Erasmus Mundus. Se postula en la plataforma del programa (densys-app.univ-lorraine.fr). Nota: la página 'Application' del sitio aún muestra el calendario del ciclo anterior; la fecha 2027 aparece en la página principal.",
+  "enlace": "https://densys.univ-lorraine.fr/",
+  "contacto": "",
   "apoyos_inclusion": false
  }
 ];
