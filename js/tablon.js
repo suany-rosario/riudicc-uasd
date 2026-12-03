@@ -12,7 +12,6 @@
   const hoy=new Date(); const hoyISO=`${hoy.getFullYear()}-${String(hoy.getMonth()+1).padStart(2,"0")}-${String(hoy.getDate()).padStart(2,"0")}`;
   const fecha=s=>{ if(!/^\d{4}-\d{2}-\d{2}$/.test(s||"")) return ""; const [y,m,d]=s.split("-").map(Number); return `${d} ${MESES[m-1]} ${y}`; };
   const dias=s=>Math.round((Date.parse(s+"T12:00:00")-Date.parse(hoyISO+"T12:00:00"))/864e5);
-  const store={get(k){try{return JSON.parse(localStorage.getItem(k)||"null");}catch(e){return null;}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
   document.querySelectorAll("[data-correo]").forEach(n=>{ if(!S.correo) return; n.textContent=S.correo; if(n.tagName==="A") n.href="mailto:"+S.correo; });
 
   let ofertas=(window.OFERTAS||[]).slice(), fuente="copia";
@@ -55,11 +54,14 @@
     if(o.descripcion){ const d=el("details","t-desc"); d.append(el("summary",null,"Requisitos y detalles"), el("p",null,o.descripcion)); if(o.area) d.append(el("p","t-meta","Área: "+o.area)); if(o.contacto) d.append(el("p","t-meta","Contacto: "+o.contacto)); c.append(d); }
     const acts=el("div","t-acts2");
     if(/^https?:\/\//.test(o.enlace||"")){ const a=el("a","btn primary","Ver convocatoria oficial ↗"); a.href=o.enlace; a.target="_blank"; a.rel="noopener noreferrer"; acts.append(a); }
-    const yaK="riudicc-interes-"+o.id, ya=!!store.get(yaK);
-    const b=el("button","btn",ya?"Interés registrado":"Me interesa"); b.type="button"; b.disabled=ya||vencida;
-    b.addEventListener("click",()=>{ store.set(yaK,1); b.textContent="Interés registrado"; b.disabled=true; if(EP) fetch(EP,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify({accion:"interes",id:o.id})}).catch(()=>{}); });
-    acts.append(b);
-    if(o.interesados) acts.append(el("span","t-meta",`${o.interesados} ${o.interesados===1?"persona interesada":"personas interesadas"}`));
+    // «Pedir información»: abre un correo al micro-observatorio con el asunto ya escrito.
+    if(S.correo && !vencida){
+      const asunto="Información sobre: "+o.titulo;
+      const cuerpo=`Hola. Me interesa esta convocatoria y quisiera más información:\n${o.titulo}${o.entidad?" ("+o.entidad+")":""}\n${o.enlace||""}\n\nNombre:\nSoy (estudiante, docente, personal…):\nFacultad o institución:\nMi pregunta:\n`;
+      const b=el("a","btn","Pedir información"); b.href=`mailto:${S.correo}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
+      b.title="Escriba al micro-observatorio y le ayudamos con esta convocatoria";
+      acts.append(b);
+    }
     c.append(acts);
     return c;
   }

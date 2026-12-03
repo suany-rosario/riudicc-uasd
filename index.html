@@ -26,8 +26,9 @@
     <a class="brand brand-txt" href="#inicio" aria-label="RIUDICC · UASD, inicio"><b>RIUDICC</b><span>UASD</span></a>
     <nav class="nav" aria-label="Secciones">
       <a href="#riudicc">Qué es RIUDICC</a>
-      <a href="#convocatorias">Convocatorias</a>
+      <a href="tablon.html">Convocatorias</a>
       <a href="#participa">Participa</a>
+      <a href="#contacto">Contacto</a>
       <a href="#observatorio" class="cta">Observatorio</a>
     </nav>
   </div>
@@ -42,7 +43,7 @@
         <p class="lede">Portal del micro-observatorio de movilidad de la UASD en la Red Internacional de Universidades para el Desarrollo Inclusivo y el Intercambio Científico y Cultural (RIUDICC), proyecto Erasmus+ 2025–2026 (convocatoria 2024).</p>
         <div class="acts">
           <a class="btn primary" href="#observatorio">Ver el observatorio</a>
-          <a class="btn" href="#convocatorias">Becas y convocatorias</a>
+          <a class="btn" href="tablon.html">Becas y convocatorias</a>
         </div>
       </div>
       <div class="stats" aria-label="La red en cifras">
@@ -97,7 +98,7 @@
         <p>El agente del micro-observatorio revisa cada semana las fuentes oficiales; cada convocatoria se verifica antes de publicarse.</p></div>
       <div class="convgrid">
         <div><div id="convs"></div>
-          <div class="callout"><h3>Tablón de movilidad RIUDICC</h3><p>Intercambios, cursos cortos, estancias y becas que publican las universidades de la red, revisados por el micro-observatorio UASD.</p><a class="more" id="tablonLink" href="#" target="_blank" rel="noopener noreferrer">Abrir el tablón ↗</a></div>
+          <div class="callout"><h3>Todas las convocatorias y becas</h3><p>Becas e intercambios de todo el mundo abiertos a la República Dominicana (Europa, Estados Unidos, Canadá, Japón y más) y las ofertas de las universidades de la red, con buscador y filtros.</p><a class="more" id="tablonLink" href="tablon.html" target="_blank" rel="noopener noreferrer">Abrir el tablón ↗</a></div>
         </div>
         <div><h3 class="sub-h" style="margin-top:0">Organismos de becas por país</h3><ul class="orgs" id="organismos"></ul></div>
       </div>
@@ -110,7 +111,7 @@
       <div class="participa">
         <div class="paso"><h3>Registra tu movilidad</h3><p>Docentes, investigadores, personal y estudiantes: si viajaste o participaste en una actividad con otra institución desde 2023, regístralo en dos minutos.</p><a class="btn primary" id="formLink" href="#">Abrir el formulario</a></div>
         <div class="paso"><h3>Publica una oferta</h3><p>Universidades de la red: publiquen plazas, cursos, estancias o becas en el tablón de movilidad RIUDICC.</p><a class="btn" href="tablon.html#proponer">Proponer una oferta</a></div>
-        <div class="paso"><h3>Escribe al micro-observatorio</h3><p>Para compartir registros de tu facultad o proponer una convocatoria para el portal.</p><span class="mono" style="font:500 14px var(--f-mono)" data-correo></span></div>
+        <div class="paso"><h3>Escribe al micro-observatorio</h3><p>Para pedir información sobre una beca, compartir registros de tu facultad o enviarnos sugerencias.</p><a class="btn" href="#contacto">Ir a contacto</a></div>
       </div>
     </div>
   </section>
@@ -239,6 +240,39 @@
       <p class="sub" id="microFuente"></p>
     </div>
   </section>
+  <section class="band" id="contacto">
+    <div class="wrap">
+      <div class="shead"><span class="eyebrow">Contacto</span><h2>Escríbenos: becas, dudas y sugerencias</h2>
+        <p>¿Te interesa una beca y quieres orientación? ¿Tienes una idea para mejorar el portal? Cuéntanos y te respondemos por correo.</p></div>
+      <div class="contacto">
+        <form id="cForm" class="c-form" novalidate>
+          <label>Motivo
+            <select id="cMotivo">
+              <option>Información sobre una beca o convocatoria</option>
+              <option>Sugerencia para mejorar el portal</option>
+              <option>Otra consulta</option>
+            </select></label>
+          <label id="cBecaL"><span>¿Qué beca o convocatoria te interesa? <span class="opc">(opcional)</span></span>
+            <input id="cBeca" type="text" autocomplete="off" placeholder="Por ejemplo: Erasmus Mundus, Fulbright…"></label>
+          <div class="c-dos">
+            <label>Nombre <input id="cNombre" type="text" autocomplete="name"></label>
+            <label>Soy
+              <select id="cPerfil"><option value="">Elige una opción</option><option>Estudiante de grado</option><option>Estudiante de posgrado</option><option>Docente o investigador/a</option><option>Personal administrativo</option><option>Otra persona o institución</option></select></label>
+          </div>
+          <label>Mensaje <textarea id="cMensaje" rows="5" required placeholder="Escribe aquí tu pregunta o sugerencia"></textarea></label>
+          <p class="c-err" id="cErr" aria-live="polite"></p>
+          <button class="btn primary" type="submit">Escribir el correo</button>
+          <p class="c-nota">Se abrirá tu programa de correo con el mensaje listo para enviar. Si no se abre, escríbenos directamente a <a data-correo></a>.</p>
+        </form>
+        <aside class="c-lado">
+          <h3>Correo del micro-observatorio</h3>
+          <p><a class="c-mail" data-correo></a></p>
+          <button class="btn" type="button" id="cCopiar">Copiar el correo</button>
+          <p class="c-nota">Respondemos desde la UASD, en nombre del micro-observatorio de movilidad de la red RIUDICC.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
 </main>
 
 <footer class="site">
@@ -268,6 +302,7 @@
 <script src="data/ofertas.js"></script>
 <script src="data/panorama.js"></script>
 <script src="js/portal.js"></script>
+<script src="js/contacto.js"></script>
 <script src="data/movilidad-publica.js"></script>
 <script src="data/mundo.js"></script>
 <script src="js/observatorio.js"></script>

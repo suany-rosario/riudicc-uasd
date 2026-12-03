@@ -51,3 +51,22 @@
 /* Pie institucional */
 footer.site{background:var(--navy)!important;border-top:4px solid #17499E;border-image:none!important}
 .callout{background:var(--accent-soft)!important;border-left-color:var(--accent)!important}
+
+/* ---------- Contacto (index.html#contacto) ---------- */
+.contacto{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:18px;align-items:start}
+@media (max-width:760px){.contacto{grid-template-columns:1fr}}
+.c-form,.c-lado{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:14px}
+.c-form label{display:grid;gap:6px;font-weight:600;font-size:14.5px}
+.c-form .opc{font-weight:400;color:var(--faint)}
+.c-form input,.c-form select,.c-form textarea{font:inherit;font-weight:400;font-size:15px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;width:100%}
+.c-form textarea{resize:vertical;min-height:120px}
+.c-form input:focus,.c-form select:focus,.c-form textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+.c-dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.c-form .btn{justify-self:start}
+.c-err{margin:0;color:#B3261E;font-size:14px;min-height:0}
+.c-err:empty{display:none}
+.c-nota{margin:0;font-size:13.5px;color:var(--muted)}
+.c-lado h3{font:700 17px var(--f-display);margin:0}
+.c-lado p{margin:0}
+.c-mail{font:500 15px var(--f-mono);overflow-wrap:anywhere}
+.c-lado .btn{justify-self:start}

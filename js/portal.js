@@ -57,7 +57,7 @@
   if(abiertas.length>5){ const m=link(`Ver las ${abiertas.length} convocatorias abiertas →`,S.tablonMovilidad||"tablon.html","more"); m.style.display="inline-block"; m.style.marginTop="12px"; C.append(m); }
   const Og=$("organismos");
   (window.ORGANISMOS_BECAS||[]).forEach(o=>{const li=el("li"); li.append(el("span","org-p",o.pais+": "), link(o.nombre,o.enlace)); Og.append(li);});
-  const T=$("tablonLink"); if(T && S.tablonMovilidad){ T.href=S.tablonMovilidad; if(!externo(S.tablonMovilidad)){ T.removeAttribute("target"); T.removeAttribute("rel"); T.textContent="Abrir el tablón →"; } }
+  const T=$("tablonLink"); if(T && S.tablonMovilidad){ T.href=S.tablonMovilidad; if(!externo(S.tablonMovilidad)){ T.removeAttribute("target"); T.removeAttribute("rel"); T.textContent="Ver todas las convocatorias →"; } }
 
   // Participa
   const Fm=$("formLink");
