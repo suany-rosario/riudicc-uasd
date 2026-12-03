@@ -10,7 +10,7 @@ window.SITIO = {
   actualizado: "2026-10-31",
   formularioMovilidad: "formulario.html",   // página del formulario de registro de movilidad
   formularioEndpoint: "",   // URL de la aplicación web de Google Apps Script que guarda el formulario. Vacío = vista previa, no guarda
-  tablonMovilidad: "tablon.html",           // página pública de convocatorias y becas (tablón)
+  tablonMovilidad: "tablon.html",           // página pública de convocatorias (tablón)
   tablonEndpoint: ""        // URL de la aplicación web del tablón (hoja de Google). Vacío = usa data/ofertas.js
 };
 
@@ -24,8 +24,8 @@ window.DESTACADOS = [
   { etiqueta: "Datos", titulo: "La UASD tiene 190,326 estudiantes de grado",
     texto: "Matrícula de grado y técnico superior en 2025; el 72 % son mujeres. Ciencias de la Educación, Ciencias de la Salud y Humanidades son las facultades con más estudiantes.",
     enlace: "#cifras" },
-  { etiqueta: "Becas", titulo: "Convocatorias y becas abiertas a la República Dominicana",
-    texto: "Becas, intercambios y estancias en Europa, Estados Unidos, Canadá, Japón y otros países, más las ofertas de la red RIUDICC. Cada convocatoria se verifica en su fuente oficial.",
+  { etiqueta: "Becas", titulo: "Becas para estudiantes de la República Dominicana",
+    texto: "Becas, intercambios, estancias y cursos a los que pueden acceder estudiantes de la República Dominicana. Cada convocatoria se verifica en su fuente oficial.",
     enlace: "tablon.html" }
 ];
 

@@ -70,3 +70,10 @@ footer.site{background:var(--navy)!important;border-top:4px solid #17499E;border
 .c-lado p{margin:0}
 .c-mail{font:500 15px var(--f-mono);overflow-wrap:anywhere}
 .c-lado .btn{justify-self:start}
+
+/* Menú en el móvil: todas las secciones a la vista, en dos líneas si hace falta */
+@media (max-width:600px){
+  .nav{flex-wrap:wrap;overflow:visible;gap:4px}
+  .nav a{font-size:13.5px;padding:6px 10px}
+  .nav a.cta{margin-left:0}
+}
