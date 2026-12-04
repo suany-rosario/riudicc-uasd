@@ -4,7 +4,7 @@
      una persona del equipo revisa y aprueba el cambio (ver agente/INSTRUCCIONES.md).
    - Formato: lo que va entre "window.OFERTAS=" y el ";" final es JSON válido.
    - Las convocatorias vencidas se ocultan solas; se pueden borrar de vez en cuando.
-   Última revisión: 2026-11-23. */
+   Última revisión: 2026-12-04. */
 window.OFERTAS=[
  {
   "id": "erasmus-mundus-maestrias-2027",
@@ -645,5 +645,25 @@ window.OFERTAS=[
   "enlace": "https://www.jpf.go.jp/e/program/dl/japanese/pdf/KC-G2027_e.pdf",
   "contacto": "jpf-kansai@jpf.go.jp",
   "apoyos_inclusion": false
+ },
+ {
+  "id": "lacaixa-inphinit-incoming-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "manual",
+  "titulo": "Becas de doctorado INPhINIT Incoming 2027 – Fundación \"la Caixa\" (España y Portugal)",
+  "entidad": "Fundación \"la Caixa\"",
+  "tipo": "Beca",
+  "pais": "España y Portugal",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Tecnología, ingeniería, física, química, matemáticas y ciencias de la vida y la salud",
+  "fecha_limite": "2027-01-12",
+  "plazas": "30",
+  "cubre": "Contrato de trabajo de hasta 4 años: 35,800 € al año en costes laborales (salario bruto mínimo de 25,000 € más la seguridad social), 3,500 € al año para gastos de investigación y la matrícula del doctorado.",
+  "descripcion": "Abierta a cualquier nacionalidad, incluida República Dominicana. Para quienes no hayan empezado un doctorado y no hayan vivido, trabajado ni estudiado más de 12 meses en España o Portugal en los últimos 3 años. Se hace el doctorado en un centro de excelencia (Severo Ochoa, María de Maeztu o institutos de investigación sanitaria acreditados). Hay que acreditar el inglés con uno de los certificados que indican las bases. Cierra el 12 de enero de 2027 a las 14:00, hora peninsular de España (9:00 en RD); el certificado de inglés se puede subir hasta el 22 de enero.",
+  "enlace": "https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call",
+  "contacto": "",
+  "apoyos_inclusion": true
  }
 ];
