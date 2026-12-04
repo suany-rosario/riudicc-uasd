@@ -665,5 +665,25 @@ window.OFERTAS=[
   "enlace": "https://lacaixafoundation.org/en/doctoral-inphinit-fellowships-incoming-call",
   "contacto": "",
   "apoyos_inclusion": true
+ },
+ {
+  "id": "embajada-eeuu-global-ugrad-2027-2028",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "manual",
+  "titulo": "Global UGRAD 2027-2028: un semestre de intercambio en una universidad de Estados Unidos",
+  "entidad": "Departamento de Estado de EE. UU. y Embajada de EE. UU. en República Dominicana (administra World Learning)",
+  "tipo": "Intercambio semestral",
+  "pais": "Estados Unidos",
+  "nivel": "Grado",
+  "modalidad": "Presencial",
+  "area": "Todas",
+  "fecha_limite": "2027-01-11",
+  "plazas": "",
+  "cubre": "Beca de un semestre de estudios a tiempo completo, sin título, en una universidad estadounidense, financiada por el Departamento de Estado. La página de la Embajada detalla la cobertura.",
+  "descripcion": "Para estudiantes universitarios de grado. Programa de un semestre (otoño 2027 o primavera 2028) que combina estudios, servicio comunitario y desarrollo profesional. Se postula en línea en globalugrad.org; cierra el 11 de enero de 2027 a las 23:59, hora del este de EE. UU. (00:59 del 12 de enero en RD). Revisar en la página de la Embajada los requisitos para República Dominicana (edad, año de estudios, índice e inglés).",
+  "enlace": "https://do.usembassy.gov/es/programa-global-de-intercambio-para-estudiantes-universitarios-global-ugrad/",
+  "contacto": "",
+  "apoyos_inclusion": false
  }
 ];

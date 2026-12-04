@@ -80,6 +80,16 @@ python3 agente/validar_ofertas.py
 - MESCyT · becas internacionales — https://mescyt.gob.do
 - UASD · Dirección de Becas — https://uasd.edu.do/cooperacion-internacional/direccion-becas/
 
+**Embajadas en República Dominicana** (secciones de becas e intercambios; muchas convocatorias solo se anuncian ahí)
+- Embajada de EE. UU. (Global UGRAD, Fulbright, Humphrey, programas de liderazgo) — https://do.usembassy.gov/es/
+- Embajada de España / Oficina Técnica de Cooperación (AECID) — https://www.exteriores.gob.es/Embajadas/santodomingo/
+- Embajada de Francia (Campus France, Eiffel) — https://do.ambafrance.org
+- Embajada de Alemania (DAAD) — https://santo-domingo.diplo.de
+- Embajada de Japón (MEXT) — https://www.do.emb-japan.go.jp
+- Embajada de Corea (GKS) — https://overseas.mofa.go.kr/do-es/
+- Embajada británica (Chevening) — https://www.gov.uk/world/dominican-republic
+- Embajada de México (AMEXCID), de Taiwán (ICDF), de Canadá (ELAP) y otras con programas de becas
+
 **Unión Europea y España**
 - Erasmus Mundus (catálogo de maestrías) — https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en
 - Fundación Carolina — https://www.fundacioncarolina.es
