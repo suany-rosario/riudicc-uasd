@@ -18,9 +18,6 @@ window.SITIO = {
    La primera tarjeta se genera sola con la próxima convocatoria que cierra (de data/ofertas.js).
    Aquí van las demás. */
 window.DESTACADOS = [
-  { etiqueta: "Participa", titulo: "Registro de movilidad UASD 2023–2026",
-    texto: "¿Viajaste a un congreso, hiciste una estancia o recibiste visitantes? Regístralo en dos minutos y ayuda a construir el primer mapa de movilidad de la UASD.",
-    enlace: "#participa" },
   { etiqueta: "Datos", titulo: "La UASD tiene 190,326 estudiantes de grado",
     texto: "Matrícula de grado y técnico superior en 2025; el 72 % son mujeres. Ciencias de la Educación, Ciencias de la Salud y Humanidades son las facultades con más estudiantes.",
     enlace: "#cifras" },

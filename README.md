@@ -14,10 +14,10 @@ copiando la carpeta tal cual.
 
 | Archivo | Qué es |
 | --- | --- |
-| `index.html` | Portada: qué es RIUDICC, la UASD en la red, próximas convocatorias, cómo participar y el **observatorio** (panorama UNESCO + la UASD en cifras). |
+| `index.html` | Portada: qué es RIUDICC, la UASD en la red, próximas convocatorias, el **observatorio** (panorama UNESCO + la UASD en cifras) y **contacto** (información, dudas, propuestas de convocatorias, movilidades y sugerencias; arma un correo al micro-observatorio). |
 | `interno/index.html` | **Panel de Relaciones Internacionales** (piloto): convenios, registro de movilidad y proyectos internacionales. No se indexa en buscadores; se protegerá con Cloudflare Access. |
 | `tablon.html` | **Convocatorias** (el tablón): becas, intercambios, cursos y estancias a los que pueden acceder estudiantes de la República Dominicana, más las ofertas de la red, con filtros, un enlace a Contacto y formulario para proponer ofertas. |
-| `formulario.html` | Formulario anónimo de **registro de movilidad** (alimenta el micro-observatorio). |
+| `formulario.html` | Formulario anónimo de **registro de movilidad**. **Sin enlazar** desde el portal hasta que se conecte a su hoja de Google (`formularioEndpoint`). |
 
 ## Estructura
 
@@ -31,7 +31,7 @@ js/
   portal.js              dibuja la portada a partir de data/
   panorama.js            panorama UNESCO de los países de la red
   cifras.js              sección «La UASD en cifras»
-  tablon.js              lista y filtros del tablón, formulario de propuestas
+  tablon.js              lista y filtros del tablón
   formulario.js          formulario de registro de movilidad
 data/                    ← lo que se edita para actualizar el contenido
   contenido.js           textos, enlaces, correo, destacados, organismos de becas
@@ -88,7 +88,8 @@ y la aprueba.
 
 - `SITIO.formularioEndpoint` y `SITIO.tablonEndpoint` en `data/contenido.js`: dirección
   de una aplicación de Google Apps Script que guarda las respuestas del formulario y las
-  propuestas del tablón en una hoja de Google. Mientras estén vacías, ambos formularios
+  propuestas del tablón en una hoja de Google. El formulario de propuestas se quitó del tablón el 3 dic 2026
+  y el de movilidad quedó sin enlazar: ninguno se muestra mientras no guarde. Mientras estén vacías, ambos formularios
   funcionan en **modo vista previa** y no guardan nada.
 
 ## Protección de datos

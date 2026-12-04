@@ -29,7 +29,6 @@
     <nav class="nav" aria-label="Secciones">
       <a href="index.html#riudicc">Qué es RIUDICC</a>
       <a href="tablon.html" class="on" aria-current="page">Convocatorias</a>
-      <a href="index.html#participa">Participa</a>
       <a href="index.html#contacto">Contacto</a>
       <a href="index.html#observatorio" class="cta">Observatorio</a>
     </nav>
@@ -43,7 +42,6 @@
       <h1>Convocatorias</h1>
       <p class="lede">Becas, intercambios, estancias y cursos a los que pueden acceder estudiantes de la República Dominicana. El micro-observatorio verifica cada convocatoria en su fuente oficial antes de publicarla.</p>
       <div class="t-acts">
-        <a class="btn primary" href="#proponer" id="irProponer">Proponer una oferta</a>
         <span class="t-estado" id="tEstado" aria-live="polite"></span>
       </div>
     </div>
@@ -60,41 +58,7 @@
     </div>
     <p class="t-cuenta" id="tCuenta" aria-live="polite"></p>
     <div class="t-lista" id="tLista"></div>
-    <p class="t-ayuda">¿Tienes dudas sobre alguna convocatoria? <a href="index.html#contacto">Escríbenos desde Contacto</a>.</p>
-
-    <section class="t-prop" id="proponer" aria-labelledby="propT">
-      <div class="t-prop-h">
-        <h2 id="propT">Proponer una oferta</h2>
-        <p>Universidades de la red y oficinas de relaciones internacionales: publiquen aquí plazas, cursos, estancias o becas. La oferta se publica cuando el micro-observatorio la revisa, normalmente en pocos días.</p>
-      </div>
-      <div class="preview" id="tPreview" hidden><b>Vista previa.</b> El formulario todavía no está conectado a su hoja de Google: puede llenar el formulario, pero la propuesta no se guarda.</div>
-      <form id="tForm" novalidate>
-        <div class="row2">
-          <div class="q" data-req="titulo"><label class="ql" for="pTitulo">Título de la oferta<span class="req">obligatoria</span></label><input type="text" id="pTitulo" maxlength="160" placeholder="Intercambio semestral en Comunicación"><p class="err" aria-live="polite"></p></div>
-          <div class="q" data-req="entidad"><label class="ql" for="pEntidad">Universidad o entidad<span class="req">obligatoria</span></label><input type="text" id="pEntidad" maxlength="120" placeholder="Universidad del Azuay"><p class="err" aria-live="polite"></p></div>
-        </div>
-        <div class="q" data-req="tipo"><p class="ql" id="q-ptipo">Tipo<span class="req">obligatoria</span></p><div class="opts" role="radiogroup" aria-labelledby="q-ptipo" id="pTipo"></div><p class="err" aria-live="polite"></p></div>
-        <div class="row2">
-          <div class="q"><label class="ql" for="pPais">País<span class="opc">opcional</span></label><input type="text" id="pPais" maxlength="60" placeholder="Ecuador"></div>
-          <div class="q"><label class="ql" for="pArea">Área<span class="opc">opcional</span></label><input type="text" id="pArea" maxlength="80" placeholder="Ciencias sociales, Artes…"></div>
-        </div>
-        <div class="q"><p class="ql" id="q-pnivel">Dirigida a</p><div class="opts" role="radiogroup" aria-labelledby="q-pnivel" id="pNivel"></div></div>
-        <div class="q"><p class="ql" id="q-pmod">Modalidad</p><div class="opts" role="radiogroup" aria-labelledby="q-pmod" id="pModalidad"></div></div>
-        <div class="row2">
-          <div class="q" data-req="fecha"><label class="ql" for="pFecha">Fecha límite<span class="opc">opcional</span></label><input type="date" id="pFecha"><p class="err" aria-live="polite"></p></div>
-          <div class="q"><label class="ql" for="pPlazas">Plazas<span class="opc">opcional</span></label><input type="text" id="pPlazas" inputmode="numeric" maxlength="3" placeholder="10"></div>
-        </div>
-        <div class="q"><label class="ql" for="pCubre">Qué cubre<span class="opc">opcional</span></label><input type="text" id="pCubre" maxlength="160" placeholder="Matrícula y alojamiento"></div>
-        <div class="q"><label class="ql" for="pDesc">Requisitos y descripción<span class="opc">opcional</span></label><textarea id="pDesc" rows="4" maxlength="1200"></textarea></div>
-        <div class="row2">
-          <div class="q" data-req="enlace"><label class="ql" for="pEnlace">Enlace oficial<span class="opc">opcional</span></label><input type="url" id="pEnlace" maxlength="400" placeholder="https://"><p class="err" aria-live="polite"></p></div>
-          <div class="q"><label class="ql" for="pContacto">Contacto<span class="opc">opcional</span></label><input type="text" id="pContacto" maxlength="160" placeholder="Correo o persona responsable"></div>
-        </div>
-        <label class="t-check big"><input type="checkbox" id="pInc"> Incluye apoyos para poblaciones vulnerables (becas complementarias, accesibilidad, acompañamiento)</label>
-        <div class="hp" aria-hidden="true"><label for="pWeb">No llenar</label><input type="text" id="pWeb" tabindex="-1" autocomplete="off"></div>
-        <div class="t-enviar"><button type="submit" class="btn primary" id="pEnviar">Enviar para revisión</button><span class="t-msg" id="pMsg" aria-live="polite"></span></div>
-      </form>
-    </section>
+    <p class="t-ayuda">¿Tienes dudas sobre alguna convocatoria o conoces una que debería estar aquí? <a href="index.html#contacto">Escríbenos desde Contacto</a>.</p>
   </div>
 </main>
 

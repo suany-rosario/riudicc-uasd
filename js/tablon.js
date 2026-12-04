@@ -1,5 +1,5 @@
 /* Tablón de movilidad RIUDICC: lee las ofertas aprobadas de la hoja de Google (SITIO.tablonEndpoint)
-   y envía las propuestas nuevas para revisión. Sin endpoint, usa data/ofertas.js y el formulario queda en vista previa. */
+   Sin endpoint, usa data/ofertas.js. */
 (function(){
   "use strict";
   const S=window.SITIO||{}, EP=(S.tablonEndpoint||"").trim();
@@ -34,7 +34,7 @@
     const L=$("tLista"); L.textContent="";
     const ocultas=ofertas.filter(o=>o.fecha_limite && o.fecha_limite<hoyISO).length;
     $("tCuenta").textContent=`${lista.length} ${lista.length===1?"oferta":"ofertas"}`+(!venc&&ocultas?` · ${ocultas} vencida${ocultas>1?"s":""} oculta${ocultas>1?"s":""}`:"");
-    if(!lista.length){ const v=el("div","t-vacio"); v.append(el("p",null,"No hay ofertas con estos filtros."), el("p",null,"¿Su universidad tiene una? Propóngala abajo.")); L.append(v); return; }
+    if(!lista.length){ const v=el("div","t-vacio"); v.append(el("p",null,"No hay ofertas con estos filtros."), el("p",null,"Prueba con otros filtros o escríbenos desde Contacto.")); L.append(v); return; }
     lista.forEach(o=>L.append(tarjeta(o)));
   }
   function tarjeta(o){
@@ -68,35 +68,4 @@
     fetch(EP,{method:"GET"}).then(r=>r.json()).then(d=>{ if(d&&d.ok&&Array.isArray(d.ofertas)){ ofertas=d.ofertas; fuente="hoja"; render(); } estado(); }).catch(()=>estado());
   }
 
-  /* ---------- Proponer ---------- */
-  if(!EP) $("tPreview").hidden=false;
-  const opt=(box,name,type,v)=>{const l=el("label","opt"); const i=document.createElement("input"); i.type=type; i.name=name; i.value=v; l.append(i, el("span",null,v)); $(box).append(l);};
-  TIPOS.forEach(t=>opt("pTipo","ptipo","radio",t)); NIVELES.forEach(t=>opt("pNivel","pnivel","radio",t)); MODALIDADES.forEach(t=>opt("pModalidad","pmod","radio",t));
-  const radio=n=>{const i=document.querySelector(`input[name="${n}"]:checked`); return i?i.value:"";};
-  const v=id=>$(id).value.trim();
-  function marca(k,msg){ const q=document.querySelector(`#tForm .q[data-req="${k}"]`); q.classList.toggle("mal",!!msg); q.querySelector(".err").textContent=msg||""; return !msg; }
-  $("tForm").addEventListener("input",e=>{const q=e.target.closest(".q.mal"); if(q){q.classList.remove("mal"); q.querySelector(".err").textContent="";}});
-  $("tForm").addEventListener("change",e=>{const q=e.target.closest(".q.mal"); if(q){q.classList.remove("mal"); q.querySelector(".err").textContent="";}});
-  let enviando=false;
-  $("tForm").addEventListener("submit",async e=>{
-    e.preventDefault(); if(enviando) return;
-    let ok=true;
-    ok=marca("titulo",v("pTitulo")?"":"Escriba el título de la oferta.")&&ok;
-    ok=marca("entidad",v("pEntidad")?"":"Indique la universidad o entidad.")&&ok;
-    ok=marca("tipo",radio("ptipo")?"":"Elija el tipo de oferta.")&&ok;
-    ok=marca("fecha",v("pFecha")&&v("pFecha")<hoyISO?"La fecha límite ya pasó.":"")&&ok;
-    ok=marca("enlace",v("pEnlace")&&!/^https?:\/\/\S+\.\S+/.test(v("pEnlace"))?"El enlace debe empezar por https://":"")&&ok;
-    if(!ok){ const m=document.querySelector("#tForm .q.mal"); m.scrollIntoView({block:"center"}); const f=m.querySelector("input,textarea"); if(f) f.focus({preventScroll:true}); return; }
-    const d={titulo:v("pTitulo"),entidad:v("pEntidad"),tipo:radio("ptipo"),pais:v("pPais"),area:v("pArea"),nivel:radio("pnivel"),modalidad:radio("pmod"),
-      fecha_limite:v("pFecha"),plazas:v("pPlazas").replace(/\D/g,""),cubre:v("pCubre"),descripcion:v("pDesc"),enlace:v("pEnlace"),contacto:v("pContacto"),
-      apoyos_inclusion:$("pInc").checked,sitio_web:$("pWeb").value};
-    const btn=$("pEnviar"), msg=$("pMsg"); enviando=true; btn.disabled=true; btn.textContent="Enviando…"; msg.textContent="";
-    try{
-      if(EP) await fetch(EP,{method:"POST",mode:"no-cors",headers:{"Content-Type":"text/plain;charset=utf-8"},body:JSON.stringify(d)});
-      $("tForm").reset();
-      msg.textContent = EP ? "Recibida. Se publicará cuando el micro-observatorio la revise." : "Vista previa: la propuesta no se guardó porque el tablón aún no está conectado.";
-      msg.className="t-msg ok";
-    }catch(err){ msg.textContent="No se pudo enviar. Revise su conexión e inténtelo de nuevo."; msg.className="t-msg mal"; }
-    finally{ enviando=false; btn.disabled=false; btn.textContent="Enviar para revisión"; }
-  });
 })();

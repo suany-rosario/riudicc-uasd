@@ -59,9 +59,6 @@
   (window.ORGANISMOS_BECAS||[]).forEach(o=>{const li=el("li"); li.append(el("span","org-p",o.pais+": "), link(o.nombre,o.enlace)); Og.append(li);});
   const T=$("tablonLink"); if(T && S.tablonMovilidad){ T.href=S.tablonMovilidad; if(!externo(S.tablonMovilidad)){ T.removeAttribute("target"); T.removeAttribute("rel"); T.textContent="Ver todas las convocatorias →"; } }
 
-  // Participa
-  const Fm=$("formLink");
-  if(Fm){ if(S.formularioMovilidad){ Fm.href=S.formularioMovilidad; if(externo(S.formularioMovilidad)){ Fm.target="_blank"; Fm.rel="noopener noreferrer"; } } else { Fm.removeAttribute("href"); Fm.classList.add("disabled"); Fm.textContent="Formulario disponible pronto"; } }
   document.querySelectorAll("[data-correo]").forEach(n=>{ if(!S.correo) return; n.textContent=S.correo; if(n.tagName==="A") n.href="mailto:"+S.correo; });
   const U=$("actualizado"); if(U) U.textContent=fecha(S.actualizado);
 
