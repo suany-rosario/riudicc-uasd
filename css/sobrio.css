@@ -77,3 +77,5 @@ footer.site{background:var(--navy)!important;border-top:4px solid #17499E;border
   .nav a{font-size:13.5px;padding:6px 10px}
   .nav a.cta{margin-left:0}
 }
+.c-piloto{margin:0;background:var(--accent-soft);border-radius:10px;padding:10px 14px;font-size:14px;color:var(--ink)}
+.t-ayuda{margin:18px 0 0;text-align:center;color:var(--muted);font-size:14.5px}

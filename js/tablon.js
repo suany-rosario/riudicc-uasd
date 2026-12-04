@@ -54,14 +54,6 @@
     if(o.descripcion){ const d=el("details","t-desc"); d.append(el("summary",null,"Requisitos y detalles"), el("p",null,o.descripcion)); if(o.area) d.append(el("p","t-meta","Área: "+o.area)); if(o.contacto) d.append(el("p","t-meta","Contacto: "+o.contacto)); c.append(d); }
     const acts=el("div","t-acts2");
     if(/^https?:\/\//.test(o.enlace||"")){ const a=el("a","btn primary","Ver convocatoria oficial ↗"); a.href=o.enlace; a.target="_blank"; a.rel="noopener noreferrer"; acts.append(a); }
-    // «Pedir información»: abre un correo al micro-observatorio con el asunto ya escrito.
-    if(S.correo && !vencida){
-      const asunto="Información sobre: "+o.titulo;
-      const cuerpo=`Hola. Me interesa esta convocatoria y quisiera más información:\n${o.titulo}${o.entidad?" ("+o.entidad+")":""}\n${o.enlace||""}\n\nNombre:\nSoy (estudiante, docente, personal…):\nFacultad o institución:\nMi pregunta:\n`;
-      const b=el("a","btn","Pedir información"); b.href=`mailto:${S.correo}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
-      b.title="Escriba al micro-observatorio y le ayudamos con esta convocatoria";
-      acts.append(b);
-    }
     c.append(acts);
     return c;
   }

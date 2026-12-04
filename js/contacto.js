@@ -17,7 +17,7 @@
     const beca=$("cBeca").value.trim(), nombre=$("cNombre").value.trim(), perfil=$("cPerfil").value;
     const tipo=motivo.value;
     const asunto = motivo.selectedIndex===0 ? "Información sobre: "+(beca||"becas y convocatorias")
-                 : motivo.selectedIndex===1 ? "Sugerencia para el portal RIUDICC · UASD" : "Consulta al micro-observatorio";
+                 : motivo.selectedIndex===1 ? "Duda o pregunta al micro-observatorio" : "Sugerencia para el portal RIUDICC · UASD";
     const cuerpo=[ "Motivo: "+tipo, beca&&motivo.selectedIndex===0?"Beca o convocatoria: "+beca:"", nombre?"Nombre: "+nombre:"", perfil?"Soy: "+perfil:"", "", msg ]
       .filter((x,i)=>x!==""||i===4).join("\n");
     location.href=`mailto:${S.correo}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
