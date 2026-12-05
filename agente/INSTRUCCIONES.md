@@ -88,7 +88,7 @@ python3 agente/validar_ofertas.py
 - Embajada de Japón (MEXT) — https://www.do.emb-japan.go.jp
 - Embajada de Corea (GKS) — https://overseas.mofa.go.kr/do-es/
 - Embajada británica (Chevening) — https://www.gov.uk/world/dominican-republic
-- Embajada de México (AMEXCID), de Taiwán (ICDF), de Canadá (ELAP) y otras con programas de becas
+- Embajada de México (AMEXCID), de Canadá (ELAP) y otras con programas de becas
 
 **Unión Europea y España**
 - Erasmus Mundus (catálogo de maestrías) — https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en
