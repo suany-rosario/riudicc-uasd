@@ -4,7 +4,7 @@
      una persona del equipo revisa y aprueba el cambio (ver agente/INSTRUCCIONES.md).
    - Formato: lo que va entre "window.OFERTAS=" y el ";" final es JSON válido.
    - Las convocatorias vencidas se ocultan solas; se pueden borrar de vez en cuando.
-   Última revisión: 2026-12-04. */
+   Última revisión: 2026-12-06. */
 window.OFERTAS=[
  {
   "id": "erasmus-mundus-maestrias-2027",
@@ -43,26 +43,6 @@ window.OFERTAS=[
   "cubre": "Matrícula, arancel y titulación (hasta 4 semestres), manutención mensual de CLP 600,000, seguro de vida y salud, CLP 90,000 para libros y hasta CLP 300,000 para tesis. No cubre pasajes ni visa.",
   "descripcion": "Magíster en Chile con inicio entre marzo y septiembre de 2027; República Dominicana figura entre los países elegibles. Requiere título profesional y carta de aceptación incondicional de una universidad chilena; se postula a través del Punto Focal del país (con copia a la Embajada de Chile). El cierre de AGCID es el 30 de octubre de 2026 a las 23:59 hora de Chile; el Punto Focal en RD puede fijar un plazo anterior.",
   "enlace": "https://appspublic.agci.cl/becas/horizontal/docs/cv_369/CONVOCATORIA%20REP%C3%9ABLICA%20DE%20CHILE%202027%20-%20FINAL%20OK.pdf",
-  "contacto": "",
-  "apoyos_inclusion": false
- },
- {
-  "id": "chevening-2027-2028",
-  "estado": "Aprobada",
-  "tipo_registro": "convocatoria",
-  "origen": "agente",
-  "titulo": "Becas Chevening 2027/2028 (maestría de un año en Reino Unido)",
-  "entidad": "Gobierno del Reino Unido (FCDO)",
-  "tipo": "Beca",
-  "pais": "Reino Unido",
-  "nivel": "Postgrado",
-  "modalidad": "Presencial",
-  "area": "Todas",
-  "fecha_limite": "2026-10-06",
-  "plazas": "",
-  "cubre": "Matrícula, manutención y pasajes",
-  "descripcion": "Cierra el 6 de octubre de 2026 a las 11:00 UTC (7:00 a. m. en Santo Domingo). República Dominicana figura entre los países elegibles.",
-  "enlace": "https://www.chevening.org/apply/",
   "contacto": "",
   "apoyos_inclusion": false
  },
@@ -683,6 +663,66 @@ window.OFERTAS=[
   "cubre": "Beca de un semestre de estudios a tiempo completo, sin título, en una universidad estadounidense, financiada por el Departamento de Estado. La página de la Embajada detalla la cobertura.",
   "descripcion": "Para estudiantes universitarios de grado. Programa de un semestre (otoño 2027 o primavera 2028) que combina estudios, servicio comunitario y desarrollo profesional. Se postula en línea en globalugrad.org; cierra el 11 de enero de 2027 a las 23:59, hora del este de EE. UU. (00:59 del 12 de enero en RD). Revisar en la página de la Embajada los requisitos para República Dominicana (edad, año de estudios, índice e inglés).",
   "enlace": "https://do.usembassy.gov/es/programa-global-de-intercambio-para-estudiantes-universitarios-global-ugrad/",
+  "contacto": "",
+  "apoyos_inclusion": false
+ },
+ {
+  "id": "erasmusmundus-emle-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "titulo": "EMLE – Erasmus Mundus European Master in Law and Economics (curso 2027-2028)",
+  "entidad": "Consorcio EMLE (coordina la Universidad de Hamburgo) · Comisión Europea",
+  "tipo": "Beca",
+  "pais": "Unión Europea (varios países)",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Derecho y economía",
+  "fecha_limite": "2026-12-31",
+  "plazas": "",
+  "cubre": "Beca Erasmus Mundus de hasta 1,400 € al mes para viaje, visado, instalación y manutención, y seguro durante todo el curso",
+  "descripcion": "Máster de un año en al menos dos universidades (una de ellas europea). Plazo para postulantes no europeos: 31 de diciembre de 2026, 23:59 (la página indica CEST/UTC+2 en un lugar y CET/UTC+1 en otro; enviar con antelación). Requiere al menos 240 ECTS o equivalente y una carta de referencia como mínimo. La beca se solicita marcando la casilla en el mismo formulario; no hay restricción por nacionalidad, aunque ninguna nacionalidad puede pasar del 10 % de las becas de la categoría 1.",
+  "enlace": "https://emle.org/application-2/",
+  "contacto": "",
+  "apoyos_inclusion": false
+ },
+ {
+  "id": "erasmusmundus-membiomed-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "titulo": "Máster conjunto Erasmus Mundus MemBioMed (cohorte 2027-2029)",
+  "entidad": "Université Côte d'Azur (coordinadora), Universidad de Génova y Universidad de Osnabrück · Comisión Europea",
+  "tipo": "Beca",
+  "pais": "Francia, Italia y Alemania",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Biociencias (ver el plan de estudios en la web del programa)",
+  "fecha_limite": "2027-02-28",
+  "plazas": "",
+  "cubre": "Beca Erasmus Mundus de 1,400 € al mes para los mejores candidatos seleccionados",
+  "descripcion": "Postulación abierta desde el 1 de diciembre de 2026. Plazo para países socios (incluida República Dominicana): 28 de febrero de 2027, 23:59 hora de París. Abierto a todas las nacionalidades; becas y plazas autofinanciadas usan el mismo formulario. Requiere grado obtenido en 2023 o después, promedio mínimo del 65 % de la escala y nivel de inglés.",
+  "enlace": "https://life.univ-cotedazur.eu/international/membiomed/how-to-apply",
+  "contacto": "",
+  "apoyos_inclusion": false
+ },
+ {
+  "id": "erasmusmundus-imagein-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "titulo": "imAGEin – Erasmus Mundus Joint Master en biología del envejecimiento (ingreso 2027)",
+  "entidad": "Université Côte d'Azur (coordinadora), Universidad de Coímbra, Universidad de Sevilla y Universidad de Colonia · Comisión Europea",
+  "tipo": "Beca",
+  "pais": "Francia, Portugal, España y Alemania",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Biología del envejecimiento",
+  "fecha_limite": "2027-03-06",
+  "plazas": "",
+  "cubre": "1,400 € al mes para manutención, viaje, visado e instalación durante los 24 meses; exención de costos de participación y matrícula",
+  "descripcion": "La convocatoria abre el 6 de enero de 2027 y cierra el 6 de marzo de 2027; el enlace a la plataforma aparece en la página desde la apertura. Las becas tienen un cupo máximo por nacionalidad y no pueden postular quienes ya tuvieron una beca Erasmus Mundus. Resultados previstos a inicios de abril de 2027.",
+  "enlace": "https://life.univ-cotedazur.eu/international/imagein/application-and-registration-to-emjm-imagein",
   "contacto": "",
   "apoyos_inclusion": false
  }
