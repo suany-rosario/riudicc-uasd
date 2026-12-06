@@ -78,6 +78,14 @@ Valores permitidos:
 - `modalidad`: Presencial · Virtual · Híbrida
 - `tipo_registro`: `convocatoria` (externa) u `oferta` (de una universidad de la red)
 - `apoyos_inclusion`: `true` si ofrece apoyos para poblaciones vulnerables
+- `portal` (opcional): `"becatufuturo"` para las becas del Gobierno dominicano que se
+  postulan en el Portal Nacional de Becas Tu Futuro (becas.gob.do). Esas fichas salen en la
+  sección «Becas del Gobierno dominicano (Beca Tu Futuro)» del tablón
+  (`tablon.html?fuente=becatufuturo`) y su botón dice «Postular en becas.gob.do». Se hace
+  una ficha por grupo de becas (por ejemplo, por institución), no una por cada curso, y
+  solo con datos confirmados en una fuente oficial (el portal o el ministerio que la otorga).
+  becas.gob.do no permite la lectura automática: si no se puede confirmar, no se publica y se
+  avisa en el correo.
 
 Lo que va entre `window.OFERTAS=` y el `;` final debe ser **JSON válido**.
 Antes de subir el cambio a `main`, ejecutar (si no dice «correcto», no se sube):

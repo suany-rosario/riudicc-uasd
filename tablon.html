@@ -42,6 +42,7 @@
       <h1>Convocatorias</h1>
       <p class="lede">Becas, intercambios, estancias y cursos a los que pueden acceder estudiantes de la República Dominicana. El micro-observatorio verifica cada convocatoria en su fuente oficial antes de publicarla.</p>
       <div class="t-acts">
+        <a class="btn" href="tablon.html?fuente=becatufuturo" id="tIrBTF">Becas del Gobierno dominicano (Beca Tu Futuro)</a>
         <span class="t-estado" id="tEstado" aria-live="polite"></span>
       </div>
     </div>
@@ -52,9 +53,13 @@
       <input type="search" id="tBuscar" placeholder="Buscar por título, universidad, país o área" aria-label="Buscar">
       <select id="tTipo" aria-label="Tipo"><option value="">Todos los tipos</option></select>
       <select id="tNivel" aria-label="Nivel"><option value="">Todos los niveles</option></select>
-      <select id="tOrigen" aria-label="Origen"><option value="">Todas las fuentes</option><option value="oferta">Ofertas de la red</option><option value="convocatoria">Convocatorias externas</option></select>
+      <select id="tOrigen" aria-label="Origen"><option value="">Todas las fuentes</option><option value="oferta">Ofertas de la red</option><option value="convocatoria">Convocatorias externas</option><option value="becatufuturo">Becas del Gobierno dominicano (Beca Tu Futuro)</option></select>
       <label class="t-check"><input type="checkbox" id="tInc"> Con apoyos de inclusión</label>
       <label class="t-check"><input type="checkbox" id="tVenc"> Mostrar vencidas</label>
+    </div>
+    <div class="t-aviso" id="tAvisoBTF" hidden>
+      <h2>Becas del Gobierno dominicano · Beca Tu Futuro</h2>
+      <p>Resumen orientativo de las becas que el Gobierno dominicano publica en el Portal Nacional de Becas Tu Futuro. La postulación se hace <b>únicamente en <a href="https://becas.gob.do/" target="_blank" rel="noopener noreferrer">becas.gob.do</a></b>, donde están las condiciones oficiales y actualizadas de cada programa.</p>
     </div>
     <p class="t-cuenta" id="tCuenta" aria-live="polite"></p>
     <div class="t-lista" id="tLista"></div>

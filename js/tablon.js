@@ -26,11 +26,13 @@
       if(vencida && !venc) return false;
       if(tipo && o.tipo!==tipo) return false;
       if(nivel && o.nivel!==nivel && o.nivel!=="Todos") return false;
-      if(origen && (o.tipo_registro||"oferta")!==origen) return false;
+      if(origen==="becatufuturo"){ if(o.portal!=="becatufuturo") return false; }
+      else if(origen && (o.tipo_registro||"oferta")!==origen) return false;
       if(inc && !o.apoyos_inclusion) return false;
       if(q){ const h=[o.titulo,o.entidad,o.pais,o.area,o.tipo,o.descripcion].join(" ").toLowerCase(); if(!h.includes(q)) return false; }
       return true;
     }).sort((a,b)=>(a.fecha_limite||"9999")<(b.fecha_limite||"9999")?-1:1);
+    $("tAvisoBTF").hidden = origen!=="becatufuturo";
     const L=$("tLista"); L.textContent="";
     const ocultas=ofertas.filter(o=>o.fecha_limite && o.fecha_limite<hoyISO).length;
     $("tCuenta").textContent=`${lista.length} ${lista.length===1?"oferta":"ofertas"}`+(!venc&&ocultas?` · ${ocultas} vencida${ocultas>1?"s":""} oculta${ocultas>1?"s":""}`:"");
@@ -42,7 +44,8 @@
     if(vencida) c.classList.add("vencida");
     const top=el("div","t-top");
     top.append(el("span","t-tipo",o.tipo||"Oferta"));
-    top.append(el("span","t-src "+((o.tipo_registro||"oferta")==="convocatoria"?"ext":"red"),(o.tipo_registro||"oferta")==="convocatoria"?"Convocatoria externa":"Oferta de la red"));
+    if(o.portal==="becatufuturo") top.append(el("span","t-src btf","Beca Tu Futuro"));
+    else top.append(el("span","t-src "+((o.tipo_registro||"oferta")==="convocatoria"?"ext":"red"),(o.tipo_registro||"oferta")==="convocatoria"?"Convocatoria externa":"Oferta de la red"));
     if(o.apoyos_inclusion) top.append(el("span","t-inc","Apoyos de inclusión"));
     const plazo=el("div","t-plazo");
     if(o.fecha_limite){ const d=dias(o.fecha_limite); plazo.append(el("b",null,fecha(o.fecha_limite))); plazo.append(el("span",null, vencida?"Cerrada":(d===0?"Cierra hoy":(d===1?"Cierra mañana":`Cierra en ${d} días`)))); if(!vencida&&d<=7) plazo.classList.add("pronto"); }
@@ -51,12 +54,16 @@
     const meta=el("p","t-meta",[o.entidad,o.pais,o.nivel,o.modalidad].filter(Boolean).join(" · "));
     c.append(top,plazo,h,meta);
     if(o.cubre){ const p=el("p","t-cubre"); p.append(el("b",null,"Cubre: "),o.cubre); c.append(p); }
+    if(o.plazas){ const p=el("p","t-cubre"); p.append(el("b",null,"Becas disponibles: "),o.plazas); c.append(p); }
     if(o.descripcion){ const d=el("details","t-desc"); d.append(el("summary",null,"Requisitos y detalles"), el("p",null,o.descripcion)); if(o.area) d.append(el("p","t-meta","Área: "+o.area)); if(o.contacto) d.append(el("p","t-meta","Contacto: "+o.contacto)); c.append(d); }
     const acts=el("div","t-acts2");
-    if(/^https?:\/\//.test(o.enlace||"")){ const a=el("a","btn primary","Ver convocatoria oficial ↗"); a.href=o.enlace; a.target="_blank"; a.rel="noopener noreferrer"; acts.append(a); }
+    if(/^https?:\/\//.test(o.enlace||"")){ const a=el("a","btn primary",o.portal==="becatufuturo"?"Postular en becas.gob.do ↗":"Ver convocatoria oficial ↗"); a.href=o.enlace; a.target="_blank"; a.rel="noopener noreferrer"; acts.append(a); }
     c.append(acts);
     return c;
   }
+  /* Enlace directo a la sección: tablon.html?fuente=becatufuturo (o #becatufuturo) */
+  try{ const f=new URLSearchParams(location.search).get("fuente")||location.hash.slice(1); if(f==="becatufuturo") $("tOrigen").value=f; }catch(e){}
+  $("tIrBTF").addEventListener("click",ev=>{ ev.preventDefault(); $("tOrigen").value="becatufuturo"; render(); try{ history.replaceState(null,"","?fuente=becatufuturo"); }catch(e){} $("tAvisoBTF").scrollIntoView({behavior:"smooth",block:"start"}); });
   ["tBuscar","tTipo","tNivel","tOrigen","tInc","tVenc"].forEach(id=>$(id).addEventListener(id==="tBuscar"?"input":"change",render));
 
   function estado(){

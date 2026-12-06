@@ -48,6 +48,8 @@ def main():
             errores.append(f"{quien}: fecha_limite debe ser AAAA-MM-DD")
         if o.get("enlace") and not str(o["enlace"]).startswith("https://"):
             errores.append(f"{quien}: el enlace debe empezar por https://")
+        if o.get("portal", "") not in ("", "becatufuturo"):
+            errores.append(f"{quien}: portal debe ser \"becatufuturo\" o no estar")
         if not isinstance(o.get("apoyos_inclusion", False), bool):
             errores.append(f"{quien}: apoyos_inclusion debe ser true o false")
     if errores:
