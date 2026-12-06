@@ -107,7 +107,7 @@
   <section class="band alt" id="observatorio">
     <div class="wrap">
       <div class="shead" style="margin-bottom:6px"><span class="eyebrow">Observatorio</span><h2>Observatorio de movilidad</h2>
-        <p>Primero, el panorama de los países de la red con datos de la UNESCO. Después, la UASD en cifras con sus estadísticas oficiales. Al final, el micro-observatorio con las movilidades registradas de la UASD.</p>
+        <p>Primero, el panorama de los países de la red con datos de la UNESCO. Después, la UASD en cifras con sus estadísticas oficiales. Después, el micro-observatorio con las movilidades registradas de la UASD. Al final, los convenios aprobados por el Consejo Universitario.</p>
         <div class="riu-links"><a class="btn primary" href="https://riudicc.github.io/#observatorio" target="_blank" rel="noopener noreferrer">Ir al observatorio interuniversitario de RIUDICC ↗</a></div></div>
 
       <section class="sectionhead" id="panorama" aria-labelledby="panoT">
@@ -226,6 +226,35 @@
         <section class="card"><h2>Quiénes se movieron</h2><div class="legend"><span><span class="dot out"></span>Salientes</span><span><span class="dot in"></span>Entrantes</span></div><div class="hbars" id="bPerfil"></div><p class="sub" id="nacNote"></p></section>
       </div>
       <p class="sub" id="microFuente"></p>
+
+      <hr class="divider">
+      <section class="sectionhead" id="convenios" aria-labelledby="convT">
+        <span class="real">Datos reales · Consejo Universitario</span>
+        <h2 id="convT">Convenios de la UASD</h2>
+        <p class="intro">Los convenios abren la puerta a la movilidad: intercambios, estancias, investigación conjunta y doble titulación. Aquí se resumen los convenios que el Consejo Universitario de la UASD ha aprobado, ratificado o refrendado, por año, país y tipo de acuerdo.</p>
+        <p class="lede" id="convLede"></p>
+      </section>
+      <section class="kpis" id="convKpis"></section>
+      <div class="grid2 cifras">
+        <section class="card">
+          <h2>Convenios aprobados por año</h2>
+          <div class="legend"><span><span class="dot out"></span>Internacionales</span><span><span class="dot in"></span>Nacionales</span></div>
+          <div class="cols" id="convAnios" role="img" aria-label="Convenios aprobados por año, internacionales y nacionales"></div>
+          <div class="colx" id="convAniosX"></div>
+        </section>
+        <section class="card">
+          <h2>Convenios internacionales por país</h2>
+          <p class="sub">Países con los que la UASD ha aprobado convenios</p>
+          <div class="hbars" id="convPaises"></div>
+        </section>
+        <section class="card">
+          <h2>Tipo de acuerdo</h2>
+          <p class="sub">Todos los convenios, nacionales e internacionales</p>
+          <div class="hbars" id="convTipos"></div>
+        </section>
+      </div>
+      <p class="sub" id="convFuente"></p>
+      <div class="demo" role="note" style="background:var(--accent-soft)"><b style="color:var(--accent);flex:none">Información orientativa.</b><span>Estas cifras se elaboraron a partir de documentos públicos de la UASD, las resoluciones del Consejo Universitario, y se comparten con fines informativos. No sustituyen a la información oficial. Para conocer el detalle de un convenio, su vigencia o cualquier dato institucional, consulte las fuentes oficiales en el <a href="https://uasd.edu.do/" target="_blank" rel="noopener noreferrer">portal de la UASD</a> o diríjase a las unidades de cooperación y relaciones internacionales de la universidad.</span></div>
     </div>
   </section>
   <section class="band" id="contacto">
@@ -299,5 +328,7 @@
 <script src="js/observatorio.js"></script>
 <script src="data/uasd-cifras.js"></script>
 <script src="js/cifras.js"></script>
+<script src="data/convenios-publico.js"></script>
+<script src="js/convenios.js"></script>
 </body>
 </html>

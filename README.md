@@ -50,6 +50,7 @@ agente/
 - **Textos, enlaces, correo y destacados:** `data/contenido.js`.
 - **Convocatorias del tablón:** `data/ofertas.js`. Las vencidas se ocultan solas.
   La portada muestra automáticamente las 5 próximas en cerrar.
+- **Convenios en el observatorio:** `data/convenios-publico.js` (solo cifras agregadas por año, país y tipo). Se regenera con `python3 agente/convenios_publicos.py` cada vez que se actualiza `interno/convenios.js`; la fecha de corte se calcula sola.
 - **Registro de movilidad, convenios y proyectos:** en `interno/` (`movilidades.js`, `convenios.js`,
   `proyectos.js`). El registro de movilidad no se publica en el portal, solo en el panel.
 
