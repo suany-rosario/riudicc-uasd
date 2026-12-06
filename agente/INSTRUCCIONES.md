@@ -29,6 +29,13 @@ nuevas entradas para el tablón (`data/ofertas.js`).
   los miles** (1,200 €; CLP 600,000). Cambiar el formato si la página oficial usa otro.
 - No agregar datos personales de nadie.
 - No duplicar: comparar con los `id`, títulos y enlaces que ya existen.
+- `entidad` es quien **otorga o patrocina** la beca (un ministerio, una embajada, una
+  universidad, una fundación…), no el sitio donde se publica. Revisar la página o el
+  afiche oficial para identificarlo. Si la convocatoria se tramita por otro canal, añadirlo
+  después de « · vía » para que se sepa dónde postular. Por ejemplo, las becas del
+  Portal Nacional de Becas (becas.gob.do) suelen ser de otros ministerios:
+  `"Ministerio de la Juventud · vía Portal Nacional de Becas Tu Futuro (MESCyT)"`.
+  Poner solo MESCyT cuando el propio MESCyT sea quien otorga la beca.
 - Opcional: borrar entradas vencidas hace más de 60 días.
 
 ## Formato de cada entrada
