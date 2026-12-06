@@ -18,8 +18,15 @@ nuevas entradas para el tablón (`data/ofertas.js`).
 - Solo convocatorias **abiertas** en la fecha de la revisión.
 - Solo convocatorias a las que pueda postular personal o estudiantado de la **UASD /
   República Dominicana**, o de las universidades de la red RIUDICC. Si la página
-  no deja claro que República Dominicana es elegible, dilo en `descripcion`
-  ("Verificar que RD sea elegible") para que la persona revisora lo compruebe.
+  no deja claro que República Dominicana es elegible, dilo en `descripcion` con frases
+  dirigidas al público ("La página oficial no indica si República Dominicana es
+  elegible; consulte con la institución") y avísalo en el correo a la persona revisora.
+- `descripcion` se publica tal cual en el tablón: está escrita **para quien va a
+  postular**, no para el equipo. No incluir notas internas ni instrucciones de revisión
+  ("verificar", "confirmar a mano", "antes de publicar", "no se pudo abrir la página",
+  qué fuente usó el agente). Si un dato falta, decirlo de forma neutra: "Convocatoria
+  pendiente de actualización", "La página oficial aún no publica los requisitos". Las
+  dudas para la revisora van solo en el correo semanal.
 - Cada dato sale de la **página oficial** de la convocatoria. Nunca inventar fechas,
   montos ni requisitos. Si un dato no aparece, dejar el campo vacío (`""`).
 - `fecha_limite` es la fecha de cierre oficial (`AAAA-MM-DD`). Si la hora o la zona horaria

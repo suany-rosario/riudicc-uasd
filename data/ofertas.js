@@ -21,7 +21,7 @@ window.OFERTAS=[
   "fecha_limite": "",
   "plazas": "",
   "cubre": "Matrícula, manutención mensual, viaje e instalación, según cada programa",
-  "descripcion": "Cada maestría conjunta abre su propia convocatoria, en general entre octubre y enero. Abierta a estudiantes de cualquier país, incluida República Dominicana. Revisar el catálogo y el plazo de cada programa.",
+  "descripcion": "Cada maestría conjunta abre su propia convocatoria, en general entre octubre y enero. Abierta a estudiantes de cualquier país, incluida República Dominicana. El plazo de cada programa aparece en el catálogo oficial.",
   "enlace": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en",
   "contacto": "",
   "apoyos_inclusion": false
@@ -61,7 +61,7 @@ window.OFERTAS=[
   "fecha_limite": "2026-10-30",
   "plazas": "",
   "cubre": "Pasaje de ida y vuelta, 1,200,000 KRW/mes, matrícula, un año de curso de coreano y ayuda de repatriación",
-  "descripcion": "Pregrado completo en la School of AI and Computer Engineering; menores de 25 años (nacidos después del 1-mar-2002), 12 años de escolaridad y promedio de secundaria ≥2.64/4.0 o ≥80/100 o 20 % superior; documentos apostillados. Documentos originales por correo con matasellos hasta el 30-oct-2026 (hora de Corea). La página no lista países elegibles: verificar que RD esté incluida antes de publicar.",
+  "descripcion": "Pregrado completo en la School of AI and Computer Engineering; menores de 25 años (nacidos después del 1-mar-2002), 12 años de escolaridad y promedio de secundaria ≥2.64/4.0 o ≥80/100 o 20 % superior; documentos apostillados. Documentos originales por correo con matasellos hasta el 30-oct-2026 (hora de Corea). La página oficial no publica la lista de países elegibles; consulte con la universidad si República Dominicana está incluida.",
   "enlace": "https://www.ajou.ac.kr/iadmissions_en/gks/gks02.do",
   "contacto": "",
   "apoyos_inclusion": false
@@ -81,7 +81,7 @@ window.OFERTAS=[
   "fecha_limite": "2026-10-30",
   "plazas": "",
   "cubre": "Beca GKS completa (pasaje, estipendio mensual, matrícula y curso de coreano), según el esquema GKS-UIC",
-  "descripcion": "7 plazas para pregrado en la School of Software, con clases en coreano. Formulario en línea del 1 al 30-oct-2026; los documentos deben llegar antes de las 18:00 (hora de Corea) del 30-oct-2026. Verificar en la página que RD sea elegible antes de publicar.",
+  "descripcion": "7 plazas para pregrado en la School of Software, con clases en coreano. Formulario en línea del 1 al 30-oct-2026; los documentos deben llegar antes de las 18:00 (hora de Corea) del 30-oct-2026. Consulte en la página oficial si República Dominicana es elegible.",
   "enlace": "https://iat.kookmin.ac.kr/admission/community/notice/667",
   "contacto": "",
   "apoyos_inclusion": false
@@ -121,7 +121,7 @@ window.OFERTAS=[
   "fecha_limite": "2026-11-03",
   "plazas": "",
   "cubre": "1,500 € para el desplazamiento internacional.",
-  "descripcion": "Para profesores, investigadores, gestores y estudiantes de postgrado de instituciones miembro de la AUIP (verificar membresía de la UASD), en movilidades entre América Latina y universidades andaluzas. Estancias de 20 días a 3 meses que inicien entre el 1 de febrero y el 30 de junio de 2027. Cierra el 3 de noviembre de 2026 a las 23:59 (hora de Madrid); confirmado en la página oficial de la UNICEN que reproduce las bases (auip.org no se pudo abrir).",
+  "descripcion": "Para profesores, investigadores, gestores y estudiantes de postgrado de instituciones miembro de la AUIP (consulte si su universidad es miembro de la AUIP), en movilidades entre América Latina y universidades andaluzas. Estancias de 20 días a 3 meses que inicien entre el 1 de febrero y el 30 de junio de 2027. Cierra el 3 de noviembre de 2026 a las 23:59 (hora de Madrid).",
   "enlace": "https://auip.org/es/becas-auip/3108-becas-auip340",
   "contacto": "",
   "apoyos_inclusion": false
@@ -141,7 +141,7 @@ window.OFERTAS=[
   "fecha_limite": "2026-11-09",
   "plazas": "",
   "cubre": "Movilidad entre países iberoamericanos: 1,300 € y pasaje gestionado por la AUIP; entre España y Portugal, hasta 700 €. Solo desplazamiento.",
-  "descripcion": "Para profesores, investigadores, gestores de postgrado y estudiantes de postgrado de instituciones miembro de la AUIP (origen y destino deben estar al día con sus cuotas; verificar membresía de la UASD). Estancias de 20 días a 3 meses que inicien entre el 1 de febrero y el 30 de junio de 2027, con plan de trabajo acordado con el destino. Primer plazo: 9 de noviembre de 2026 a las 23:59 (hora de Madrid); segundo plazo: 19 de abril de 2027. Fecha confirmada en la página oficial de la Universidad de Valladolid que reproduce las bases (auip.org no se pudo abrir).",
+  "descripcion": "Para profesores, investigadores, gestores de postgrado y estudiantes de postgrado de instituciones miembro de la AUIP (origen y destino deben estar al día con sus cuotas; consulte si su universidad es miembro de la AUIP). Estancias de 20 días a 3 meses que inicien entre el 1 de febrero y el 30 de junio de 2027, con plan de trabajo acordado con el destino. Primer plazo: 9 de noviembre de 2026 a las 23:59 (hora de Madrid); segundo plazo: 19 de abril de 2027.",
   "enlace": "https://auip.org/es/becas-auip/3106-becas-auip339",
   "contacto": "",
   "apoyos_inclusion": false
@@ -161,7 +161,7 @@ window.OFERTAS=[
   "fecha_limite": "2026-11-03",
   "plazas": "",
   "cubre": "Hasta 3,000 €: hasta 1,200 € de viaje internacional y 600 € por cada 30 días de estancia (máximo 90 días).",
-  "descripcion": "Para doctores (profesores, investigadores o gestores) de universidades latinoamericanas asociadas a la AUIP (verificar membresía de la UASD), con estancias de 30 días a 6 meses que inicien entre el 1 de febrero y el 30 de noviembre de 2027. Requiere título de doctor, CV de hasta 5 páginas, avales de ambas universidades y plan de actividades. Cierra el 3 de noviembre de 2026 a las 23:59 (hora de Madrid); confirmado en la página oficial de la UNICEN (auip.org no se pudo abrir).",
+  "descripcion": "Para doctores (profesores, investigadores o gestores) de universidades latinoamericanas asociadas a la AUIP (consulte si su universidad es miembro de la AUIP), con estancias de 30 días a 6 meses que inicien entre el 1 de febrero y el 30 de noviembre de 2027. Requiere título de doctor, CV de hasta 5 páginas, avales de ambas universidades y plan de actividades. Cierra el 3 de noviembre de 2026 a las 23:59 (hora de Madrid).",
   "enlace": "https://auip.org/es/becas-auip/3110-becas-auip341",
   "contacto": "",
   "apoyos_inclusion": false
@@ -241,7 +241,7 @@ window.OFERTAS=[
   "fecha_limite": "2026-11-20",
   "plazas": "",
   "cubre": "Beca MEXT: tasa de solicitud, cuota de ingreso, matrícula, estipendio mensual (147.000–148.000 JPY) y pasaje de ida y vuelta en clase económica",
-  "descripcion": "Se postula directamente a GRIPS marcando en el formulario la opción de beca asignada por GRIPS. Aplica a las maestrías MP1 y MP2 y a los doctorados G-cube, PA y STI. Requisitos MEXT: nacionalidad de un país con relaciones diplomáticas con Japón y menos de 35 años al 1 de abril de 2027. Formulario en línea hasta el 20 de noviembre de 2026 a las 17:00 hora de Japón (3:00 a. m. en RD); documentos de respaldo hasta el 27 de noviembre de 2026 a las 17:00 hora de Japón. Una sola solicitud por año. Revisar los requisitos de cada programa en la guía.",
+  "descripcion": "Se postula directamente a GRIPS marcando en el formulario la opción de beca asignada por GRIPS. Aplica a las maestrías MP1 y MP2 y a los doctorados G-cube, PA y STI. Requisitos MEXT: nacionalidad de un país con relaciones diplomáticas con Japón y menos de 35 años al 1 de abril de 2027. Formulario en línea hasta el 20 de noviembre de 2026 a las 17:00 hora de Japón (3:00 a. m. en RD); documentos de respaldo hasta el 27 de noviembre de 2026 a las 17:00 hora de Japón. Una sola solicitud por año. Los requisitos de cada programa están en la guía oficial.",
   "enlace": "https://www.grips.ac.jp/uploads/admissions/2026/07/GRIPS_AppGuide_2027rev.pdf",
   "contacto": "",
   "apoyos_inclusion": false
@@ -281,7 +281,7 @@ window.OFERTAS=[
   "fecha_limite": "2026-12-01",
   "plazas": "",
   "cubre": "",
-  "descripcion": "Estancia de un semestre en Cuenca, por convenio o como estudiante libre (también admite postgrado, con título apostillado). Requisitos: pasaporte, certificado de la universidad de origen, carta de auspicio si es por convenio, prueba de idioma si el español no es lengua materna y formulario en línea. La página indica '1 de diciembre' para el semestre febrero-junio sin poner el año: confirmar con la oficina internacional. No informa costos ni becas.",
+  "descripcion": "Estancia de un semestre en Cuenca, por convenio o como estudiante libre (también admite postgrado, con título apostillado). Requisitos: pasaporte, certificado de la universidad de origen, carta de auspicio si es por convenio, prueba de idioma si el español no es lengua materna y formulario en línea. Plazo de postulación para el semestre febrero-junio: 1 de diciembre. La página no informa costos ni becas; para más detalles, escribir a la oficina internacional de la universidad.",
   "enlace": "https://international.uazuay.edu.ec/estudiantes-extranjeros/requisitos-para-aplicar",
   "contacto": "",
   "apoyos_inclusion": false
@@ -301,7 +301,7 @@ window.OFERTAS=[
   "fecha_limite": "2026-12-15",
   "plazas": "Cohorte 2027-2029: 4 becas para países del programa, 8 para países socios y 4 para regiones prioritarias",
   "cubre": "1.400 €/mes hasta 24 meses (viaje, visado, instalación y manutención); los costos de participación se indican aparte",
-  "descripcion": "Maestría conjunta de 2 años. La beca solo se concede a quien ya tenga el título de grado antes del cierre. No pueden optar quienes ya tuvieron una beca Erasmus Mundus. Todos los documentos deben entregarse antes del 15 de diciembre de 2026 a las 23:59 GMT. RD es país socio; verificar si entra en el cupo de región prioritaria (Caribe).",
+  "descripcion": "Maestría conjunta de 2 años. La beca solo se concede a quien ya tenga el título de grado antes del cierre. No pueden optar quienes ya tuvieron una beca Erasmus Mundus. Todos los documentos deben entregarse antes del 15 de diciembre de 2026 a las 23:59 GMT. República Dominicana es país socio; consulte con el consorcio si aplica el cupo para la región del Caribe.",
   "enlace": "https://www.nohanet.org/masters",
   "contacto": "",
   "apoyos_inclusion": false
@@ -321,7 +321,7 @@ window.OFERTAS=[
   "fecha_limite": "2026-12-16",
   "plazas": "445 ofertas",
   "cubre": "",
-  "descripcion": "Convocatoria de becas del Gobierno dominicano marcada como 'Próximamente' en becas.gob.do al 2 de noviembre de 2026 (cierre indicado: 16 de diciembre de 2026; fecha de apertura no indicada). La ficha no detalla países, niveles, cobertura ni requisitos: revisar el portal cuando abra. Los días 9 y 16 de noviembre no se pudo volver a abrir la página: confirmar a mano.",
+  "descripcion": "Programa del Ministerio de la Juventud con 23,900 becas para formarse en ciencia, tecnología, ingeniería, arte y matemáticas. Se postula a través del Portal Nacional de Becas Tu Futuro (becas.gob.do). Fecha de cierre publicada: 16 de diciembre de 2026. Convocatoria pendiente de actualización: los requisitos, niveles y cobertura aún no están publicados en el portal; consulte la página oficial antes de postular.",
   "enlace": "https://becas.gob.do/convocatorias/50",
   "contacto": "",
   "apoyos_inclusion": false
@@ -341,7 +341,7 @@ window.OFERTAS=[
   "fecha_limite": "2026-12-20",
   "plazas": "",
   "cubre": "Beca Erasmus Mundus (la página del aviso no indica el importe)",
-  "descripcion": "Requisitos: primer título en un área afín, inglés acreditado y motivación académica en migraciones. Cierre para becas Erasmus Mundus y plazas sin tasa: 20 de diciembre de 2026 a las 23:59 CET; plazas autofinanciadas hasta el 15 de julio de 2027. Inicio en septiembre de 2027. La página no fija restricciones por nacionalidad: verificar que RD sea elegible.",
+  "descripcion": "Requisitos: primer título en un área afín, inglés acreditado y motivación académica en migraciones. Cierre para becas Erasmus Mundus y plazas sin tasa: 20 de diciembre de 2026 a las 23:59 CET; plazas autofinanciadas hasta el 15 de julio de 2027. Inicio en septiembre de 2027. La página no indica restricciones por nacionalidad.",
   "enlace": "https://www.emmir.org/post/applications-for-emmir-edition-14-are-now-open-here-s-what-you-need-to-know",
   "contacto": "",
   "apoyos_inclusion": false
@@ -401,7 +401,7 @@ window.OFERTAS=[
   "fecha_limite": "",
   "plazas": "",
   "cubre": "992 €/mes, seguro médico, de accidentes y de responsabilidad civil, ayuda de viaje y, en ciertos casos, subsidio de alquiler y familiar",
-  "descripcion": "Doble titulación en México y Alemania (inglés y español). RD figura en la lista de países elegibles EPOS. Requisitos EPOS: licenciatura (normalmente 4 años) con buenas notas, al menos 2 años de experiencia profesional relacionada, título de no más de 6 años. La página de ENREM indica que el plazo para becas DAAD es 'el 31 de enero de cada año' (en 2026 la ventana fue del 2 al 31 de enero), pero aún no publica la convocatoria 2027: fecha por confirmar.",
+  "descripcion": "Doble titulación en México y Alemania (inglés y español). RD figura en la lista de países elegibles EPOS. Requisitos EPOS: licenciatura (normalmente 4 años) con buenas notas, al menos 2 años de experiencia profesional relacionada, título de no más de 6 años. La página de ENREM indica que el plazo para becas DAAD es 'el 31 de enero de cada año' (en 2026 la ventana fue del 2 al 31 de enero), pero aún no ha publicado la convocatoria 2027: fecha pendiente de actualización.",
   "enlace": "https://www.th-koeln.de/en/spatial-development-and-infrastructure-systems/enrem-double-degree-masters-program--application_115722.php",
   "contacto": "",
   "apoyos_inclusion": false
@@ -441,7 +441,7 @@ window.OFERTAS=[
   "fecha_limite": "2027-01-07",
   "plazas": "",
   "cubre": "Exenciones parciales de matrícula y estipendios de manutención para estudiantes destacados (la convocatoria no da cifras). No está confirmado que haya becas Erasmus Mundus completas para la cohorte 2027.",
-  "descripcion": "Abierta a postulantes de todos los países, así que RD es elegible. Requisitos: licenciatura afín con promedio de 3.5 o más (se consideran otras carreras si hay compromiso ambiental demostrado) y dominio de inglés (TOEFL/IELTS). Se aplica con el formulario en línea de CEU. Fecha límite para quien pide ayuda financiera: 7 de enero de 2027 a las 23:59 CET. Verificar con el consorcio el tipo de beca disponible.",
+  "descripcion": "Abierta a postulantes de todos los países, así que RD es elegible. Requisitos: licenciatura afín con promedio de 3.5 o más (se consideran otras carreras si hay compromiso ambiental demostrado) y dominio de inglés (TOEFL/IELTS). Se aplica con el formulario en línea de CEU. Fecha límite para quien pide ayuda financiera: 7 de enero de 2027 a las 23:59 CET. El tipo de beca disponible se consulta con el consorcio.",
   "enlace": "https://mespom.eu/call-applications-2027-2029",
   "contacto": "coordinator@mespom.eu",
   "apoyos_inclusion": false
@@ -481,7 +481,7 @@ window.OFERTAS=[
   "fecha_limite": "2027-01-15",
   "plazas": "",
   "cubre": "Beca Erasmus Mundus (la página no da el monto).",
-  "descripcion": "Verificar que RD sea elegible para la beca (la página no menciona restricciones por país). Requisitos: licenciatura en humanidades, ciencias sociales o área afín, inglés acreditado (CAE/CPE, TOEFL o IELTS), título, notas, CV, 2 referencias y pasaporte. Se aplica en la herramienta común en línea del consorcio. Fecha límite para la beca: 15 de enero de 2027, sin hora indicada. Resultados a fines de marzo de 2027.",
+  "descripcion": "La página no menciona restricciones por país. Requisitos: licenciatura en humanidades, ciencias sociales o área afín, inglés acreditado (CAE/CPE, TOEFL o IELTS), título, notas, CV, 2 referencias y pasaporte. Se aplica en la herramienta común en línea del consorcio. Fecha límite para la beca: 15 de enero de 2027, sin hora indicada. Resultados a fines de marzo de 2027.",
   "enlace": "https://www.ff.upol.cz/en/euroculture/how-to-apply/",
   "contacto": "euroculture@rug.nl",
   "apoyos_inclusion": false
@@ -581,7 +581,7 @@ window.OFERTAS=[
   "fecha_limite": "2027-01-04",
   "plazas": "Hasta 20 becas Erasmus Mundus por año",
   "cubre": "Beca Erasmus Mundus según las reglas de la UE (la página consultada no indica el monto)",
-  "descripcion": "Maestría de 2 años (120 ECTS) en inglés, nivel B2 mínimo. Pide grado de al menos 180 ECTS en biología, ciencias ambientales, silvicultura, geografía, recursos naturales o afines. Primer periodo de solicitud: 28 de septiembre de 2026 al 4 de enero de 2027; segundo periodo: enero-febrero de 2027. La página no indica hora de cierre. Se postula en globe-master.eu. Verificar en el sitio del consorcio el monto de la beca y que RD sea elegible.",
+  "descripcion": "Maestría de 2 años (120 ECTS) en inglés, nivel B2 mínimo. Pide grado de al menos 180 ECTS en biología, ciencias ambientales, silvicultura, geografía, recursos naturales o afines. Primer periodo de solicitud: 28 de septiembre de 2026 al 4 de enero de 2027; segundo periodo: enero-febrero de 2027. La página no indica hora de cierre. Se postula en globe-master.eu. El monto de la beca y la elegibilidad por país se publican en el sitio del consorcio.",
   "enlace": "https://ciencias.ulisboa.pt/en/educational-offer/global-change-ecology-and-biodiversity-management",
   "contacto": "",
   "apoyos_inclusion": false
@@ -601,7 +601,7 @@ window.OFERTAS=[
   "fecha_limite": "2027-01-07",
   "plazas": "",
   "cubre": "Beca Erasmus Mundus (ver la sección «Fees & Fundings» del programa para montos)",
-  "descripcion": "Plazo para optar a beca Erasmus Mundus, para estudiantes de países asociados (no UE) y de países del programa: 7 de enero de 2027 a las 18:00 CET (13:00 en RD). Las solicitudes sin beca de estudiantes no UE ya están cerradas. La solicitud se presenta en línea y en papel en la misma fecha. Verificar en el sitio del programa los requisitos de idioma y que RD sea elegible.",
+  "descripcion": "Plazo para optar a beca Erasmus Mundus, para estudiantes de países asociados (no UE) y de países del programa: 7 de enero de 2027 a las 18:00 CET (13:00 en RD). Las solicitudes sin beca de estudiantes no UE ya están cerradas. La solicitud se presenta en línea y en papel en la misma fecha. Los requisitos de idioma y de elegibilidad están en el sitio del programa.",
   "enlace": "https://mastergeotech.uji.es/how-to-apply/dates-and-deadlines/",
   "contacto": "",
   "apoyos_inclusion": false
@@ -661,7 +661,7 @@ window.OFERTAS=[
   "fecha_limite": "2027-01-11",
   "plazas": "",
   "cubre": "Beca de un semestre de estudios a tiempo completo, sin título, en una universidad estadounidense, financiada por el Departamento de Estado. La página de la Embajada detalla la cobertura.",
-  "descripcion": "Para estudiantes universitarios de grado. Programa de un semestre (otoño 2027 o primavera 2028) que combina estudios, servicio comunitario y desarrollo profesional. Se postula en línea en globalugrad.org; cierra el 11 de enero de 2027 a las 23:59, hora del este de EE. UU. (00:59 del 12 de enero en RD). Revisar en la página de la Embajada los requisitos para República Dominicana (edad, año de estudios, índice e inglés).",
+  "descripcion": "Para estudiantes universitarios de grado. Programa de un semestre (otoño 2027 o primavera 2028) que combina estudios, servicio comunitario y desarrollo profesional. Se postula en línea en globalugrad.org; cierra el 11 de enero de 2027 a las 23:59, hora del este de EE. UU. (00:59 del 12 de enero en RD). Los requisitos para República Dominicana (edad, año de estudios, índice e inglés) están en la página de la Embajada.",
   "enlace": "https://do.usembassy.gov/es/programa-global-de-intercambio-para-estudiantes-universitarios-global-ugrad/",
   "contacto": "",
   "apoyos_inclusion": false
