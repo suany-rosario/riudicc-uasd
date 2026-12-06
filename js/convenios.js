@@ -44,5 +44,6 @@
   barras("convPaises",C.porPais,"var(--accent)");
   barras("convTipos",C.porTipo,"var(--s-in)");
 
-  $("convFuente").textContent=`Fuente: resoluciones del Consejo Universitario de la UASD, ${C.desde}–${C.hasta}, categoría «Convenios y cooperación internacional». Datos actualizados a ${C.corte}. Cuenta los convenios aprobados, ratificados o refrendados por el Consejo; no indica si siguen vigentes. Puerto Rico se muestra aparte de Estados Unidos. ${C.total-C.internacionales-C.nacionales} convenios sin país identificado en el acta se cuentan solo en el total.`;
+  const F=$("convFuente"), ln=(t,h)=>{const x=el("a",null,t); x.href=h; x.target="_blank"; x.rel="noopener noreferrer"; return x;};
+  F.append(`Fuente: datos públicos de la UASD, tomados de sus `, ln("estadísticas institucionales","https://uasd.edu.do/desarrollo-institucional/estadisticas-generales-pbi/"),` y de su `, ln("portal de transparencia","https://transparencia.uasd.edu.do/"),`. Actualizado a ${C.corte}.`);
 })();
