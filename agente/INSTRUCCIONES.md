@@ -39,9 +39,9 @@ nuevas entradas para el tablón (`data/ofertas.js`).
 - `entidad` es quien **otorga o patrocina** la beca (un ministerio, una embajada, una
   universidad, una fundación…), no el sitio donde se publica. Revisar la página o el
   afiche oficial para identificarlo. Si la convocatoria se tramita por otro canal, añadirlo
-  después de « · vía » para que se sepa dónde postular. Por ejemplo, las becas del
-  Portal Nacional de Becas (becas.gob.do) suelen ser de otros ministerios:
-  `"Ministerio de la Juventud · vía Portal Nacional de Becas Tu Futuro (MESCyT)"`.
+  después de « · postulación en … » para que se sepa dónde postular. Por ejemplo, las
+  becas que se tramitan en el Portal Nacional de Becas (becas.gob.do) suelen ser de otros
+  ministerios: `"Ministerio de la Juventud y ITLA · postulación en el Portal Nacional de Becas"`.
   Poner solo MESCyT cuando el propio MESCyT sea quien otorga la beca.
 - Opcional: borrar entradas vencidas hace más de 60 días.
 
@@ -78,14 +78,12 @@ Valores permitidos:
 - `modalidad`: Presencial · Virtual · Híbrida
 - `tipo_registro`: `convocatoria` (externa) u `oferta` (de una universidad de la red)
 - `apoyos_inclusion`: `true` si ofrece apoyos para poblaciones vulnerables
-- `portal` (opcional): `"becatufuturo"` para las becas del Gobierno dominicano que se
-  postulan en el Portal Nacional de Becas Tu Futuro (becas.gob.do). Esas fichas salen en la
-  sección «Becas del Gobierno dominicano (Beca Tu Futuro)» del tablón
-  (`tablon.html?fuente=becatufuturo`) y su botón dice «Postular en becas.gob.do». Se hace
-  una ficha por grupo de becas (por ejemplo, por institución), no una por cada curso, y
-  solo con datos confirmados en una fuente oficial (el portal o el ministerio que la otorga).
-  becas.gob.do no permite la lectura automática: si no se puede confirmar, no se publica y se
-  avisa en el correo.
+- Becas de ministerios dominicanos: una ficha por grupo de becas (por ejemplo, por
+  institución), no una por cada curso; título del tipo "Beca STEAM del Ministerio de la
+  Juventud – …". Resumir con palabras propias solo lo confirmado en la página oficial del
+  ministerio; no copiar textos, listados ni la marca del portal. El enlace lleva a la
+  página oficial donde se postula. becas.gob.do no permite la lectura automática: si un
+  dato no se puede confirmar, no se publica y se avisa en el correo.
 
 Lo que va entre `window.OFERTAS=` y el `;` final debe ser **JSON válido**.
 Antes de subir el cambio a `main`, ejecutar (si no dice «correcto», no se sube):
