@@ -82,8 +82,10 @@ Valores permitidos:
   institución), no una por cada curso; título del tipo "Beca STEAM del Ministerio de la
   Juventud – …". Resumir con palabras propias solo lo confirmado en la página oficial del
   ministerio; no copiar textos, listados ni la marca del portal. El enlace lleva a la
-  página oficial donde se postula. becas.gob.do no permite la lectura automática: si un
-  dato no se puede confirmar, no se publica y se avisa en el correo.
+  página oficial donde se postula. Cuando la postulación es en el Portal Nacional de
+  Becas (becas.gob.do), las **fechas de apertura y cierre** se toman del portal, que es la
+  fuente oficial. becas.gob.do no permite la lectura automática: si un dato no se puede
+  confirmar, no se publica y se avisa en el correo.
 
 Lo que va entre `window.OFERTAS=` y el `;` final debe ser **JSON válido**.
 Antes de subir el cambio a `main`, ejecutar (si no dice «correcto», no se sube):
