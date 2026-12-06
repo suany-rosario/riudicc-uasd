@@ -312,7 +312,7 @@ window.OFERTAS=[
   "tipo_registro": "convocatoria",
   "origen": "agente",
   "titulo": "Generación STEAM 2.0",
-  "entidad": "MESCyT – Portal Nacional de Becas",
+  "entidad": "Ministerio de la Juventud – Portal Nacional de Becas",
   "tipo": "Beca",
   "pais": "Varios",
   "nivel": "Todos",
