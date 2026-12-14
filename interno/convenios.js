@@ -1,7 +1,8 @@
 /* =====================================================================
    CONVENIOS DE LA UASD · USO INTERNO (Relaciones Internacionales)
    Fuente: resoluciones del Consejo Universitario 2018–2026 (base "Memoria UASD"),
-   categoría "Convenios y cooperación internacional". Extraído el 2026-10-31.
+   categoría "Convenios y cooperación internacional". Extraído el 2026-10-31;
+   actualizado el 2026-12-14 con las sesiones CU-2026-006 a CU-2026-011.
    Cada fila es un convenio aprobado, ratificado o refrendado por el Consejo.
    Los nombres salen del OCR de las actas y fueron revisados a mano; los que dicen
    "verificar", "sigla en el acta" o "nombre ilegible" deben cotejarse con el PDF.
@@ -9,6 +10,210 @@
    la Dirección General de Cooperación.
    ===================================================================== */
 window.CONVENIOS = [
+{
+"resolucion": "2026-314",
+"fecha": "2026-11-13",
+"anio": 2026,
+"contraparte": "Seguro Nacional de Salud (SeNaSa)",
+"pais": "República Dominicana",
+"ambito": "Nacional",
+"tipo": "Convenio marco",
+"decision": "Aprobación",
+"sesion": "CU-2026-011",
+"pag": 2
+},
+{
+"resolucion": "2026-313",
+"fecha": "2026-11-13",
+"anio": 2026,
+"contraparte": "Centro Latinoamericano de Administración para el Desarrollo (CLAD)",
+"pais": "Organismo internacional",
+"ambito": "Internacional",
+"tipo": "Convenio de colaboración",
+"decision": "Aprobación",
+"sesion": "CU-2026-011",
+"pag": 2
+},
+{
+"resolucion": "2026-299",
+"fecha": "2026-11-04",
+"anio": 2026,
+"contraparte": "Ministerio de Agricultura",
+"pais": "República Dominicana",
+"ambito": "Nacional",
+"tipo": "Acuerdo específico",
+"decision": "Aprobación",
+"sesion": "CU-2026-010",
+"pag": 4
+},
+{
+"resolucion": "2026-295",
+"fecha": "2026-11-04",
+"anio": 2026,
+"contraparte": "Universidad de Santander (UDES)",
+"pais": "Colombia",
+"ambito": "Internacional",
+"tipo": "Convenio marco",
+"decision": "Otra",
+"sesion": "CU-2026-010",
+"pag": 3
+},
+{
+"resolucion": "2026-294",
+"fecha": "2026-11-04",
+"anio": 2026,
+"contraparte": "Universidad Miguel Hernández de Elche",
+"pais": "España",
+"ambito": "Internacional",
+"tipo": "Convenio marco",
+"decision": "Aprobación",
+"sesion": "CU-2026-010",
+"pag": 2
+},
+{
+"resolucion": "2026-292",
+"fecha": "2026-10-21",
+"anio": 2026,
+"contraparte": "Centro Nacional de Ciberseguridad (CNCS)",
+"pais": "República Dominicana",
+"ambito": "Nacional",
+"tipo": "Acuerdo específico",
+"decision": "Aprobación",
+"sesion": "CU-2026-009",
+"pag": 7
+},
+{
+"resolucion": "2026-291",
+"fecha": "2026-10-21",
+"anio": 2026,
+"contraparte": "Project HOPE - The People-to-People Health Foundation",
+"pais": "Estados Unidos",
+"ambito": "Internacional",
+"tipo": "Acuerdo específico",
+"decision": "Aprobación",
+"sesion": "CU-2026-009",
+"pag": 7
+},
+{
+"resolucion": "2026-257",
+"fecha": "2026-10-07",
+"anio": 2026,
+"contraparte": "Seguro Nacional de Salud (SeNaSa)",
+"pais": "República Dominicana",
+"ambito": "Nacional",
+"tipo": "Convenio de colaboración",
+"decision": "Aprobación",
+"sesion": "CU-2026-008",
+"pag": 6
+},
+{
+"resolucion": "2026-256",
+"fecha": "2026-10-07",
+"anio": 2026,
+"contraparte": "Ministerio de Turismo (MITUR)",
+"pais": "República Dominicana",
+"ambito": "Nacional",
+"tipo": "Convenio marco",
+"decision": "Aprobación",
+"sesion": "CU-2026-008",
+"pag": 6
+},
+{
+"resolucion": "2026-255",
+"fecha": "2026-10-07",
+"anio": 2026,
+"contraparte": "Junta Agroempresarial Dominicana (JAD)",
+"pais": "República Dominicana",
+"ambito": "Nacional",
+"tipo": "Convenio de colaboración",
+"decision": "Aprobación",
+"sesion": "CU-2026-008",
+"pag": 5
+},
+{
+"resolucion": "2026-254",
+"fecha": "2026-10-07",
+"anio": 2026,
+"contraparte": "Dirección General de Contabilidad Gubernamental (DIGECOG)",
+"pais": "República Dominicana",
+"ambito": "Nacional",
+"tipo": "Convenio de colaboración",
+"decision": "Aprobación",
+"sesion": "CU-2026-008",
+"pag": 5
+},
+{
+"resolucion": "2026-253",
+"fecha": "2026-10-07",
+"anio": 2026,
+"contraparte": "Parque Zoológico Nacional Arq. Manuel Valverde Podestá (ZooDom)",
+"pais": "República Dominicana",
+"ambito": "Nacional",
+"tipo": "Convenio de colaboración",
+"decision": "Aprobación",
+"sesion": "CU-2026-008",
+"pag": 5
+},
+{
+"resolucion": "2026-252",
+"fecha": "2026-10-07",
+"anio": 2026,
+"contraparte": "Instituto Nacional de Administración Pública (INAP)",
+"pais": "República Dominicana",
+"ambito": "Nacional",
+"tipo": "Convenio de colaboración",
+"decision": "Ratificación",
+"sesion": "CU-2026-008",
+"pag": 4
+},
+{
+"resolucion": "2026-251",
+"fecha": "2026-10-07",
+"anio": 2026,
+"contraparte": "Ministerio de Salud Pública y Asistencia Social (MISPAS)",
+"pais": "República Dominicana",
+"ambito": "Nacional",
+"tipo": "Convenio marco",
+"decision": "Aprobación",
+"sesion": "CU-2026-008",
+"pag": 4
+},
+{
+"resolucion": "2026-210",
+"fecha": "2026-09-21",
+"anio": 2026,
+"contraparte": "Ministerio de Salud Pública y Asistencia Social (MISPAS)",
+"pais": "República Dominicana",
+"ambito": "Nacional",
+"tipo": "Convenio marco",
+"decision": "Aprobación",
+"sesion": "CU-2026-007",
+"pag": 5
+},
+{
+"resolucion": "2026-202",
+"fecha": "2026-09-02",
+"anio": 2026,
+"contraparte": "Instituto Nacional de Recursos Hidráulicos (INDRHI)",
+"pais": "República Dominicana",
+"ambito": "Nacional",
+"tipo": "Acuerdo específico",
+"decision": "Aprobación",
+"sesion": "CU-2026-006",
+"pag": 5
+},
+{
+"resolucion": "2026-195",
+"fecha": "2026-09-02",
+"anio": 2026,
+"contraparte": "Ministerio de la Presidencia (MINPRE)",
+"pais": "República Dominicana",
+"ambito": "Nacional",
+"tipo": "Convenio de colaboración",
+"decision": "Aprobación",
+"sesion": "CU-2026-006",
+"pag": 2
+},
 {
 "resolucion": "2026-087",
 "fecha": "2026-04-22",

@@ -1,12 +1,12 @@
 /* Convenios de la UASD · versión pública para el observatorio (solo cifras agregadas).
    Generado con agente/convenios_publicos.py desde interno/convenios.js. No editar a mano. */
 window.CONVENIOS_PUB = {
- "corte": "abril de 2026",
+ "corte": "noviembre de 2026",
  "desde": 2018,
  "hasta": 2026,
- "total": 228,
- "internacionales": 90,
- "nacionales": 134,
+ "total": 245,
+ "internacionales": 94,
+ "nacionales": 147,
  "paises": 22,
  "porAnio": [
   {
@@ -59,19 +59,19 @@ window.CONVENIOS_PUB = {
   },
   {
    "anio": 2026,
-   "internacional": 4,
-   "nacional": 9,
+   "internacional": 8,
+   "nacional": 22,
    "otros": 0
   }
  ],
  "porPais": [
   {
    "k": "España",
-   "n": 16
+   "n": 17
   },
   {
    "k": "Estados Unidos",
-   "n": 16
+   "n": 17
   },
   {
    "k": "Italia",
@@ -79,11 +79,11 @@ window.CONVENIOS_PUB = {
   },
   {
    "k": "Organismos internacionales y UE",
-   "n": 9
+   "n": 10
   },
   {
    "k": "Colombia",
-   "n": 6
+   "n": 7
   },
   {
    "k": "Cuba",
@@ -161,15 +161,15 @@ window.CONVENIOS_PUB = {
  "porTipo": [
   {
    "k": "Convenio de colaboración",
-   "n": 141
+   "n": 148
   },
   {
    "k": "Convenio marco",
-   "n": 50
+   "n": 56
   },
   {
    "k": "Acuerdo específico",
-   "n": 16
+   "n": 20
   },
   {
    "k": "Adenda / renovación",
