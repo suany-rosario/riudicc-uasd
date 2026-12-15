@@ -79,3 +79,16 @@ footer.site{background:var(--navy)!important;border-top:4px solid #17499E;border
 }
 .c-piloto{margin:0;background:var(--accent-soft);border-radius:10px;padding:10px 14px;font-size:14px;color:var(--ink)}
 .t-ayuda{margin:18px 0 0;text-align:center;color:var(--muted);font-size:14.5px}
+
+/* ---------- Testimonios (index.html#testimonios) ---------- */
+.tm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;align-items:start}
+.tm{background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:grid}
+.tm-foto{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--sunk)}
+.tm-body{padding:16px 18px 18px;display:grid;gap:8px}
+.tm-body h3{font:700 19px/1.2 var(--f-display);margin:0}
+.tm-mov{margin:0;font-size:14px;color:var(--muted)}
+.tm-frase{margin:4px 0 0;font-size:15.5px;line-height:1.5;color:var(--ink)}
+.tm-mas summary{cursor:pointer;color:var(--accent);font-weight:600;font-size:14.5px;margin-top:4px}
+.tm-mas p{margin:10px 0 0;font-size:14.5px;line-height:1.6;color:var(--ink)}
+.tm-consejo{background:var(--accent-soft);border-radius:8px;padding:10px 12px}
+.tm-fuente{margin:18px 0 0;font-size:14px;color:var(--muted)}

@@ -16,6 +16,7 @@ copiando la carpeta tal cual.
 | --- | --- |
 | `index.html` | Portada: qué es RIUDICC, la UASD en la red, próximas convocatorias, el **observatorio** (panorama UNESCO + la UASD en cifras) y **contacto** (información, dudas, propuestas de convocatorias, movilidades y sugerencias; arma un correo al micro-observatorio). |
 | `interno/index.html` | **Panel de Relaciones Internacionales** (piloto): convenios, registro de movilidad y proyectos internacionales. No se indexa en buscadores; se protegerá con Cloudflare Access. |
+| `data/testimonios.js` | **Testimonios** de estudiantes de la UASD (sección `#testimonios` de la portada; fotos en `img/testimonios/`). Copia de los publicados con permiso en la Comunidad RIUDICC. |
 | `tablon.html` | **Convocatorias** (el tablón): becas, intercambios, cursos y estancias a los que pueden acceder estudiantes de la República Dominicana, más las ofertas de la red, con filtros, un enlace a Contacto y formulario para proponer ofertas. |
 | `formulario.html` | Formulario anónimo de **registro de movilidad**. **Sin enlazar** desde el portal hasta que se conecte a su hoja de Google (`formularioEndpoint`). |
 
