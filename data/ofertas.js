@@ -4,7 +4,7 @@
      una persona del equipo revisa y aprueba el cambio (ver agente/INSTRUCCIONES.md).
    - Formato: lo que va entre "window.OFERTAS=" y el ";" final es JSON válido.
    - Las convocatorias vencidas se ocultan solas; se pueden borrar de vez en cuando.
-   Última revisión: 2026-12-15. */
+   Última revisión: 2026-12-16. */
 window.OFERTAS=[
  {
   "id": "erasmus-mundus-maestrias-2027",
@@ -1123,6 +1123,26 @@ window.OFERTAS=[
   "cubre": "Beca parcial: la OEA y la universidad aportan 3,400 dólares de los 3,800 que cuesta el programa (alrededor del 89 %). La persona becada paga 400 dólares. No cubre materiales, equipos ni internet.",
   "descripcion": "Para jóvenes profesionales y emprendedores, ciudadanos o residentes permanentes de un país miembro de la OEA (excepto Chile), incluida República Dominicana, con una idea de negocio o una pequeña empresa en marcha y experiencia en gestión empresarial. El curso de este año se centra en innovación frente al cambio climático (ODS 13). Es 100 % en línea y en inglés, del 16 de marzo al 22 de junio de 2027, con al menos 4.5 horas semanales. Si el inglés no es tu lengua materna, se pide TOEFL iBT 79, IELTS 6.5 o estudios recientes en inglés. Se sube un solo PDF (máximo 5 MB, en inglés) con identificación, CV, un párrafo con la idea de negocio, prueba de inglés y comprobante de que dispones de los 400 dólares. No pueden postular quienes ya tengan una beca de la OEA. Resultados en febrero de 2027.",
   "enlace": "https://www.oas.org/en/scholarships/PAEC/2026/2026-2027%20OAS%20-%20The%20UDD%20Scholarship%20Program%20Announcement.pdf",
+  "contacto": "",
+  "apoyos_inclusion": false
+ },
+ {
+  "id": "china-csc-tongji-posgrado-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "manual",
+  "titulo": "Beca del Gobierno chino – Programa de posgrado de alto nivel en la Universidad Tongji (ingreso septiembre de 2027)",
+  "entidad": "Gobierno de la República Popular China · postulación en la Universidad Tongji",
+  "tipo": "Beca",
+  "pais": "China",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Todas (según los programas de maestría y doctorado de Tongji)",
+  "fecha_limite": "2026-12-20",
+  "plazas": "",
+  "cubre": "Matrícula, alojamiento en el campus (o ayuda para vivienda fuera del campus) y seguro médico integral (la página no detalla el monto de la asignación mensual)",
+  "descripcion": "Beca del Gobierno chino para maestría y doctorado con inicio en septiembre de 2027 en la Universidad Tongji (Shanghái). Abierta a personas de nacionalidad no china con buena salud: hasta 35 años para maestría y hasta 40 para doctorado. No se puede tener otra beca del Gobierno chino al mismo tiempo. El plazo de solicitud va del 25 de octubre al 20 de diciembre de 2026 (la página no indica la hora). Requisitos, programas y forma de postular en la web oficial de admisión de Tongji.",
+  "enlace": "https://study.tongji.edu.cn/en/ADMISSION/Application_Information_Updates.htm",
   "contacto": "",
   "apoyos_inclusion": false
  }
