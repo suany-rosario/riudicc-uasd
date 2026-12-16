@@ -58,3 +58,28 @@
 .miga{font:600 13px/1.3 var(--f-body);letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
 .miga a{color:var(--accent);text-decoration:none}
 .miga a:hover{text-decoration:underline}
+
+/* Calendario de becas anuales */
+.sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.cal-meses{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:6px}
+.cal-mes{position:relative;overflow:hidden;display:grid;justify-items:center;gap:2px;padding:10px 4px 12px;border:1.5px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font:inherit;cursor:pointer;min-width:0}
+.cal-mes b{font:700 14px/1 var(--f-display)}
+.cal-mes small{font:500 12px/1 var(--f-mono);color:var(--muted)}
+.cal-mes .cal-nivel{position:absolute;left:0;right:0;bottom:0;height:5px;background:var(--accent);opacity:calc(.15 + var(--n,0)*.85)}
+.cal-mes.todos{grid-column:span 1;background:var(--sunk)}
+.cal-mes.todos b{font-size:12.5px;text-align:center}
+.cal-mes.hoy{border-color:var(--accent)}
+.cal-mes.hoy::before{content:"Hoy";position:absolute;top:3px;right:5px;font:700 9px/1 var(--f-body);letter-spacing:.05em;text-transform:uppercase;color:var(--accent)}
+.cal-mes[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.cal-mes[aria-pressed="true"] small,.cal-mes[aria-pressed="true"].hoy::before{color:#fff}
+.cal-mes:focus-visible{outline:none;box-shadow:0 0 0 4px var(--accent-soft)}
+.cal-nota{margin:0;font-size:14px;color:var(--muted);max-width:75ch}
+.cal-estado{font:600 11.5px/1 var(--f-body);letter-spacing:.04em;padding:5px 9px;border-radius:999px;background:var(--sunk);color:var(--muted)}
+.cal-estado.ahora{background:color-mix(in srgb,var(--hilo-verde) 22%,transparent);color:var(--t-verde)}
+.cal-estado.pronto{background:color-mix(in srgb,var(--t-coral) 14%,transparent);color:var(--t-coral)}
+.cal-barra{display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:auto 8px;grid-auto-flow:column;gap:3px 3px}
+.cal-barra i{font:500 10px/1 var(--f-mono);color:var(--muted);text-align:center;font-style:normal}
+.cal-barra span{border-radius:3px;background:var(--sunk)}
+.cal-barra span.on{background:var(--accent)}
+.cal-barra span.hoy{outline:2px solid var(--ink);outline-offset:1px}
+@media (max-width:760px){.cal-meses{grid-template-columns:repeat(4,minmax(0,1fr))}.cal-mes.todos{grid-column:1/-1;display:flex;justify-content:center;gap:10px;align-items:baseline}}
