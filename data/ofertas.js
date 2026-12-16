@@ -1105,5 +1105,25 @@ window.OFERTAS=[
   "enlace": "https://oei.int/oficinas/secretaria-general/programas/programa-paulo-freire-2/#nueva-convocatoria-2027",
   "contacto": "educacion_superior@oei.es",
   "apoyos_inclusion": false
+ },
+ {
+  "id": "oea-udd-dlab-innovacion-emprendimiento-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "manual",
+  "titulo": "Beca OEA–Universidad del Desarrollo: certificado dLab Global en Innovación y Emprendimiento 2027 (en línea, en inglés)",
+  "entidad": "OEA (Programa PAEC) y Universidad del Desarrollo (Chile)",
+  "tipo": "Curso corto",
+  "pais": "Chile",
+  "nivel": "Todos",
+  "modalidad": "Virtual",
+  "area": "Innovación y emprendimiento",
+  "fecha_limite": "2027-01-31",
+  "plazas": "",
+  "cubre": "Beca parcial: la OEA y la universidad aportan 3,400 dólares de los 3,800 que cuesta el programa (alrededor del 89 %). La persona becada paga 400 dólares. No cubre materiales, equipos ni internet.",
+  "descripcion": "Para jóvenes profesionales y emprendedores, ciudadanos o residentes permanentes de un país miembro de la OEA (excepto Chile), incluida República Dominicana, con una idea de negocio o una pequeña empresa en marcha y experiencia en gestión empresarial. El curso de este año se centra en innovación frente al cambio climático (ODS 13). Es 100 % en línea y en inglés, del 16 de marzo al 22 de junio de 2027, con al menos 4.5 horas semanales. Si el inglés no es tu lengua materna, se pide TOEFL iBT 79, IELTS 6.5 o estudios recientes en inglés. Se sube un solo PDF (máximo 5 MB, en inglés) con identificación, CV, un párrafo con la idea de negocio, prueba de inglés y comprobante de que dispones de los 400 dólares. No pueden postular quienes ya tengan una beca de la OEA. Resultados en febrero de 2027.",
+  "enlace": "https://www.oas.org/es/becas/",
+  "contacto": "",
+  "apoyos_inclusion": false
  }
 ];
