@@ -1124,7 +1124,8 @@ window.OFERTAS=[
   "descripcion": "Para jóvenes profesionales y emprendedores, ciudadanos o residentes permanentes de un país miembro de la OEA (excepto Chile), incluida República Dominicana, con una idea de negocio o una pequeña empresa en marcha y experiencia en gestión empresarial. El curso de este año se centra en innovación frente al cambio climático (ODS 13). Es 100 % en línea y en inglés, del 16 de marzo al 22 de junio de 2027, con al menos 4.5 horas semanales. Si el inglés no es tu lengua materna, se pide TOEFL iBT 79, IELTS 6.5 o estudios recientes en inglés. Se sube un solo PDF (máximo 5 MB, en inglés) con identificación, CV, un párrafo con la idea de negocio, prueba de inglés y comprobante de que dispones de los 400 dólares. No pueden postular quienes ya tengan una beca de la OEA. Resultados en febrero de 2027.",
   "enlace": "https://www.oas.org/en/scholarships/PAEC/2026/2026-2027%20OAS%20-%20The%20UDD%20Scholarship%20Program%20Announcement.pdf",
   "contacto": "",
-  "apoyos_inclusion": false
+  "apoyos_inclusion": false,
+  "nota": "Beca parcial, no cubre el 100 %: la persona becada paga 400 dólares."
  },
  {
   "id": "china-csc-tongji-posgrado-2027",

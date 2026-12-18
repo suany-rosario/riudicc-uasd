@@ -8,7 +8,7 @@
    Revisa las fechas cada vez que el programa publique su nueva convocatoria y actualiza "revisado".
    Lo que va después del signo igual y antes del ";" final es JSON válido. */
 window.CALENDARIO={
- "revisado": "2026-12-16",
+ "revisado": "2026-12-17",
  "programas": [
   {
    "id": "mescyt-internacionales",
@@ -16,7 +16,10 @@ window.CALENDARIO={
    "entidad": "Ministerio de Educación Superior, Ciencia y Tecnología (MESCyT)",
    "destino": "Varios países",
    "nivel": "Grado y postgrado",
-   "meses": [1, 2],
+   "meses": [
+    1,
+    2
+   ],
    "cuando": "En 2026 estuvo abierta del 30 de enero al 19 de febrero, con unas 1,800 becas de postgrado en el extranjero.",
    "preparar": "Índice mínimo de 80/100 o 3/4, récord de notas y título, cédula y pasaporte, currículum de 2 páginas, carta de propósitos y certificado de idioma si el programa no es en español.",
    "enlace": "https://mescyt.gob.do/becas/internacionales/"
@@ -27,7 +30,12 @@ window.CALENDARIO={
    "entidad": "Fundación Carolina (España)",
    "destino": "España",
    "nivel": "Postgrado, doctorado y estancias",
-   "meses": [1, 2, 3, 4],
+   "meses": [
+    1,
+    2,
+    3,
+    4
+   ],
    "cuando": "En 2026 abrió el 12 de enero. Postgrado cerró el 2 de marzo y doctorado, estancias cortas y movilidad de profesorado el 9 de abril.",
    "preparar": "Elegir el máster o programa en el catálogo de la Fundación, tener el título y el expediente académico. La solicitud es en línea.",
    "enlace": "https://www.fundacioncarolina.es/"
@@ -38,7 +46,13 @@ window.CALENDARIO={
    "entidad": "Embajada de Estados Unidos en Santo Domingo (con el MESCyT)",
    "destino": "Estados Unidos",
    "nivel": "Postgrado y profesores universitarios",
-   "meses": [1, 2, 3, 4, 5],
+   "meses": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
    "cuando": "La última convocatoria (candidatos independientes, MESCyT y profesores universitarios) estuvo abierta hasta mayo de 2026.",
    "preparar": "Título de grado con índice mínimo de 3.0, inglés fluido oral y escrito, y compromiso de volver al país dos años al terminar. Los profesores necesitan la nominación de su universidad.",
    "enlace": "https://do.usembassy.gov/es/programa-fulbright/"
@@ -49,7 +63,10 @@ window.CALENDARIO={
    "entidad": "Departamento de Estado de EE. UU. · Embajada en Santo Domingo",
    "destino": "Estados Unidos",
    "nivel": "Grado",
-   "meses": [12, 1],
+   "meses": [
+    12,
+    1
+   ],
    "cuando": "La convocatoria 2027-2028 cierra el 11 de enero de 2027.",
    "preparar": "Estar matriculado a tiempo completo en una carrera de grado, tener buen índice y nivel de inglés, y experiencia de liderazgo o servicio comunitario.",
    "enlace": "https://do.usembassy.gov/es/programa-global-de-intercambio-para-estudiantes-universitarios-global-ugrad/"
@@ -60,7 +77,10 @@ window.CALENDARIO={
    "entidad": "Gobierno de Corea (NIIED) · Embajada de Corea",
    "destino": "Corea del Sur",
    "nivel": "Postgrado",
-   "meses": [2, 3],
+   "meses": [
+    2,
+    3
+   ],
    "cuando": "En 2026 la guía salió en febrero y las embajadas recibieron solicitudes hasta el 25 de febrero. República Dominicana tuvo 4 plazas por la vía de la embajada.",
    "preparar": "Título y notas, cartas de recomendación, plan de estudios y documentos apostillados. La solicitud se sube en studyinkorea.go.kr.",
    "enlace": "https://studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1"
@@ -71,7 +91,10 @@ window.CALENDARIO={
    "entidad": "Gobierno de Corea (NIIED) · Embajada de Corea",
    "destino": "Corea del Sur",
    "nivel": "Grado",
-   "meses": [9, 10],
+   "meses": [
+    9,
+    10
+   ],
    "cuando": "La Embajada de Corea en República Dominicana publicó la convocatoria 2027 el 11 de septiembre de 2026.",
    "preparar": "Bachillerato terminado (o por terminar) con buenas notas y documentos apostillados. Incluye un año de coreano antes de la carrera.",
    "enlace": "https://studyinkorea.go.kr/ko/plan/scholarship.do?tab=gks-tab1"
@@ -82,7 +105,11 @@ window.CALENDARIO={
    "entidad": "Ministerio de Educación de Japón (MEXT) · Embajada de Japón",
    "destino": "Japón",
    "nivel": "Grado, postgrado y formación técnica",
-   "meses": [4, 5, 6],
+   "meses": [
+    4,
+    5,
+    6
+   ],
    "cuando": "Para empezar en 2027, las embajadas de la región abrieron en abril de 2026 y cerraron entre mayo y junio.",
    "preparar": "Notas altas, buen inglés o japonés y, para postgrado, un plan de investigación. Hay examen escrito y entrevista en la embajada.",
    "enlace": "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/examination.html"
@@ -93,7 +120,13 @@ window.CALENDARIO={
    "entidad": "Consejo de Becas de China (CSC)",
    "destino": "China",
    "nivel": "Grado y postgrado",
-   "meses": [11, 12, 1, 2, 3],
+   "meses": [
+    11,
+    12,
+    1,
+    2,
+    3
+   ],
    "cuando": "Depende de la vía. Para 2027-2028, varias embajadas de China en la región abrieron en noviembre de 2026, y muchas universidades chinas reciben solicitudes directas entre noviembre y marzo.",
    "preparar": "Carta de preadmisión de una universidad china, certificado de inglés (IELTS o TOEFL) o de chino (HSK), y examen médico. Límite de edad: 35 años para maestría y 40 para doctorado.",
    "enlace": "https://www.campuschina.org/"
@@ -104,7 +137,10 @@ window.CALENDARIO={
    "entidad": "UNESCO y Gobierno de China · Comisión Nacional Dominicana para la UNESCO",
    "destino": "China",
    "nivel": "Postgrado e investigadores",
-   "meses": [12, 1],
+   "meses": [
+    12,
+    1
+   ],
    "cuando": "Para 2027-2028, las candidaturas se entregan a la Comisión Nacional Dominicana para la UNESCO hasta el 28 de enero de 2027.",
    "preparar": "Carta de preadmisión de una universidad china y registro en campuschina.org. No se aceptan candidaturas individuales a la UNESCO.",
    "enlace": "https://www.unesco.org/en/fellowships/greatwall"
@@ -115,7 +151,11 @@ window.CALENDARIO={
    "entidad": "Gobierno del Reino Unido · Embajada británica",
    "destino": "Reino Unido",
    "nivel": "Maestría de un año",
-   "meses": [8, 9, 10],
+   "meses": [
+    8,
+    9,
+    10
+   ],
    "cuando": "La convocatoria 2027-2028 estuvo abierta del 4 de agosto al 6 de octubre de 2026.",
    "preparar": "Al menos dos años de experiencia laboral (unas 2,800 horas), tres maestrías elegidas en universidades del Reino Unido y una oferta de admisión sin condiciones antes del plazo de Chevening.",
    "enlace": "https://www.chevening.org/Dominican-Republic"
@@ -126,7 +166,12 @@ window.CALENDARIO={
    "entidad": "Unión Europea",
    "destino": "Varios países de Europa",
    "nivel": "Maestría",
-   "meses": [10, 11, 12, 1],
+   "meses": [
+    10,
+    11,
+    12,
+    1
+   ],
    "cuando": "Cada maestría tiene su plazo; la mayoría recibe solicitudes entre octubre y enero para empezar el curso siguiente.",
    "preparar": "Elegir la maestría en el catálogo oficial, título de grado (o último año de carrera) y certificado de idioma. Se postula directamente a cada maestría.",
    "enlace": "https://www.eacea.ec.europa.eu/scholarships/erasmus-mundus-catalogue_en"
@@ -137,7 +182,12 @@ window.CALENDARIO={
    "entidad": "Servicio Alemán de Intercambio Académico (DAAD)",
    "destino": "Alemania",
    "nivel": "Maestría y doctorado",
-   "meses": [7, 8, 9, 10],
+   "meses": [
+    7,
+    8,
+    9,
+    10
+   ],
    "cuando": "La mayoría de los posgrados de la lista EPOS recibe solicitudes en el segundo semestre del año anterior al inicio.",
    "preparar": "Al menos dos años de experiencia profesional, elegir de uno a tres posgrados de la lista EPOS y certificado de inglés o alemán. La solicitud se envía a la universidad alemana.",
    "enlace": "https://www.daad.de/epos"
@@ -148,7 +198,10 @@ window.CALENDARIO={
    "entidad": "Agencia Mexicana de Cooperación Internacional para el Desarrollo (AMEXCID)",
    "destino": "México",
    "nivel": "Postgrado y movilidad",
-   "meses": [5, 6],
+   "meses": [
+    5,
+    6
+   ],
    "cuando": "Suele abrir en primavera; la convocatoria 2026 cerró en junio.",
    "preparar": "Carta de aceptación de una universidad mexicana antes de postular: sin ella la solicitud no se acepta.",
    "enlace": "https://www.gob.mx/amexcid/acciones-y-programas/becas-para-extranjeros-29785"
@@ -159,9 +212,34 @@ window.CALENDARIO={
    "entidad": "Organización de los Estados Americanos (OEA)",
    "destino": "Países de las Américas",
    "nivel": "Postgrado",
-   "meses": [1, 2, 3, 4],
+   "meses": [
+    1,
+    2,
+    3,
+    4
+   ],
    "cuando": "Suele abrir en enero y cerrar entre marzo y abril. La OEA publica además otras becas con universidades socias a lo largo del año.",
    "preparar": "Admisión en un programa de un país miembro distinto del tuyo, título y notas, y cartas de recomendación.",
+   "enlace": "https://www.oas.org/es/becas/"
+  },
+  {
+   "id": "oea-paec",
+   "titulo": "Becas de la OEA con universidades socias (PAEC)",
+   "entidad": "Organización de los Estados Americanos (OEA) y universidades socias",
+   "destino": "Varios países (muchas a distancia)",
+   "nivel": "Postgrado y certificados",
+   "meses": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    1
+   ],
+   "cuando": "Hay convocatorias a lo largo del año. En 2026: Universidad Europea cerró el 30 de septiembre; UNIR, EP Newman y UNIR México en octubre; American University (LL.M.) el 1 y el 30 de noviembre; Secihti-OEA (México) el 30 de noviembre; y la Universidad del Desarrollo (Chile) cierra el 31 de enero de 2027.",
+   "preparar": "Conseguir antes la admisión en el programa, calcular cuánto tendrás que pagar tú y tener un comprobante de fondos si lo piden. No pueden postular quienes ya tienen una beca de la OEA.",
+   "nota": "Beca parcial, no cubre el 100 %. Las becas de la OEA con universidades socias suelen cubrir solo una parte de la matrícula (a menudo entre el 50 % y el 60 %) y la persona becada paga el resto. Revisa el porcentaje exacto en cada convocatoria antes de postular. Ejemplo: en American University Washington College of Law la beca es el 50 % de la matrícula.",
    "enlace": "https://www.oas.org/es/becas/"
   },
   {
@@ -170,7 +248,10 @@ window.CALENDARIO={
    "entidad": "Gobierno de Turquía",
    "destino": "Turquía",
    "nivel": "Grado y postgrado",
-   "meses": [1, 2],
+   "meses": [
+    1,
+    2
+   ],
    "cuando": "Suele abrir el 10 de enero y cerrar el 20 de febrero.",
    "preparar": "Notas y títulos, carta de motivación y elección de universidades. Incluye un año de turco.",
    "enlace": "https://www.turkiyeburslari.gov.tr/"

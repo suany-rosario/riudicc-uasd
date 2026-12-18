@@ -50,6 +50,7 @@
     const h=el("h3",null,o.titulo);
     const meta=el("p","t-meta",[o.entidad,o.pais,o.nivel,o.modalidad].filter(Boolean).join(" · "));
     c.append(top,plazo,h,meta);
+    if(o.nota) c.append(el("p","nota-parcial",o.nota));
     if(o.cubre){ const p=el("p","t-cubre"); p.append(el("b",null,"Cubre: "),o.cubre); c.append(p); }
     if(o.plazas){ const p=el("p","t-cubre"); p.append(el("b",null,"Becas disponibles: "),o.plazas); c.append(p); }
     if(o.descripcion){ const d=el("details","t-desc"); d.append(el("summary",null,"Requisitos y detalles"), el("p",null,o.descripcion)); if(o.area) d.append(el("p","t-meta","Área: "+o.area)); if(o.contacto) d.append(el("p","t-meta","Contacto: "+o.contacto)); c.append(d); }
