@@ -223,24 +223,92 @@ window.CALENDARIO={
    "enlace": "https://www.oas.org/es/becas/"
   },
   {
-   "id": "oea-paec",
-   "titulo": "Becas de la OEA con universidades socias (PAEC)",
-   "entidad": "Organización de los Estados Americanos (OEA) y universidades socias",
-   "destino": "Varios países (muchas a distancia)",
-   "nivel": "Postgrado y certificados",
+   "id": "oea-universidad-europea",
+   "titulo": "Becas OEA–Universidad Europea: maestrías en línea",
+   "entidad": "OEA (PAEC) y Universidad Europea (España)",
+   "destino": "España (a distancia)",
+   "nivel": "Maestría",
    "meses": [
+    2,
+    3,
+    4,
+    6,
     7,
     8,
+    9
+   ],
+   "cuando": "Dos convocatorias al año. En 2026: la primera del 19 de febrero al 13 de abril y la segunda del 1 de junio al 30 de septiembre, con 75 descuentos en cada una.",
+   "preparar": "Elegir la maestría, conseguir la carta de admisión definitiva de la universidad y calcular el 50 % que pagarás tú (en 2026 las maestrías costaban entre unos 6,600 y 8,200 euros antes del descuento).",
+   "nota": "Beca parcial, no cubre el 100 %: es un descuento del 50 % de la matrícula. La persona becada paga el otro 50 % y los demás gastos.",
+   "enlace": "https://www.oas.org/en/scholarships/PAEC/2026/OEA-UE%20Scholarship%20Announcement%20-%20Spring%20y%20Fall%202026%20-%20FINAL.pdf"
+  },
+  {
+   "id": "oea-unir-newman",
+   "titulo": "Becas OEA–UNIR, EP Newman y UNIR México: grados, maestrías y cursos en línea",
+   "entidad": "OEA (PAEC), Universidad Internacional de La Rioja (UNIR), Escuela de Posgrado Newman (Perú) y UNIR México",
+   "destino": "España, Perú y México (a distancia)",
+   "nivel": "Grado, maestría y formación permanente",
+   "meses": [
+    2,
+    3,
+    4,
     9,
+    10
+   ],
+   "cuando": "Dos convocatorias al año. En 2026, los plazos de primavera cerraron entre el 16 de marzo y el 10 de abril, y los de otoño entre el 19 y el 30 de octubre. Hubo hasta 885 becas.",
+   "preparar": "Pedir la admisión en UNIR, EP Newman o UNIR México (tiene costo) y reunir los fondos para el 40 % o 50 % que no cubre la beca.",
+   "nota": "Beca parcial, no cubre el 100 %: descuento del 60 % en maestrías y grados oficiales (en los grados, solo el primer año) y del 50 % en formación permanente. La persona becada paga el resto, además de la admisión, la titulación y otros trámites.",
+   "enlace": "https://www.oas.org/en/scholarships/PAEC/2026/P26_Convocatoria_de_BecasOEA%20_UNIR_EP_NEWMAN_y_UNIR_MX_2026.pdf"
+  },
+  {
+   "id": "oea-american-university-llm",
+   "titulo": "Becas OEA–American University Washington College of Law: LL.M. (maestría en derecho)",
+   "entidad": "OEA (PAEC) y American University Washington College of Law (EE. UU.)",
+   "destino": "Estados Unidos (presencial, híbrido o en línea)",
+   "nivel": "Maestría (LL.M.)",
+   "meses": [
+    4,
+    5,
     10,
+    11
+   ],
+   "cuando": "Dos entradas al año. Para otoño de 2026 los plazos fueron el 1 de mayo (presencial) y el 1 de junio (híbrido o en línea); para primavera de 2027, el 1 de noviembre (presencial) y el 30 de noviembre de 2026 (híbrido o en línea).",
+   "preparar": "Título de Derecho, solicitud de admisión en línea con sus documentos y un plan para pagar el 50 % restante (en 2026-2027 cada crédito costaba 2,581 dólares).",
+   "nota": "Beca parcial, no cubre el 100 %: es un descuento del 50 % de la matrícula. La persona becada paga el otro 50 % y los demás costos.",
+   "enlace": "https://www.oas.org/en/scholarships/PAEC/2026/2026%20OEA%20-%20AUWCL%20Convocatoria%20del%20Programa%20de%20Becas.pdf"
+  },
+  {
+   "id": "oea-udd-dlab",
+   "titulo": "Beca OEA–Universidad del Desarrollo: certificado dLab Global en Innovación y Emprendimiento (en línea, en inglés)",
+   "entidad": "OEA (PAEC) y Universidad del Desarrollo (Chile)",
+   "destino": "Chile (a distancia)",
+   "nivel": "Certificado",
+   "meses": [
     11,
     12,
     1
    ],
-   "cuando": "Hay convocatorias a lo largo del año. En 2026: Universidad Europea cerró el 30 de septiembre; UNIR, EP Newman y UNIR México en octubre; American University (LL.M.) el 1 y el 30 de noviembre; Secihti-OEA (México) el 30 de noviembre; y la Universidad del Desarrollo (Chile) cierra el 31 de enero de 2027.",
-   "preparar": "Conseguir antes la admisión en el programa, calcular cuánto tendrás que pagar tú y tener un comprobante de fondos si lo piden. No pueden postular quienes ya tienen una beca de la OEA.",
-   "nota": "Beca parcial, no cubre el 100 %. Las becas de la OEA con universidades socias suelen cubrir solo una parte de la matrícula (a menudo entre el 50 % y el 60 %) y la persona becada paga el resto. Revisa el porcentaje exacto en cada convocatoria antes de postular. Ejemplo: en American University Washington College of Law la beca es el 50 % de la matrícula.",
-   "enlace": "https://www.oas.org/es/becas/"
+   "cuando": "La convocatoria 2026-2027 cierra el 31 de enero de 2027; el curso va del 16 de marzo al 22 de junio de 2027.",
+   "preparar": "Certificado de inglés (TOEFL iBT 79, IELTS 6.5 o estudios recientes en inglés) y comprobante de que dispones de los 400 dólares que no cubre la beca.",
+   "nota": "Beca parcial, no cubre el 100 %: la OEA y la universidad pagan 3,400 de los 3,800 dólares del programa y la persona becada paga 400.",
+   "enlace": "https://www.oas.org/en/scholarships/PAEC/2026/2026-2027%20OAS%20-%20The%20UDD%20Scholarship%20Program%20Announcement.pdf"
+  },
+  {
+   "id": "oea-secihti-complementario",
+   "titulo": "Apoyo complementario Secihti–OEA para becarios extranjeros en México",
+   "entidad": "OEA y Secretaría de Ciencia, Humanidades, Tecnología e Innovación (Secihti, México)",
+   "destino": "México",
+   "nivel": "Maestría y doctorado",
+   "meses": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "cuando": "En 2026 se publicó el 28 de agosto, la selección fue en septiembre y el proceso cerró el 30 de noviembre.",
+   "preparar": "Primero hay que ser admitido en un posgrado mexicano y obtener la Beca Nacional de la Secihti; este apoyo llega después.",
+   "nota": "Es un apoyo único de 1,200 dólares para gastos de instalación en México, no una beca completa. La manutención mensual y el seguro médico los da la Beca Nacional de la Secihti.",
+   "enlace": "https://www.oas.org/es/becas/Mexico/Convocatoria_Secihti_OEA2026.pdf"
   },
   {
    "id": "turkiye-burslari",
