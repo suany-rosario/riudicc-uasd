@@ -323,6 +323,48 @@ window.CALENDARIO={
    "cuando": "Suele abrir el 10 de enero y cerrar el 20 de febrero.",
    "preparar": "Notas y títulos, carta de motivación y elección de universidades. Incluye un año de turco.",
    "enlace": "https://www.turkiyeburslari.gov.tr/"
+  },
+  {
+   "id": "msca-redes-doctorales",
+   "titulo": "Marie Skłodowska-Curie: plazas de doctorado en las Redes Doctorales (Doctoral Networks)",
+   "entidad": "Comisión Europea · Acciones Marie Skłodowska-Curie (Horizonte Europa)",
+   "destino": "Europa y países asociados",
+   "nivel": "Doctorado",
+   "meses": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "cuando": "Las universidades y centros de las redes publican plazas de doctorado durante todo el año en el portal EURAXESS, cada una con su propio plazo.",
+   "preparar": "Maestría terminada (o a punto de terminar), buen inglés, CV académico y carta de motivación. Conviene buscar en EURAXESS por tu área y activar alertas.",
+   "enlace": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/doctoral-networks"
+  },
+  {
+   "id": "msca-posdoctorales",
+   "titulo": "Marie Skłodowska-Curie: becas posdoctorales (Postdoctoral Fellowships)",
+   "entidad": "Comisión Europea · Acciones Marie Skłodowska-Curie (Horizonte Europa)",
+   "destino": "Europa",
+   "nivel": "Investigadores",
+   "meses": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "cuando": "Convocatoria anual: en 2026 abrió el 9 de abril y cerró el 9 de septiembre.",
+   "preparar": "Tener el doctorado defendido antes del cierre, acordar con tiempo el proyecto con un supervisor en Europa y preparar la propuesta (suele llevar varios meses). La modalidad global (pasar parte del tiempo fuera de Europa) es solo para nacionales o residentes de la UE o de países asociados.",
+   "enlace": "https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships"
   }
  ]
 };

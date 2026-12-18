@@ -125,6 +125,11 @@ python3 agente/validar_ofertas.py
 - MEXT (Japón) — embajada de Japón en RD
 - Chevening (Reino Unido) — https://www.chevening.org
 
+**Doctorado e investigación**
+- Acciones Marie Skłodowska-Curie: plazas de doctorado (Doctoral Networks) y becas posdoctorales — https://marie-sklodowska-curie-actions.ec.europa.eu · plazas en https://euraxess.ec.europa.eu/jobs
+- Fundación «la Caixa» (INPhINIT y otras de doctorado) — https://lacaixafoundation.org
+- CLACSO · convocatorias (becas de investigación, concursos; revisar por si aparecen becas de posgrado) — https://www.clacso.org (sección Convocatorias)
+
 **Universidades de la red RIUDICC**
 - Páginas de relaciones internacionales de cada universidad socia (completar).
 

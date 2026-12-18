@@ -10,7 +10,7 @@ ARCHIVO = RAIZ / "data" / "ofertas.js"
 
 TIPOS = {"Beca", "Intercambio semestral", "Curso corto", "Estancia de investigación",
          "Profesor visitante", "COIL / movilidad virtual", "Pasantía"}
-NIVELES = {"Grado", "Postgrado", "Docentes", "Investigadores", "Personal administrativo", "Todos", ""}
+NIVELES = {"Grado", "Postgrado", "Doctorado", "Docentes", "Investigadores", "Personal administrativo", "Todos", ""}
 MODALIDADES = {"Presencial", "Virtual", "Híbrida", ""}
 OBLIGATORIOS = ["id", "titulo", "entidad", "tipo", "enlace"]
 

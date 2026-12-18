@@ -6,7 +6,7 @@
   const $=id=>document.getElementById(id);
   const el=(t,c,x)=>{const e=document.createElement(t); if(c) e.className=c; if(x!=null) e.textContent=x; return e;};
   const TIPOS=["Beca","Intercambio semestral","Curso corto","Estancia de investigación","Profesor visitante","COIL / movilidad virtual","Pasantía"];
-  const NIVELES=["Grado","Postgrado","Docentes","Investigadores","Personal administrativo","Todos"];
+  const NIVELES=["Grado","Postgrado","Doctorado","Docentes","Investigadores","Personal administrativo","Todos"];
   const MODALIDADES=["Presencial","Virtual","Híbrida"];
   const MESES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
   const hoy=new Date(); const hoyISO=`${hoy.getFullYear()}-${String(hoy.getMonth()+1).padStart(2,"0")}-${String(hoy.getDate()).padStart(2,"0")}`;
@@ -18,6 +18,11 @@
   TIPOS.forEach(t=>$("tTipo").add(new Option(t,t)));
   NIVELES.forEach(t=>$("tNivel").add(new Option(t,t)));
 
+  /* «Postgrado» incluye los doctorados; «Doctorado» incluye los posgrados que también ofrecen doctorado */
+  const casaNivel=(o,n)=>{ if(o.nivel===n) return true;
+    if(n==="Postgrado") return o.nivel==="Doctorado" || o.nivel==="Todos";
+    if(n==="Doctorado") return (o.nivel==="Postgrado"||o.nivel==="Todos") && /doctor|ph\.?\s?d/i.test([o.titulo,o.descripcion].join(" "));
+    return o.nivel==="Todos"; };
   /* ---------- Lista ---------- */
   function render(){
     const q=$("tBuscar").value.trim().toLowerCase(), tipo=$("tTipo").value, nivel=$("tNivel").value, origen=$("tOrigen").value, inc=$("tInc").checked, venc=$("tVenc").checked;
@@ -25,7 +30,7 @@
       const vencida=o.fecha_limite && o.fecha_limite<hoyISO;
       if(vencida && !venc) return false;
       if(tipo && o.tipo!==tipo) return false;
-      if(nivel && o.nivel!==nivel && o.nivel!=="Todos") return false;
+      if(nivel && !casaNivel(o,nivel)) return false;
       if(origen && (o.tipo_registro||"oferta")!==origen) return false;
       if(inc && !o.apoyos_inclusion) return false;
       if(q){ const h=[o.titulo,o.entidad,o.pais,o.area,o.tipo,o.descripcion].join(" ").toLowerCase(); if(!h.includes(q)) return false; }
