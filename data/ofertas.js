@@ -941,7 +941,7 @@ window.OFERTAS=[
   "fecha_limite": "2026-12-31",
   "plazas": "",
   "cubre": "Beca Erasmus Mundus de hasta 1,400 € al mes para viaje, visado, instalación y manutención, y seguro durante todo el curso",
-  "descripcion": "Máster de un año en al menos dos universidades (una de ellas europea). Plazo para postulantes no europeos: 31 de diciembre de 2026, 23:59 (la página indica CEST/UTC+2 en un lugar y CET/UTC+1 en otro; enviar con antelación). Requiere al menos 240 ECTS o equivalente y una carta de referencia como mínimo. La beca se solicita marcando la casilla en el mismo formulario; no hay restricción por nacionalidad, aunque ninguna nacionalidad puede pasar del 10 % de las becas de la categoría 1.",
+  "descripcion": "Máster de un año en al menos dos universidades (una de ellas europea). Plazo para postulantes no europeos: 31 de diciembre de 2026 a las 23:59, hora de Europa central (CET, UTC+1), es decir, a las 6:59 p. m. en RD. Requiere al menos 240 ECTS o equivalente y una carta de referencia como mínimo. La beca se solicita marcando la casilla en el mismo formulario; no hay restricción por nacionalidad, aunque ninguna nacionalidad puede pasar del 10 % de las becas de la categoría 1.",
   "enlace": "https://emle.org/application-2/",
   "contacto": "",
   "apoyos_inclusion": false
