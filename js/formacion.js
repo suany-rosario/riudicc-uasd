@@ -1,4 +1,4 @@
-/* Aula de Formación abierta. Todo ocurre en el navegador: no se envía ningún dato. */
+/* Aula de Formación abierta. Todo ocurre en el navegador, salvo la encuesta final, que se envía a Tally. */
 (function(){
  const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
  const nuevo=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
@@ -111,10 +111,9 @@
  todo(w,D){const es=$('.est',w), dice=t=>{es.textContent=t};
   const texto=()=>{const t=lee('bitacora'), p=D.bit.filter(x=>t[x.m]);return p.length?'Bitácora\n'+CURSO+'\n\n'+p.map(x=>x.t+'\n\n'+x.c.map(([k,q])=>q+'\n'+((t[x.m][k]||'').trim()||'(sin responder)')).join('\n\n')).join('\n\n----------\n\n')+'\n':''};
   $$('[data-a]',w).forEach(b=>b.addEventListener('click',()=>{const x=texto();if(!x){dice('No hay páginas guardadas en este navegador. Se guardan solo si marcaste «Guardar en este navegador».');return}b.dataset.a==='copiar'?copia(x,dice):baja(x,'bitacora-erasmus-cbhe.txt',dice)}))},
- encuesta(f){const es=$('.est',f), dice=t=>{es.textContent=t};
-  const texto=()=>{const r=$$('fieldset',f).map(x=>[$('legend',x).textContent,$('input:checked',x)]), c=$('textarea',f).value.trim();return r.some(x=>x[1])||c?r.map(([a,b])=>a+': '+(b?b.value+' de 5':'sin responder')).join('\n')+(c?'\n\nQué mejoraría: '+c:''):''};
-  $$('[data-a]',f).forEach(b=>b.addEventListener('click',()=>{const x=texto();if(!x){dice('Responde al menos una pregunta.');return}
-   if(b.dataset.a==='copiar')copia(x,dice);else{location.href='mailto:srosario64@uasd.edu.do?subject='+encodeURIComponent('Encuesta del curso Erasmus+ CBHE')+'&body='+encodeURIComponent(x);dice('Si tu programa de correo no se abre, usa «Copiar mis respuestas» y envíalas a srosario64@uasd.edu.do.')}}))}
+ // Encuesta en Tally: su script ajusta la altura; si no carga, el formulario se abre igual
+ encuesta(f){const ya=()=>{if(!f.src)f.src=f.dataset.tallySrc}, t=document.createElement('script');
+  t.src='https://tally.so/widgets/embed.js';t.onload=()=>window.Tally?window.Tally.loadEmbeds():ya();t.onerror=ya;document.body.append(t)}
  };
 
  function aula(R){
