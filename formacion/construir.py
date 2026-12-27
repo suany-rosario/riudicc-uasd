@@ -46,11 +46,10 @@ def pagina(titulo,desc,cuerpo,pre,js=True,datos=None):
 '''
 
 def video(v,titulo,cartel):
-    # YouTube sin autoplay (así cuentan las visitas) y copia propia de respaldo, de 25 MB como máximo por archivo (Cloudflare Pages).
+    # Los videos se sirven desde el portal, con 25 MB como máximo por archivo (Cloudflare Pages).
     f=CURSO/v['mp4']
     if not f.exists() or f.stat().st_size>25*1048576: sys.exit(f"Falta {v['mp4']} o pasa de 25 MB.")
-    return f'''<div class="video" data-mp4="{v['mp4']}" data-cartel="{cartel}"><iframe src="https://www.youtube-nocookie.com/embed/{v['id']}?rel=0&amp;hl=es" title="Video: {E(titulo)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-<p class="nota respaldo">Dura {v['dur']} min y se carga desde YouTube. <button type="button" class="enlace">Si no se ve, usa la copia del portal</button></p>'''
+    return f'''<div class="video"><video src="{v['mp4']}" poster="{cartel}" controls controlslist="nodownload" playsinline preload="none" aria-label="Video: {E(titulo)}"></video><button type="button" class="play" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg><span>Reproducir video <small>{v['dur']} min</small></span></button></div>'''
 
 def preguntas(qs,clave,linea=False):
     s=''

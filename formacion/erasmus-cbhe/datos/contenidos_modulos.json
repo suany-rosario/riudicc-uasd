@@ -1,9 +1,7 @@
 {
  "curso": {
   "titulo": "Cómo participar en proyectos Erasmus+",
-  "canal": "https://www.youtube.com/@riudicc-uasd",
   "bienvenida": {
-   "id": "7xH4N5QzChE",
    "dur": "1:17",
    "mp4": "videos/bienvenida.mp4"
   },
@@ -230,7 +228,6 @@
   "modulo-1": {
    "objetivo": "Al terminar podrás distinguir las tres líneas de CBHE y argumentar cuál responde mejor a una necesidad de tu universidad.",
    "video": {
-    "id": "9zFM0RmAZ2c",
     "dur": "2:35",
     "mp4": "videos/modulo-1.mp4"
    },
@@ -578,7 +575,6 @@
   "modulo-2": {
    "objetivo": "Al terminar podrás distinguir los papeles de un consorcio, valorar qué socio te conviene y preparar un primer contacto.",
    "video": {
-    "id": "CRRExzbuXh0",
     "dur": "3:09",
     "mp4": "videos/modulo-2.mp4"
    },
@@ -993,7 +989,6 @@
   "modulo-3": {
    "objetivo": "Al terminar podrás distinguir registros y papeles, y saber qué debe comprobar tu universidad antes de presentar una propuesta.",
    "video": {
-    "id": "0bMMf5MJ67A",
     "dur": "2:42",
     "mp4": "videos/modulo-3.mp4"
    },
@@ -1481,7 +1476,6 @@
   "modulo-4": {
    "objetivo": "Al terminar podrás localizar las plantillas oficiales, reconocer las partes de una propuesta y comprobar que todo encaja.",
    "video": {
-    "id": "8YyJqKaqEF0",
     "dur": "3:18",
     "mp4": "videos/modulo-4.mp4"
    },
@@ -1951,7 +1945,6 @@
   "modulo-5": {
    "objetivo": "Al terminar tendrás el borrador de una nota conceptual y sabrás qué te falta para conversar con tu universidad y con posibles socios.",
    "video": {
-    "id": "xmjXjWgtaec",
     "dur": "2:13",
     "mp4": "videos/modulo-5.mp4"
    },

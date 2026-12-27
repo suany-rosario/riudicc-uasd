@@ -121,8 +121,10 @@
   const nodo=$('script.datos',R), D=nodo?JSON.parse(nodo.textContent):{};
   $$('[data-w]',R).forEach(w=>W[w.dataset.w](w,D));
 
-  // Copia propia del video, para quien no pueda cargar YouTube
-  $$('.respaldo button',R).forEach(b=>b.addEventListener('click',()=>{const c=b.closest('.respaldo').previousElementSibling, v=nuevo('video');v.src=c.dataset.mp4;v.poster=c.dataset.cartel;v.controls=true;v.playsInline=true;v.setAttribute('aria-label',$('iframe',c).title);c.replaceChildren(v);b.closest('.respaldo').textContent='Estás viendo la copia del portal.';v.focus();v.play().catch(()=>{})}));
+  // Video: el botón grande desaparece al empezar y quedan los controles del reproductor
+  $$('.video',R).forEach(v=>{const b=$('.play',v),m=$('video',v); if(!b||!m)return;
+   b.hidden=false;m.controls=false; const ya=()=>{m.controls=true;b.hidden=true};
+   b.addEventListener('click',()=>{ya();m.play().catch(()=>{});m.focus()}); m.addEventListener('play',ya)});
 
   // Preguntas con explicación
   $$('.preg',R).forEach(f=>{
