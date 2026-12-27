@@ -16,12 +16,13 @@ def partes(pre):
     pie=rutas(re.search(r'<footer class="site">.*?</footer>',PORTAL,re.S)[0])
     pie=re.sub(r'\s*<p>Actualizado: <span id="actualizado"></span></p>','',pie)
     # El menú sale de index.html, para que sea el mismo en todas las páginas
-    menu=re.search(r'<header class="topbar">.*?</header>',PORTAL,re.S)[0].replace('href="#inicio"','href="index.html"').replace('href="#','href="index.html#')
+    menu=re.search(r'<header class="topbar">.*?</header>',PORTAL,re.S)[0].replace('href="#','href="index.html#')
     menu=rutas(menu).replace(f'<a href="{pre}formacion/index.html">',f'<a href="{pre}formacion/index.html" class="on">')
     return franja,menu,pie
 
 FA=('Formación abierta','../index.html'); CU=('Curso Erasmus+','index.html')
-def migas(*x): return '<nav class="migas" aria-label="Ruta de navegación"><ol>'+''.join(f'<li><a href="{h}">{E(t)}</a></li>' if h else f'<li aria-current="page">{E(t)}</li>' for t,h in x)+'</ol></nav>'
+TEMA=re.search(r'<button type="button" class="tema".*?</button>',PORTAL,re.S)[0]
+def migas(*x): return '<div class="bajo"><nav class="migas" aria-label="Ruta de navegación"><ol>'+''.join(f'<li><a href="{h}">{E(t)}</a></li>' if h else f'<li aria-current="page">{E(t)}</li>' for t,h in x)+'</ol></nav>'+TEMA+'</div>'
 
 def pagina(titulo,desc,cuerpo,pre,js=True,datos=None,ruta_m=()):
     f,m,p=partes(pre)
@@ -30,6 +31,7 @@ def pagina(titulo,desc,cuerpo,pre,js=True,datos=None,ruta_m=()):
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script src="{pre}js/tema.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{E(titulo)}</title>
 <meta name="description" content="{E(desc)}">
@@ -88,7 +90,7 @@ def cred(largo=False):
 <p>Coordinación editorial, diseño académico, desarrollo y presentación: Suany Rosario. Presenta el curso con un avatar digital de su imagen y su voz, creado en HeyGen. ChatGPT, Claude y Gemini asistieron en la elaboración del curso.</p>
 <p><strong>Cómo citar:</strong> Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+</cite> (versión 1.0) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/</p>
 <p>Es una propuesta de formación abierta de RIUDICC-UASD, basada en fuentes oficiales de acceso público y con casos ficticios. No otorga certificado ni garantiza financiación. Para participar en una convocatoria rigen la Guía del programa y los documentos oficiales vigentes.</p>
-<details class="mas"><summary>Privacidad</summary><p>El curso no pide registro. Lo que escribes en la bitácora se queda en tu navegador y solo se guarda si lo marcas. También se guarda ahí qué módulos marcas como terminados.</p><p>La encuesta final es voluntaria y no pide tu nombre. Las respuestas se guardan en Tally, un servicio externo, y se usan para mejorar el curso.</p></details>
+<details class="mas"><summary>Privacidad</summary><p>El curso no pide registro. Lo que escribes en la bitácora se queda en tu navegador y solo se guarda si lo marcas. También se guardan ahí los módulos que marcas como terminados y el modo claro u oscuro que elijas.</p><p>La encuesta final es voluntaria y no pide tu nombre. Las respuestas se guardan en Tally, un servicio externo, y se usan para mejorar el curso.</p></details>
 <p>Comentarios y sugerencias: <a href="mailto:srosario64@uasd.edu.do">srosario64@uasd.edu.do</a></p></section>'''
 
 def rapida():

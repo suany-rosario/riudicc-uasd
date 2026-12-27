@@ -7,21 +7,25 @@
   const motivo=$("cMotivo"), becaL=$("cBecaL");
   const msgEl=$("cMensaje");
   const GUIAS={3:"Cuéntanos tu movilidad:\n- Tipo (congreso, estancia, curso, intercambio, visitante recibido…):\n- Institución y país:\n- Fechas:\n- Facultad o dependencia UASD:\n- Con qué apoyo (beca, convenio, fondos propios…):"};
+  // El motivo y el perfil viajan en español aunque la página se vea en otro idioma
+  F.querySelectorAll("option").forEach(o=>{ if(!o.hasAttribute("value")) o.value=o.text; });
+  const T=x=>window.IDIOMA?IDIOMA.t(x):x, esGuia=v=>Object.values(GUIAS).some(g=>v===g||(window.IDIOMA&&IDIOMA.todas(g).includes(v)));
   const ajustar=()=>{ becaL.hidden = ![0,2].includes(motivo.selectedIndex);
-    const g=GUIAS[motivo.selectedIndex]; if(g && !msgEl.value.trim()) msgEl.value=g;
-    if(!g && Object.values(GUIAS).includes(msgEl.value)) msgEl.value=""; };
+    const g=GUIAS[motivo.selectedIndex]; if(g && !msgEl.value.trim()) msgEl.value=T(g);
+    if(!g && esGuia(msgEl.value)) msgEl.value=""; };
   // Botones y enlaces que llegan con un motivo ya elegido («Registra tu movilidad»)
   const elegir=i=>{ motivo.selectedIndex=i; ajustar(); };
   document.addEventListener("click",e=>{ const a=e.target.closest("a[data-motivo]"); if(a) elegir(+a.dataset.motivo); });
   const desdeHash=()=>{ const m=location.hash.match(/^#contacto\?motivo=(\d)/); if(m){ elegir(+m[1]); document.getElementById("contacto").scrollIntoView(); } };
   window.addEventListener("hashchange",desdeHash); desdeHash();
   motivo.addEventListener("change",ajustar); ajustar();
+  document.addEventListener("idioma",()=>{ if(esGuia(msgEl.value)){ msgEl.value=""; ajustar(); } });
 
 
   F.addEventListener("submit",e=>{
     e.preventDefault();
     const msg=$("cMensaje").value.trim(), err=$("cErr");
-    if(!msg || Object.values(GUIAS).includes(msg)){ err.textContent="Escribe tu mensaje antes de continuar."; $("cMensaje").focus(); return; }
+    if(!msg || esGuia(msg)){ err.textContent="Escribe tu mensaje antes de continuar."; $("cMensaje").focus(); return; }
     err.textContent="";
     const beca=$("cBeca").value.trim(), nombre=$("cNombre").value.trim(), perfil=$("cPerfil").value;
     const tipo=motivo.value;

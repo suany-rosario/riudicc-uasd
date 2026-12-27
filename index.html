@@ -2,6 +2,7 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
+<script src="js/tema.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>RIUDICC · UASD</title>
 <link rel="icon" type="image/png" href="img/uasd-escudo.png">
@@ -24,7 +25,6 @@
 </div>
 <header class="topbar">
   <div class="in">
-    <a class="brand brand-txt" href="#inicio"><b>RIUDICC</b> <span>UASD</span></a>
     <nav class="nav" aria-label="Secciones">
       <a href="#riudicc">Qué es RIUDICC</a>
       <a href="tablon.html">Convocatorias</a>
@@ -35,6 +35,7 @@
     </nav>
   </div>
 </header>
+<div class="bajo"><div class="idiomas" id="idiomas"><div role="group" aria-label="Idioma de esta página"><button type="button" data-idioma="es" lang="es" aria-pressed="true">Español</button><button type="button" data-idioma="en" lang="en" aria-pressed="false">English</button><button type="button" data-idioma="it" lang="it" aria-pressed="false">Italiano</button><button type="button" data-idioma="fr" lang="fr" aria-pressed="false">Français</button></div><p id="idiomaNota" hidden></p></div><button type="button" class="tema" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="luna" fill="currentColor" d="M20.7 14.6A8.6 8.6 0 0 1 9.4 3.3a.6.6 0 0 0-.8-.7 9.9 9.9 0 1 0 12.8 12.8.6.6 0 0 0-.7-.8z"/><g class="sol" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button></div>
 
 <main>
   <section class="hero" id="inicio">
@@ -127,7 +128,7 @@
         <span class="real">Datos reales · UNESCO</span>
         <h2 id="panoT">Panorama RIUDICC: movilidad en los países de la red</h2>
         <p class="intro">Observar la movilidad académica es uno de los compromisos de RIUDICC: su observatorio interuniversitario (paquete de trabajo 7) sigue cuántas personas salen y llegan, hacia dónde y quién se queda fuera. Este panorama es el punto de partida: muestra, con datos oficiales de la UNESCO, cuánto se mueven los estudiantes de cada país de la red. Sobre esa línea de base se leerán después los datos de cada universidad.</p>
-        <p class="lede">Ecuador es el país de la red donde más estudiantes salen a estudiar fuera; México y Guatemala, donde menos. Los socios europeos aparecen como destino: reciben proporcionalmente más estudiantes internacionales que los países latinoamericanos.</p>
+        <p class="lede">Entre los países latinoamericanos de la red, Ecuador es donde más estudiantes salen a estudiar fuera; México y Guatemala, donde menos. Los socios europeos aparecen como destino: reciben proporcionalmente más estudiantes internacionales que los países latinoamericanos.</p>
       </section>
       <section class="card leer" aria-labelledby="leerT">
         <h3 id="leerT">Cómo leer estas cifras</h3>
@@ -332,6 +333,7 @@
 <div class="tip" id="tip" hidden></div>
 
 
+<script src="js/idioma.js"></script>
 <script src="data/contenido.js"></script>
 <script src="data/ofertas.js"></script>
 <script src="data/panorama.js"></script>

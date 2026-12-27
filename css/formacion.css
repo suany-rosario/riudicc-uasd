@@ -305,7 +305,7 @@
 @media(max-width:360px){.fa .uasd-band .in{gap:6px}.fa .uasd-band .lg-uasd img{height:26px}.fa .uasd-band .lg-riu img{height:15px}.fa .uasd-band .ue-flag{width:36px;height:24px}}
 @media(prefers-reduced-motion:reduce){.fa *{transition:none!important;animation:none!important}}
 @media(max-width:600px){.etapas{position:static}.etapa{scroll-margin-top:0}}
-@media print{.migas,.uasd-band,.topbar,.lat,.etapas,.pie-q,footer.site{display:none!important}}
+@media print{.bajo,.uasd-band,.topbar,.lat,.etapas,.pie-q,footer.site{display:none!important}}
 
 /* Banner de resumen: separa el contenido de las actividades */
 .banda{overflow:hidden;border-radius:16px;margin-top:clamp(28px,4vw,44px);background:linear-gradient(var(--cie1),var(--cie2) 280px);isolation:isolate}
