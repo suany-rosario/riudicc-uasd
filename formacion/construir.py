@@ -27,7 +27,7 @@ def pagina(titulo,desc,cuerpo,pre,js=True,datos=None,ruta_m=()):
     f,m,p=partes(pre)
     dj=f'<script type="application/json" class="datos">{json.dumps(datos,ensure_ascii=False).replace("<","\\u003c")}</script>' if datos else ''
     return f'''<!doctype html>
-<html lang="es" data-theme="light">
+<html lang="es">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -103,7 +103,7 @@ def inicio():
     c=f'''<main id="contenido" class="inicio">
 <section class="hero-c"><div class="lim"><div><h1>{E(C['titulo'])}</h1>
 <p class="ent">Aprende a encontrar socios, preparar a tu universidad y escribir tu primera nota conceptual para CBHE, la acción de Erasmus+ que fortalece universidades.</p>
-<p class="datos">Cinco módulos · cada uno de {min(m['min'] for m in MODS)} a {max(m['min'] for m in MODS)} minutos · gratis, sin registro y a tu ritmo</p>
+<p class="datos">Curso en español · cinco módulos · cada uno de {min(m['min'] for m in MODS)} a {max(m['min'] for m in MODS)} minutos · gratis, sin registro y a tu ritmo</p>
 <p class="acc"><a class="b1" href="{pri['slug']}.html">Empieza aquí: Módulo {pri['n']}, {pri['min']} minutos</a></p><p><a href="#diagnostico">Ver qué sabes ya</a></p></div>
 <div>{video(C['bienvenida'],'Bienvenida al curso','img/cartel-0.webp')}<details class="mas"><summary>Leer la transcripción</summary>{''.join(f'<p>{E(x)}</p>' for x in C['guion'])}</details></div></div></section>
 <section class="tramo" aria-labelledby="hRuta"><h2 id="hRuta" class="sr-only">Los cinco módulos</h2>{ruta()}</section>
@@ -311,7 +311,7 @@ def cierre():
 
 def catalogo():
     c=f'''<main id="contenido" class="inicio"><section class="lim sec"><h1>Formación abierta</h1><p class="ent">Cursos gratuitos de RIUDICC-UASD para aprender a tu ritmo, sin registro.</p>
-<a class="curso" href="erasmus-cbhe/index.html"><img src="erasmus-cbhe/img/cartel-0.webp" alt="" width="1280" height="720"><span><strong>{E(C['titulo'])}</strong><span>Cinco módulos para pasar de una idea a una nota conceptual CBHE.</span><em>Ver el curso</em></span></a></section></main>'''
+<a class="curso" href="erasmus-cbhe/index.html"><img src="erasmus-cbhe/img/cartel-0.webp" alt="" width="1280" height="720"><span><strong>{E(C['titulo'])}</strong><span>Curso en español. Cinco módulos para pasar de una idea a una nota conceptual CBHE.</span><em>Ver el curso</em></span></a></section></main>'''
     return pagina('Formación abierta | RIUDICC-UASD','Cursos abiertos y gratuitos de RIUDICC-UASD.',c,'../',False,None,(('Formación abierta',None),))
 
 if __name__=='__main__':
