@@ -1,0 +1,557 @@
+{
+ "curso": {
+  "titulo": "Cómo participar en proyectos Erasmus+",
+  "canal": "https://www.youtube.com/@riudicc-uasd",
+  "bienvenida": {
+   "id": "7xH4N5QzChE",
+   "dur": "1:17"
+  }
+ },
+ "modulos": [
+  {
+   "n": 1,
+   "slug": "modulo-1",
+   "corto": "Qué es CBHE",
+   "titulo": "¿Qué es CBHE y dónde encaja tu universidad?",
+   "min": 20,
+   "llevas": "Una necesidad de tu universidad y la línea que mejor le corresponde",
+   "color": "#9EC438",
+   "listo": true
+  },
+  {
+   "n": 2,
+   "slug": "modulo-2",
+   "corto": "Socios",
+   "titulo": "Consorcios y búsqueda de socios internacionales",
+   "min": 25,
+   "llevas": "El perfil de tu institución en español e inglés",
+   "color": "#6EAEAA",
+   "listo": false
+  },
+  {
+   "n": 3,
+   "slug": "modulo-3",
+   "corto": "Tu institución",
+   "titulo": "Preparación institucional para participar en Erasmus+",
+   "min": 30,
+   "llevas": "Una lista de verificación para hablar con tu administración",
+   "color": "#E7625F",
+   "listo": false
+  },
+  {
+   "n": 4,
+   "slug": "modulo-4",
+   "corto": "La propuesta",
+   "titulo": "Anatomía de una propuesta y dónde descargar las plantillas",
+   "min": 35,
+   "llevas": "Una matriz que une necesidad, actividades y resultados",
+   "color": "#F5C549",
+   "listo": false
+  },
+  {
+   "n": 5,
+   "slug": "modulo-5",
+   "corto": "Nota conceptual",
+   "titulo": "Tu primer paso: de la idea a la nota conceptual",
+   "min": 60,
+   "llevas": "Una nota conceptual de una o dos páginas",
+   "color": "#6CC5EE",
+   "listo": false
+  }
+ ],
+ "diagnostico": [
+  {
+   "p": "Una universidad quiere mejorar de forma duradera sus servicios para estudiantes con discapacidad, junto con universidades de otros países. ¿Qué explorarías?",
+   "o": [
+    {
+     "t": "Una beca individual para cada docente.",
+     "f": "La beca forma a una persona. Aquí se busca un cambio en la institución."
+    },
+    {
+     "t": "Un proyecto de desarrollo de capacidades.",
+     "f": "Eso es CBHE: cooperación para fortalecer instituciones. Lo verás en el Módulo 1."
+    },
+    {
+     "t": "Un intercambio de estudiantes como único resultado.",
+     "f": "El intercambio puede ayudar, pero por sí solo no transforma el servicio. Lo verás en el Módulo 1."
+    }
+   ],
+   "ok": 1
+  },
+  {
+   "p": "Tu equipo conoce bien a sus estudiantes, pero no tiene experiencia en accesibilidad digital. ¿Qué socio conviene buscar primero?",
+   "o": [
+    {
+     "t": "Uno que tenga la experiencia que falta y comparta la necesidad.",
+     "f": "Una alianza se sostiene cuando las capacidades se complementan. Lo verás en el Módulo 2."
+    },
+    {
+     "t": "El más grande o el más conocido.",
+     "f": "El tamaño no dice qué puede aportar. Lo verás en el Módulo 2."
+    },
+    {
+     "t": "Uno con las mismas fortalezas que tu equipo.",
+     "f": "Compartir fortalezas facilita el diálogo, pero deja sin cubrir lo que falta. Lo verás en el Módulo 2."
+    }
+   ],
+   "ok": 0
+  },
+  {
+   "p": "Vas a preparar una solicitud y no sabes si tu universidad ya está registrada en el portal europeo. ¿Qué haces?",
+   "o": [
+    {
+     "t": "Registro mi facultad para ir adelantando.",
+     "f": "Podrías duplicar un registro que ya existe. Lo verás en el Módulo 3."
+    },
+    {
+     "t": "Uso mi cuenta personal como identificación de la universidad.",
+     "f": "La cuenta personal te identifica a ti, no a la institución. Lo verás en el Módulo 3."
+    },
+    {
+     "t": "Busco el registro y lo confirmo con el área responsable.",
+     "f": "Primero se comprueba, y se reutiliza el registro que corresponda. Lo verás en el Módulo 3."
+    }
+   ],
+   "ok": 2
+  },
+  {
+   "p": "¿Cuál de estas frases permite comprobar un avance?",
+   "o": [
+    {
+     "t": "«Mejoraremos mucho la accesibilidad».",
+     "f": "Es una intención: no dice cuánto, sobre qué ni cuándo. Lo verás en el Módulo 4."
+    },
+    {
+     "t": "«Al mes 18, 20 de 25 recursos cumplen la lista de accesibilidad».",
+     "f": "Tiene unidad, meta y plazo, así que se puede verificar. Lo verás en el Módulo 4."
+    },
+    {
+     "t": "«Organizaremos varios talleres».",
+     "f": "Es una actividad. Falta saber qué cambia gracias a ella. Lo verás en el Módulo 4."
+    }
+   ],
+   "ok": 1
+  },
+  {
+   "p": "Tienes un borrador de nota conceptual. ¿Qué conviene hacer antes de enviarla a posibles socios?",
+   "o": [
+    {
+     "t": "Presentarla como un proyecto ya aprobado por la universidad.",
+     "f": "Es una idea preliminar y conviene decirlo así. Lo verás en el Módulo 5."
+    },
+    {
+     "t": "Incluir los nombres de los socios que me gustaría tener.",
+     "f": "Solo se menciona a quien ha dado su consentimiento. Lo verás en el Módulo 5."
+    },
+    {
+     "t": "Revisar su coherencia y señalar lo que falta por confirmar.",
+     "f": "Una nota honesta con sus pendientes abre mejores conversaciones. Lo verás en el Módulo 5."
+    }
+   ],
+   "ok": 2
+  }
+ ],
+ "glosario": [
+  [
+   "CBHE",
+   "Capacity Building in Higher Education: desarrollo de capacidades en la educación superior. Es la acción de Erasmus+ que financia proyectos entre universidades para fortalecer instituciones y sistemas."
+  ],
+  [
+   "Consorcio",
+   "Grupo de organizaciones que prepara y ejecuta junto un mismo proyecto."
+  ],
+  [
+   "EU Login",
+   "Cuenta personal para entrar en los servicios de la Comisión Europea."
+  ],
+  [
+   "Global Gateway",
+   "Estrategia europea de conexiones e inversión con otras regiones. Sus prioridades orientan parte de las propuestas CBHE."
+  ],
+  [
+   "IES",
+   "Institución de educación superior."
+  ],
+  [
+   "LEAR",
+   "Persona que el representante legal designa para gestionar los datos de la institución en el portal europeo."
+  ],
+  [
+   "Lump sum",
+   "Suma alzada: un importe fijo que se paga por paquetes de trabajo ejecutados y aceptados."
+  ],
+  [
+   "OID",
+   "Identificador de una organización en las acciones que gestionan las agencias nacionales."
+  ],
+  [
+   "PIC",
+   "Código de nueve cifras que identifica a una organización en el portal Funding & Tenders. Es el que se usa en CBHE."
+  ],
+  [
+   "PIF",
+   "Partner Identification Form: ficha para presentar tu institución a posibles socios. No es un formulario oficial."
+  ],
+  [
+   "Punto focal nacional",
+   "Oficina o persona que informa sobre Erasmus+ en países fuera de la Unión Europea. En inglés, ENFP."
+  ],
+  [
+   "Strand",
+   "Cada una de las tres líneas de CBHE. La Guía en español las llama capítulos."
+  ],
+  [
+   "Work package",
+   "Paquete de trabajo: grupo de actividades con un mismo propósito, responsables y resultados."
+  ]
+ ],
+ "detalle": {
+  "modulo-1": {
+   "objetivo": "Al terminar podrás distinguir las tres líneas de CBHE y argumentar cuál responde mejor a una necesidad de tu universidad.",
+   "video": {
+    "id": "9zFM0RmAZ2c",
+    "dur": "2:35"
+   },
+   "guion": [
+    "Cuando hablamos de Erasmus+, muchas personas piensan en estudiantes que viajan a otro país para realizar parte de sus estudios. Sin embargo, este programa también ofrece importantes oportunidades de cooperación entre universidades.",
+    "Una de ellas es el desarrollo de capacidades en la educación superior, conocido internacionalmente como Capacity Building in Higher Education, o CBHE.",
+    "Su finalidad es fortalecer las instituciones y los sistemas de educación superior mediante alianzas internacionales. Estos proyectos pueden contribuir a mejorar la calidad de la enseñanza, la gestión universitaria, la inclusión, la innovación y la transformación digital.",
+    "Esta acción se organiza en tres líneas, denominadas strands en inglés.",
+    "La primera busca ampliar el acceso a la cooperación internacional, especialmente entre instituciones con menor experiencia o capacidad operativa, y favorecer la participación de personas con menos oportunidades.",
+    "La segunda se orienta hacia la transformación de la educación superior. Pensemos, por ejemplo, en universidades que colaboran para actualizar sus programas académicos, incorporar nuevas metodologías o mejorar sus procesos institucionales.",
+    "La tercera promueve reformas estructurales de mayor alcance, con la participación de las autoridades nacionales competentes en educación superior.",
+    "Las universidades de América Latina y el Caribe pueden participar como socias e incluso asumir la coordinación de un proyecto, siempre que cumplan las condiciones de elegibilidad y composición del consorcio.",
+    "Ahora bien, ¿cómo identificar la línea más adecuada para tu universidad?",
+    "Te invito a responder tres preguntas. Primera: ¿qué necesidad tiene tu institución? Segunda: ¿qué cambio desea conseguir? Y tercera: ¿qué puede aportar la cooperación internacional para lograr ese cambio?",
+    "En los materiales de este módulo encontrarás ejemplos, recursos oficiales y una actividad práctica que te ayudará a explorar estas posibilidades.",
+    "En el próximo módulo veremos cómo identificar posibles socios y construir alianzas internacionales."
+   ],
+   "breves": [
+    {
+     "p": "Según el video, ¿para qué existe CBHE?",
+     "o": [
+      {
+       "t": "Para fortalecer universidades y sistemas mediante alianzas.",
+       "f": "Eso es: el resultado se queda en las instituciones."
+      },
+      {
+       "t": "Para que más estudiantes viajen.",
+       "f": "Los viajes son otra parte de Erasmus+. CBHE busca cambios en las instituciones."
+      },
+      {
+       "t": "Para pagar becas de posgrado.",
+       "f": "Las becas van por otras acciones. CBHE financia proyectos entre instituciones."
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "p": "¿Puede una universidad del Caribe coordinar un proyecto CBHE?",
+     "o": [
+      {
+       "t": "No, solo puede ser socia.",
+       "f": "El video explica que también puede coordinar si cumple las condiciones."
+      },
+      {
+       "t": "Sí, si cumple las condiciones de elegibilidad y del consorcio.",
+       "f": "Así es. Puede ser socia o coordinar."
+      },
+      {
+       "t": "Solo si la invita una universidad europea.",
+       "f": "La idea puede nacer en tu universidad. Eso sí, el consorcio debe incluir socios europeos."
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "p": "¿Cuál es la primera pregunta para elegir una línea?",
+     "o": [
+      {
+       "t": "¿Cuánto dinero ofrece la convocatoria?",
+       "f": "El monto viene después. El video propone empezar por la necesidad."
+      },
+      {
+       "t": "¿Qué necesidad tiene tu institución?",
+       "f": "Exacto. De ahí salen el cambio que buscas y el aporte de los socios."
+      },
+      {
+       "t": "¿A qué país queremos viajar?",
+       "f": "El destino no define el proyecto. El video propone empezar por la necesidad."
+      }
+     ],
+     "ok": 1
+    }
+   ],
+   "sintesis": [
+    "Erasmus+ tiene acciones con propósitos distintos. La <strong>movilidad</strong> forma a personas: alguien estudia, enseña o se capacita en otro país. <strong>CBHE</strong> fortalece instituciones: varias universidades trabajan juntas para que algo funcione mejor en ellas cuando el proyecto termine.",
+    "Un taller, una plataforma o un viaje pueden aparecer en cualquiera de los dos casos. Lo que los distingue es para qué sirven. Si el viaje de una docente termina en un nuevo sistema de formación para toda la facultad, el viaje es un medio y el cambio institucional es el resultado.",
+    "CBHE se organiza en <strong>tres líneas</strong>, llamadas <em>strands</em> en inglés y <em>capítulos</em> en la Guía en español. La primera abre la puerta a quienes tienen poca experiencia de cooperación. La segunda transforma instituciones. La tercera reforma sistemas nacionales y exige la participación de las autoridades competentes.",
+    "Para elegir, conviene empezar por la necesidad y dejar la convocatoria para después: qué pasa hoy en tu universidad, qué debería cambiar y qué pueden aportar socios de otros países que no lograrías por tu cuenta."
+   ],
+   "enlaces": [
+    [
+     "Guía del programa 2027: desarrollo de capacidades en la educación superior",
+     "La página oficial de CBHE: objetivos, las tres líneas, requisitos y criterios. En inglés.",
+     "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-higher-education"
+    ],
+    [
+     "Prioridades de Global Gateway para CBHE",
+     "Las prioridades de América Latina y del Caribe para 2027. Son obligatorias en el Strand 3.",
+     "https://international-partnerships.ec.europa.eu/erasmus-capacity-building-actions-global-gateway-related-priorities_en"
+    ],
+    [
+     "Guía del programa Erasmus+ 2027 en español (PDF)",
+     "El documento completo. CBHE empieza en la página 376.",
+     "https://erasmus-plus.ec.europa.eu/sites/default/files/2026-11/programme-guide-erasmus-27_es.pdf"
+    ]
+   ],
+   "guia": [
+    "materiales/modulo-1-guia.pdf",
+    "14 páginas, con campos para escribir"
+   ],
+   "strands": [
+    {
+     "n": 1,
+     "nom": "Acceso a la cooperación",
+     "col": "#9EC438",
+     "busca": "Que instituciones y equipos con poca experiencia internacional empiecen a cooperar, y que participen personas con menos oportunidades.",
+     "alcance": "Equipos, facultades e instituciones que están comenzando.",
+     "quien": "Instituciones de educación superior.",
+     "preg": "¿Qué barrera impide participar y qué capacidad inicial se necesita?",
+     "ej": "Preparar a oficinas con poca experiencia para que organicen actividades de cooperación más accesibles."
+    },
+    {
+     "n": 2,
+     "nom": "Alianzas para la transformación",
+     "col": "#E7625F",
+     "busca": "Cambios académicos e institucionales que duren y que conecten a la universidad con su entorno.",
+     "alcance": "La institución completa: programas, docencia o procesos.",
+     "quien": "Instituciones de educación superior y organizaciones de su entorno.",
+     "preg": "¿Qué práctica o proceso cambiará de manera sostenible?",
+     "ej": "Renovar programas de estudio con metodologías compartidas entre varias universidades."
+    },
+    {
+     "n": 3,
+     "nom": "Reforma estructural",
+     "col": "#F5C549",
+     "busca": "Mejorar el sistema de educación superior de un país o de varios.",
+     "alcance": "El sistema nacional: normas, reconocimiento o calidad.",
+     "quien": "Instituciones de educación superior y, de forma obligatoria, las autoridades nacionales competentes.",
+     "preg": "¿Qué debe cambiar en el sistema y qué autoridad tiene que intervenir?",
+     "ej": "Crear con el ministerio un mecanismo nacional para reconocer aprendizajes."
+    }
+   ],
+   "caso": {
+    "intro": "La Universidad Horizonte del Caribe es ficticia. Algunas de sus facultades tienen experiencia internacional y otras están empezando. Estudia tres ideas. ¿Qué línea explorarías para cada una?",
+    "items": [
+     {
+      "p": "Idea A. Fortalecer las oficinas de cooperación de las facultades con menos experiencia y crear una primera vía de participación accesible.",
+      "o": [
+       {
+        "t": "Strand 1",
+        "f": "Sí: el objetivo es quitar barreras y crear capacidades iniciales."
+       },
+       {
+        "t": "Strand 2",
+        "f": "Podría ser el paso siguiente. Hoy la idea se queda en las capacidades iniciales de algunas facultades."
+       },
+       {
+        "t": "Strand 3",
+        "f": "Aquí no hay un cambio del sistema nacional ni participan las autoridades."
+       }
+      ],
+      "ok": 0
+     },
+     {
+      "p": "Idea B. Integrar metodologías digitales accesibles en los programas de varias universidades y dejar funcionando un proceso de evaluación docente.",
+      "o": [
+       {
+        "t": "Strand 1",
+        "f": "Incluye formación, pero la meta va más allá de empezar a cooperar."
+       },
+       {
+        "t": "Strand 2",
+        "f": "Sí: cambian los programas y las prácticas de las instituciones, y el cambio debe durar."
+       },
+       {
+        "t": "Strand 3",
+        "f": "Participan varias universidades, pero no se reforma el sistema."
+       }
+      ],
+      "ok": 1
+     },
+     {
+      "p": "Idea C. Diseñar con las autoridades nacionales un mecanismo para reconocer aprendizajes en todo el sistema universitario.",
+      "o": [
+       {
+        "t": "Strand 1",
+        "f": "El alcance es mucho mayor que el de unas capacidades iniciales."
+       },
+       {
+        "t": "Strand 2",
+        "f": "Supera a las instituciones: la decisión corresponde al sistema."
+       },
+       {
+        "t": "Strand 3",
+        "f": "Sí: el cambio es nacional e intervienen las autoridades competentes."
+       }
+      ],
+      "ok": 2
+     }
+    ]
+   },
+   "bitacora": [
+    [
+     "necesidad",
+     "¿Qué situación concreta quieres mejorar?",
+     "Por ejemplo: pocos estudiantes de la facultad participan en actividades internacionales.",
+     3
+    ],
+    [
+     "evidencia",
+     "¿Qué dato lo demuestra?",
+     "Un dato público o autorizado. Si no lo tienes, anota dónde lo buscarías.",
+     2
+    ],
+    [
+     "linea",
+     "¿Qué línea explorarías?",
+     [
+      "Strand 1. Acceso a la cooperación",
+      "Strand 2. Alianzas para la transformación",
+      "Strand 3. Reforma estructural",
+      "Todavía no lo sé"
+     ],
+     0
+    ],
+    [
+     "porque",
+     "¿Por qué esa línea?",
+     "Explica el cambio que esperas y hasta dónde llega.",
+     3
+    ],
+    [
+     "verificar",
+     "¿Qué condición tienes que verificar?",
+     "Por ejemplo: si la necesidad coincide con las prioridades de tu región.",
+     2
+    ]
+   ],
+   "quiz": [
+    {
+     "p": "Un equipo propone exclusivamente intercambios de estudiantes. Otro busca desarrollar con socios capacidades duraderas de gestión universitaria inclusiva. ¿Cuál se acerca más a la finalidad de CBHE?",
+     "o": [
+      {
+       "t": "El intercambio como única finalidad.",
+       "f": "Una movilidad se centra en la experiencia de aprendizaje de los participantes. Puede formar parte de CBHE si contribuye a un cambio institucional, pero aquí solo se describe el intercambio."
+      },
+      {
+       "t": "El fortalecimiento duradero de la gestión universitaria.",
+       "f": "La finalidad de CBHE es fortalecer capacidades institucionales o del sistema mediante cooperación internacional."
+      },
+      {
+       "t": "Ambas iniciativas, por tener carácter internacional.",
+       "f": "La internacionalización por sí sola no determina la acción. Identifica el resultado principal y consulta las condiciones específicas."
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "p": "Instituciones con experiencia internacional limitada buscan fortalecer sus equipos y facilitar el acceso de grupos que enfrentan barreras. ¿Qué strand explorarían inicialmente?",
+     "o": [
+      {
+       "t": "Strand 2, transformación institucional.",
+       "f": "Podría ser pertinente si el propósito se amplía hacia cambios institucionales duraderos de mayor alcance. El caso enfatiza el acceso inicial."
+      },
+      {
+       "t": "Strand 3, reforma estructural.",
+       "f": "El caso se centra en capacidades de las instituciones. Strand 3 aborda cambios del sistema con las autoridades nacionales competentes."
+      },
+      {
+       "t": "Strand 1, acceso a la cooperación.",
+       "f": "La reducción de barreras y el fortalecimiento inicial justifican explorar esta línea. Comprueba las condiciones oficiales."
+      }
+     ],
+     "ok": 2
+    },
+    {
+     "p": "Varias universidades desean modernizar currículos y prácticas docentes mediante metodologías compartidas, con mejoras que perduren tras el proyecto. ¿Qué línea parece más pertinente?",
+     "o": [
+      {
+       "t": "Strand 2.",
+       "f": "El cambio académico e institucional duradero es la finalidad central de este escenario."
+      },
+      {
+       "t": "Strand 1.",
+       "f": "La formación y la inclusión pueden existir en distintas líneas. Aquí el alcance descrito apunta a la transformación institucional."
+      },
+      {
+       "t": "Strand 3.",
+       "f": "La actualización curricular institucional no equivale por sí sola a una reforma del sistema universitario."
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "p": "Una red desea establecer un mecanismo nacional de reconocimiento de aprendizajes. ¿Qué característica resulta especialmente importante para explorar Strand 3?",
+     "o": [
+      {
+       "t": "La incorporación de una plataforma tecnológica.",
+       "f": "La tecnología es un medio posible en diversas líneas. Por sí misma no define una reforma estructural."
+      },
+      {
+       "t": "El alcance sistémico y la participación de las autoridades nacionales competentes.",
+       "f": "Ambas características son esenciales; verifica también las prioridades específicas de los países implicados."
+      },
+      {
+       "t": "El número de universidades participantes.",
+       "f": "La composición del consorcio importa, pero el número de socios por sí solo no demuestra un cambio del sistema."
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "p": "Dos propuestas incluyen plataformas digitales y formación docente. X incorpora a facultades con poca experiencia a la cooperación. Y transforma currículos y metodologías en varias instituciones. ¿Cuál interpretación está mejor sustentada?",
+     "o": [
+      {
+       "t": "Ambas son Strand 2, porque usan tecnología.",
+       "f": "El recurso digital es un medio. Compara la necesidad y el cambio que pretende cada iniciativa."
+      },
+      {
+       "t": "X podría explorar Strand 1, e Y Strand 2.",
+       "f": "La finalidad y el alcance de los cambios justifican explorar líneas distintas, sujetas a verificación oficial."
+      },
+      {
+       "t": "X es Strand 2 e Y Strand 1, porque ambas incluyen formación.",
+       "f": "La formación es una actividad que puede servir a diferentes propósitos. El contexto y el resultado principal orientan la decisión."
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "p": "Ya has justificado una línea pertinente para una posible iniciativa. ¿Cuál es el paso siguiente?",
+     "o": [
+      {
+       "t": "Contrastar prioridades, elegibilidad y composición del consorcio en las fuentes oficiales vigentes.",
+       "f": "La elección de una línea es solo un punto de partida; las condiciones de la convocatoria y las autorizaciones institucionales son necesarias para avanzar."
+      },
+      {
+       "t": "Adoptar la línea de un proyecto anterior sin más comprobaciones.",
+       "f": "Los antecedentes sirven como orientación; la convocatoria vigente determina las condiciones aplicables."
+      },
+      {
+       "t": "Considerar esa elección como autorización de la universidad.",
+       "f": "Una decisión preliminar de diseño es diferente de la autorización institucional para participar. Consulta los procedimientos de tu universidad."
+      }
+     ],
+     "ok": 0
+    }
+   ],
+   "cierre": [
+    "La movilidad forma personas. CBHE fortalece instituciones y sistemas.",
+    "La línea se elige por el cambio que buscas y hasta dónde llega.",
+    "Las condiciones de cada año se comprueban en la Guía vigente."
+   ]
+  }
+ }
+}
