@@ -301,3 +301,27 @@
 @media(max-width:360px){.fa .uasd-band .in{gap:6px}.fa .uasd-band .lg-uasd img{height:26px}.fa .uasd-band .lg-riu img{height:15px}.fa .uasd-band .ue-flag{width:36px;height:24px}}
 @media(prefers-reduced-motion:reduce){.fa *{transition:none!important;animation:none!important}}
 @media print{.uasd-band,.topbar,.lat,.etapas,.pie-q,footer.site{display:none!important}}
+
+/* Banner de resumen: separa el contenido de las actividades */
+.banda{overflow:hidden;border-radius:16px;margin-top:clamp(28px,4vw,44px);background:linear-gradient(#EAF6FC,#BFE3F4 280px);isolation:isolate}
+.escena{position:relative;background:linear-gradient(transparent 195px,#29235B 195px)}
+.banda h2{padding:22px 28px 0;font-size:clamp(21px,2.1vw,27px)}
+.banda h2 small{display:block;font:700 15px/1.4 var(--f-body);color:var(--a);letter-spacing:0}
+.banda ol{list-style:none;margin:0;padding:0 0 26px;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr))}
+.banda li{--g1:#8CB42C;--g2:#5E7F14;display:grid;grid-template-rows:196px auto;justify-items:center;text-align:center}
+.banda .k2{--g1:#4F9A94;--g2:#2F726D}.banda .k3{--g1:#E7625F;--g2:#B23A3A}.banda .k4{--g1:#F2B632;--g2:#B97B12}.banda .k5{--g1:#035C99;--g2:#014A8B}
+.banda li>svg{width:84px;height:97px;align-self:end;margin-bottom:calc(46px + var(--y)*18px)}
+.banda li div{padding:14px 12px 0;color:#fff;display:grid;gap:4px;align-content:start}
+.banda strong{font:700 18px/1.25 var(--f-display)}.banda li span{font-size:15.5px;line-height:1.45}
+.cerros,.via-r{position:absolute;z-index:-1;left:0;width:100%}.escena{z-index:0}.cerros{top:86px;height:111px}.via-r{top:0;height:196px}
+.via-r path{fill:none;stroke:#fff;stroke-width:4;stroke-dasharray:2 10;stroke-linecap:round;vector-effect:non-scaling-stroke}
+@media(max-width:700px){
+.banda h2{padding:20px 20px 0}
+.escena{background:none;padding-bottom:74px}.via-r{display:none}.cerros{top:auto;bottom:0;height:92px}
+.banda ol{grid-template-columns:1fr;padding:16px 20px 0;gap:0}
+.banda li{grid-template:auto/58px 1fr;gap:16px;text-align:left;align-items:center;justify-items:start;position:relative;padding-block:9px}
+.banda li:not(:last-child)::after{content:"";position:absolute;left:28px;top:calc(50% + 34px);bottom:calc(-50% + 34px);border-left:3px dotted var(--a)}
+.banda li>svg{width:56px;height:65px;margin:0;align-self:center}
+.banda li div{padding:0;color:var(--t);gap:2px}.banda strong{color:var(--m)}
+}
+#comprende{border-bottom:0;padding-bottom:0}

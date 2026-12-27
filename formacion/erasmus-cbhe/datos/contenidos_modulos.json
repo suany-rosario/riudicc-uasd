@@ -570,7 +570,32 @@
     "La movilidad forma personas. CBHE fortalece instituciones y sistemas.",
     "La línea se elige por el cambio que buscas y hasta dónde llega.",
     "Las condiciones de cada año se comprueban en la Guía vigente."
-   ]
+   ],
+   "resumen": {
+    "titulo": "De formar personas a cambiar sistemas",
+    "globos": [
+     {
+      "t": "Movilidad",
+      "x": "Forma a personas. Es otra acción de Erasmus+.",
+      "alto": 0
+     },
+     {
+      "t": "Strand 1",
+      "x": "Abre la puerta a quienes tienen poca experiencia.",
+      "alto": 1
+     },
+     {
+      "t": "Strand 2",
+      "x": "Transforma instituciones.",
+      "alto": 2
+     },
+     {
+      "t": "Strand 3",
+      "x": "Reforma sistemas nacionales, con las autoridades.",
+      "alto": 3
+     }
+    ]
+   }
   },
   "modulo-2": {
    "objetivo": "Al terminar podrás distinguir los papeles de un consorcio, valorar qué socio te conviene y preparar un primer contacto.",
@@ -984,7 +1009,32 @@
     "Un buen socio cubre lo que a tu equipo le falta y comparte la necesidad.",
     "La composición mínima se comprueba cada año, y cumplirla no garantiza la financiación.",
     "Un PIF breve y un mensaje concreto abren más puertas que un correo masivo."
-   ]
+   ],
+   "resumen": {
+    "titulo": "De lo que te falta al primer contacto",
+    "globos": [
+     {
+      "t": "Tu carencia",
+      "x": "Pregúntate qué le falta a tu equipo.",
+      "alto": 0
+     },
+     {
+      "t": "Las cuatro vías",
+      "x": "Buscador, proyectos financiados, puntos focales y tus relaciones.",
+      "alto": 1
+     },
+     {
+      "t": "El mínimo",
+      "x": "Comprueba la composición que exige la convocatoria.",
+      "alto": 2
+     },
+     {
+      "t": "El contacto",
+      "x": "Lleva un PIF breve y un mensaje concreto.",
+      "alto": 3
+     }
+    ]
+   }
   },
   "modulo-3": {
    "objetivo": "Al terminar podrás distinguir registros y papeles, y saber qué debe comprobar tu universidad antes de presentar una propuesta.",
@@ -1471,7 +1521,32 @@
      ],
      "r": "Los socios asociados necesitan PIC para la solicitud, pero normalmente quedan fuera de la validación."
     }
-   ]
+   ],
+   "resumen": {
+    "titulo": "Cada nombre, una función",
+    "globos": [
+     {
+      "t": "EU Login",
+      "x": "Tu cuenta personal para entrar al portal.",
+      "alto": 1
+     },
+     {
+      "t": "PIC",
+      "x": "El código de nueve cifras de la institución.",
+      "alto": 1.6
+     },
+     {
+      "t": "LEAR",
+      "x": "La persona que gestiona los datos de la institución.",
+      "alto": 1
+     },
+     {
+      "t": "Consentimiento",
+      "x": "Por escrito, de cada universidad beneficiaria.",
+      "alto": 1.6
+     }
+    ]
+   }
   },
   "modulo-4": {
    "objetivo": "Al terminar podrás localizar las plantillas oficiales, reconocer las partes de una propuesta y comprobar que todo encaja.",
@@ -1940,7 +2015,37 @@
     "Las plantillas definitivas salen del sistema de presentación de la convocatoria.",
     "Necesidad, objetivo, actividades, productos e indicadores forman una sola cadena.",
     "El presupuesto se justifica por tareas, paquetes de trabajo y beneficiarios."
-   ]
+   ],
+   "resumen": {
+    "titulo": "Una sola cadena",
+    "globos": [
+     {
+      "t": "Necesidad",
+      "x": "El problema, demostrado con datos.",
+      "alto": 0
+     },
+     {
+      "t": "Objetivo",
+      "x": "El cambio que buscas.",
+      "alto": 0.75
+     },
+     {
+      "t": "Actividades",
+      "x": "Lo que harán los socios.",
+      "alto": 1.5
+     },
+     {
+      "t": "Productos",
+      "x": "Lo que queda hecho.",
+      "alto": 2.25
+     },
+     {
+      "t": "Indicadores",
+      "x": "Cómo compruebas el avance.",
+      "alto": 3
+     }
+    ]
+   }
   },
   "modulo-5": {
    "objetivo": "Al terminar tendrás el borrador de una nota conceptual y sabrás qué te falta para conversar con tu universidad y con posibles socios.",
@@ -2429,7 +2534,37 @@
     "Una nota conceptual abre una conversación. No es una solicitud.",
     "Lo que falta por confirmar se escribe, no se esconde.",
     "Tu siguiente paso debe ser uno, concreto y pronto."
-   ]
+   ],
+   "resumen": {
+    "titulo": "Todo lo que ya tienes para tu nota",
+    "globos": [
+     {
+      "t": "Módulo 1",
+      "x": "La necesidad y la línea.",
+      "alto": 0
+     },
+     {
+      "t": "Módulo 2",
+      "x": "Los socios que te convienen.",
+      "alto": 1
+     },
+     {
+      "t": "Módulo 3",
+      "x": "Las comprobaciones de tu universidad.",
+      "alto": 1
+     },
+     {
+      "t": "Módulo 4",
+      "x": "La cadena que lo une todo.",
+      "alto": 2
+     },
+     {
+      "t": "Tu nota",
+      "x": "Una o dos páginas y un siguiente paso.",
+      "alto": 3
+     }
+    ]
+   }
   }
  },
  "salida": [
