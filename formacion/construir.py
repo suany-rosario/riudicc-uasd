@@ -14,7 +14,7 @@ def partes(pre):
     def rutas(s): return re.sub(r'(src|href)="(?!https?:|mailto:|#|/|\.\.)([^"]+)"',lambda m:f'{m[1]}="{pre}{m[2]}"',s)
     franja=rutas(re.search(r'<div class="uasd-band">.*?</div>\s*</div>',PORTAL,re.S)[0])
     pie=rutas(re.search(r'<footer class="site">.*?</footer>',PORTAL,re.S)[0])
-    pie=pie.replace('<span data-correo></span>','<a href="mailto:srosario64@uasd.edu.do">srosario64@uasd.edu.do</a>').replace(' · Actualizado: <span id="actualizado"></span>','')
+    pie=re.sub(r'\s*<p>Actualizado: <span id="actualizado"></span></p>','',pie)
     menu=f'''<header class="topbar"><div class="in"><a class="brand brand-txt" href="{pre}index.html"><b>RIUDICC</b><span>UASD</span></a>
 <nav class="nav" aria-label="Secciones del portal"><a href="{pre}index.html#riudicc">Qué es RIUDICC</a><a href="{pre}tablon.html">Convocatorias</a><a class="on" href="{pre}formacion/index.html">Formación abierta</a><a href="{pre}index.html#contacto">Contacto</a><a href="{pre}index.html#observatorio" class="cta">Observatorio</a></nav></div></header>'''
     return franja,menu,pie
