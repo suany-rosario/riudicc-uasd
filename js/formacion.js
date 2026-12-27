@@ -139,8 +139,12 @@
   });
   $$('form',R).forEach(f=>{if(!f.classList.contains('preg'))f.addEventListener('submit',e=>e.preventDefault())});
 
-  // «Ver qué sé ya» abre el diagnóstico
+  // «Ver qué sabes ya» abre el diagnóstico
   const dg=$('#diagnostico details',R); if(dg)$$('a[href="#diagnostico"]',R).forEach(a=>a.addEventListener('click',()=>{dg.open=true}));
+
+  // Los cinco pasos de la portada: abiertos en pantallas grandes, plegados en el teléfono
+  const pl=$$('.pleg',R), mq=matchMedia('(max-width:600px)');
+  if(pl.length){const aj=()=>pl.forEach(d=>{d.open=!mq.matches}); aj(); mq.addEventListener('change',aj)}
 
   // Menú del curso en el móvil
   const lat=$('.lat',R); if(lat){const b=$('.abre',lat); b.addEventListener('click',()=>b.setAttribute('aria-expanded',lat.classList.toggle('ab')))}
