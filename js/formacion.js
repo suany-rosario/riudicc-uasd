@@ -8,13 +8,10 @@
  const pon=(k,v)=>{try{localStorage.setItem(K+k,JSON.stringify(v));return true}catch(e){return false}};
  const quita=k=>{try{localStorage.removeItem(K+k)}catch(e){}};
 
- // Video: YouTube solo se carga cuando la persona lo pide
- $$('.video').forEach(v=>{const b=$('button',v); if(b) b.addEventListener('click',()=>{
-  const f=document.createElement('iframe');
-  f.src='https://www.youtube-nocookie.com/embed/'+v.dataset.video+'?autoplay=1&rel=0&hl=es';
-  f.title='Video: '+v.dataset.titulo; f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true;
-  f.referrerPolicy='strict-origin-when-cross-origin'; v.replaceChildren(f); f.focus();
- })});
+ // Video propio: el botón grande desaparece al empezar y quedan los controles del reproductor
+ $$('.video').forEach(v=>{const b=$('.play',v),m=$('video',v); if(!b||!m)return;
+  m.controls=false; const ya=()=>{m.controls=true;b.hidden=true};
+  b.addEventListener('click',()=>{ya();m.play().catch(()=>{});m.focus()}); m.addEventListener('play',ya)});
 
  // Preguntas con explicación
  $$('.preg').forEach(f=>{

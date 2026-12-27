@@ -4,7 +4,8 @@
   "canal": "https://www.youtube.com/@riudicc-uasd",
   "bienvenida": {
    "id": "7xH4N5QzChE",
-   "dur": "1:17"
+   "dur": "1:17",
+   "mp4": "videos/bienvenida.mp4"
   }
  },
  "modulos": [
@@ -210,7 +211,8 @@
    "objetivo": "Al terminar podrás distinguir las tres líneas de CBHE y argumentar cuál responde mejor a una necesidad de tu universidad.",
    "video": {
     "id": "9zFM0RmAZ2c",
-    "dur": "2:35"
+    "dur": "2:35",
+    "mp4": "videos/modulo-1.mp4"
    },
    "guion": [
     "Cuando hablamos de Erasmus+, muchas personas piensan en estudiantes que viajan a otro país para realizar parte de sus estudios. Sin embargo, este programa también ofrece importantes oportunidades de cooperación entre universidades.",

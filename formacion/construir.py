@@ -46,8 +46,12 @@ def pagina(titulo,desc,cuerpo,pre,js=True,datos=None):
 '''
 
 def video(v,titulo,cartel):
-    return f'''<div class="video" data-video="{v['id']}" data-titulo="{E(titulo)}"><img src="{cartel}" alt="" width="816" height="459"><button type="button" class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg><span>Reproducir video <small>{v['dur']} min</small></span></button></div>
-<p class="nota">Al reproducirlo te conectas con YouTube. También puedes <a href="https://youtu.be/{v['id']}" target="_blank" rel="noopener">abrirlo en YouTube</a>.</p>'''
+    # Reproductor propio: el video se sirve desde el portal, sin YouTube. Máximo 25 MB por archivo (Cloudflare Pages).
+    f=CURSO/v['mp4']
+    if not f.exists(): FALTAN.append(v['mp4'])
+    elif f.stat().st_size>25*1048576: sys.exit(f"{v['mp4']} pasa de 25 MB: comprímelo antes de publicar.")
+    return f'''<div class="video"><video src="{v['mp4']}" poster="{cartel}" controls controlslist="nodownload" playsinline preload="none" aria-label="Video: {E(titulo)}"></video><button type="button" class="play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg><span>Reproducir video <small>{v['dur']} min</small></span></button></div>'''
+FALTAN=[]
 
 def preguntas(qs,clave,linea=False):
     s=''
@@ -159,4 +163,5 @@ if __name__=='__main__':
     (CURSO/'index.html').write_text(inicio(),encoding='utf-8')
     for m in MODS:
         if m['listo']: (CURSO/f'{m["slug"]}.html').write_text(modulo(m),encoding='utf-8')
+    if FALTAN: print('No publicar todavía. Faltan videos:',', '.join(FALTAN))
     print('Páginas generadas:',2+sum(m['listo'] for m in MODS))
