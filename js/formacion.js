@@ -12,6 +12,35 @@
  const CURSO='Cómo participar en proyectos Erasmus+ (RIUDICC-UASD)';
 
  const W={
+ // Inicio: galaxia de términos
+ galaxia(w,D){const f=$('.def',w), bs=$$('.est button',w);
+  const elige=b=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));const a=nuevo('a','','Lo verás en el Módulo '+b.dataset.m);a.href='modulo-'+b.dataset.m+'.html';if($('[data-vista]'))a.href='#modulo-'+b.dataset.m;f.replaceChildren(nuevo('strong','',b.dataset.t),nuevo('p','',D.glosario[b.dataset.t]),a)};
+  bs.forEach(b=>b.addEventListener('click',()=>elige(b))); elige(bs[0])},
+
+ // Módulo 1: países que pueden participar
+ mapa(w,D){const s=$('select',w), f=$('.ficha-s',w), ps=$$('.mapa [data-c]',w), gs=$$('.ley button',w), G=D.mapa.grupos;
+  const ficha=(t,x)=>{const d=nuevo('div');d.append(nuevo('b','',t),x);return d};
+  const pais=c=>{const g=G.find(x=>x.p[c]);if(!g)return;ps.forEach(p=>{p.classList.toggle('sel',p.dataset.c===c);p.classList.remove('baja')});gs.forEach(b=>b.setAttribute('aria-pressed',false));s.value=c;f.replaceChildren(ficha(g.p[c],g.n+'. '+g.t+(D.mapa.nota[c]?' '+D.mapa.nota[c]:'')))};
+  const grupo=id=>{const g=G.find(x=>x.id===id);gs.forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===id));ps.forEach(p=>{p.classList.remove('sel');p.classList.toggle('baja',!g.p[p.dataset.c])});s.value='';f.replaceChildren(ficha(g.n+', '+Object.keys(g.p).length+' países',Object.values(g.p).join(', ')+'.'))};
+  s.addEventListener('change',()=>pais(s.value)); ps.forEach(p=>p.addEventListener('click',()=>pais(p.dataset.c))); gs.forEach(b=>b.addEventListener('click',()=>grupo(b.dataset.g))); pais('DOM')},
+
+ // Módulo 3: momentos del registro
+ momentos(w){const b=$$('.via button',w), p=$$('.mom',w), ir=i=>{b.forEach((x,j)=>{x.setAttribute('aria-pressed',j===i);x.classList.toggle('ya',j<i)});p.forEach((x,j)=>x.hidden=j!==i)};b.forEach((x,i)=>x.addEventListener('click',()=>ir(i)));ir(0)},
+
+ // Módulo 4: calendario y criterios
+ calendario(w){const h=new Date(), c=new Date(w.dataset.cierre), n=Math.ceil((c-h)/864e5), li=$$('.cal li',w);
+  $('.faltan',w).textContent=n>1?'Quedan '+n+' días para el cierre.':n===1?'Queda un día para el cierre.':'El plazo ya cerró. Consulta la próxima convocatoria en el portal europeo.';
+  let a=0;li.forEach((l,i)=>{if(new Date(l.dataset.d)<=h)a=i});li.forEach((l,i)=>{l.classList.toggle('ya',i<a);if(i===a){l.classList.add('hoy');l.setAttribute('aria-current','step')}})},
+ criterios(w,D){const b=$$('.cri button',w), f=$('.ficha-s',w), ir=i=>{const c=D.criterios[i],d=nuevo('div');b.forEach((x,j)=>x.setAttribute('aria-pressed',j===i));d.append(nuevo('b','',c.n+': hasta '+c.m+' puntos, mínimo '+c.m/2),c.t);f.replaceChildren(d)};b.forEach((x,i)=>x.addEventListener('click',()=>ir(i)));ir(0)},
+
+ // Módulo 5: contribución estimada
+ calc(w,D){const s=$('select',w), t=$('input',w), f=$('.ficha-s',w), e=n=>Math.round(n).toLocaleString('en-US')+' €';
+  const va=()=>{const L=D.limites.find(x=>x.n===+s.value), n=+t.value, d=(a,x)=>{const y=nuevo('div');y.append(nuevo('b','',a),x);return y};
+   if(!(n>0)){f.replaceChildren(d('Falta el coste','Escribe un número mayor que cero.'));return}
+   const p=n*D.tasa/100, c=Math.min(p,L.b); $('.reparto i',w).style.width=c/n*100+'%';
+   f.replaceChildren(d('Podría cubrir la Unión Europea',e(c)),d('Tendría que aportar el consorcio',e(n-c)),d('Qué significa',p>L.b?'El '+D.tasa+' % pasa del máximo del Strand '+L.n+'. El resto lo pondría el consorcio.':p<L.a?'La subvención quedaría por debajo del mínimo del Strand '+L.n+' ('+e(L.a)+'). Revisa el alcance o la línea.':'La subvención entra en el rango del Strand '+L.n+'. Cada coste debe justificarse por tarea y por beneficiario.'))};
+  s.addEventListener('change',va);t.addEventListener('input',va);s.value='2';va()},
+
  // Módulo 1: las tres líneas
  strands(cp,D){const fi=$('.ficha-s',cp), gl=$('#globoAro',cp), P={1:[204,252],2:[151,204],3:[82,164]};
   const elige=n=>{const t=D.strands[n-1];
@@ -23,7 +52,7 @@
 
  // Módulo 2: composición de un consorcio
  socios(w,D){const ul=$('.reglas',w), v=$('.veredicto',w);
-  const pinta=()=>{const s=$$('input:checked',w).map(i=>D.socios.find(x=>x.id===i.value)), ies=s.filter(x=>!x.aso);
+  const pinta=()=>{$$('.cielo2 [data-id]',w).forEach(g=>g.classList.toggle('on',!!$('#uni-'+g.dataset.id,w).checked));const s=$$('input:checked',w).map(i=>D.socios.find(x=>x.id===i.value)), ies=s.filter(x=>!x.aso);
    const pais=z=>{const o={};ies.filter(x=>(x.z==='ue')===(z==='ue')).forEach(x=>o[x.p]=(o[x.p]||0)+1);return o};
    const ue=pais('ue'), al=pais('al'), nue=ies.filter(x=>x.z==='ue').length, nal=ies.length-nue, dos=Object.values(al).filter(n=>n>1).length;
    const tiene=c=>s.some(x=>x.c===c), falta=[['accesibilidad','accesibilidad digital'],['docencia','formación docente'],['evaluacion','evaluación']].filter(c=>!tiene(c[0])).map(c=>c[1]);

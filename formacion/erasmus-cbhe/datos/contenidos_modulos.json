@@ -170,6 +170,10 @@
    "Grupo de organizaciones que prepara y ejecuta junto un mismo proyecto."
   ],
   [
+   "Entregable",
+   "Producto que el proyecto se compromete a entregar, como una guía o un informe. En inglés, deliverable."
+  ],
+  [
    "EU Login",
    "Cuenta personal para entrar en los servicios de la Comisión Europea."
   ],
@@ -182,12 +186,20 @@
    "Institución de educación superior."
   ],
   [
+   "Indicador",
+   "Medida que permite comprobar un avance: qué se mide, cuánto se espera y para cuándo."
+  ],
+  [
    "LEAR",
    "Persona que el representante legal designa para gestionar los datos de la institución en el portal europeo."
   ],
   [
    "Lump sum",
    "Suma alzada: un importe fijo que se paga por paquetes de trabajo ejecutados y aceptados."
+  ],
+  [
+   "Nota conceptual",
+   "Documento de una o dos páginas que resume una idea de proyecto para conversar con socios y con la institución."
   ],
   [
    "OID",
@@ -1436,6 +1448,34 @@
     "EU Login identifica a una persona. El PIC identifica a una institución.",
     "Primero se comprueba el registro existente y después, si hace falta, se crea.",
     "Ningún socio entra como beneficiario sin su consentimiento por escrito."
+   ],
+   "momentos": [
+    {
+     "n": "Antes de presentar",
+     "x": [
+      "Buscar si la universidad ya tiene un PIC.",
+      "Si falta, registrarla por el canal autorizado.",
+      "Reunir los consentimientos por escrito de los futuros beneficiarios."
+     ],
+     "r": "El PIC puede estar pendiente de validación."
+    },
+    {
+     "n": "Si la propuesta es seleccionada",
+     "x": [
+      "El servicio de validación puede pedir documentos sobre la entidad.",
+      "La universidad responde por el portal."
+     ],
+     "r": "Tener un PIC y estar validada son cosas distintas."
+    },
+    {
+     "n": "Al preparar el acuerdo",
+     "x": [
+      "Se valida al LEAR, obligatorio para las beneficiarias.",
+      "Se asignan los firmantes del proyecto.",
+      "Cuando corresponde, se comprueban la capacidad financiera y la cuenta bancaria de la coordinadora."
+     ],
+     "r": "Los socios asociados necesitan PIC para la solicitud, pero normalmente quedan fuera de la validación."
+    }
    ]
   },
   "modulo-4": {
@@ -2497,5 +2537,478 @@
   "Fue fácil moverme por el curso",
   "Los recursos descargables son útiles",
   "Pude usarlo sin barreras de acceso"
+ ],
+ "anual": {
+  "ano": 2027,
+  "visto": "diciembre de 2026",
+  "fuente_paises": [
+   "Guía 2027: países admisibles",
+   "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
+  ],
+  "fuente_eacea": [
+   "EACEA: presentación de CBHE 2027 (PDF)",
+   "https://www.eacea.ec.europa.eu/document/download/60a342ac-d32d-4cda-99e4-0af177598abf_en?filename=2027%20CBHE%20Full-length-final.pdf"
+  ],
+  "grupos": [
+   {
+    "id": "ue",
+    "n": "Unión Europea",
+    "c": "#035C99",
+    "p": [
+     [
+      "DEU",
+      "Alemania"
+     ],
+     [
+      "AUT",
+      "Austria"
+     ],
+     [
+      "BGR",
+      "Bulgaria"
+     ],
+     [
+      "BEL",
+      "Bélgica"
+     ],
+     [
+      "CZE",
+      "Chequia"
+     ],
+     [
+      "CYP",
+      "Chipre"
+     ],
+     [
+      "HRV",
+      "Croacia"
+     ],
+     [
+      "DNK",
+      "Dinamarca"
+     ],
+     [
+      "SVK",
+      "Eslovaquia"
+     ],
+     [
+      "SVN",
+      "Eslovenia"
+     ],
+     [
+      "ESP",
+      "España"
+     ],
+     [
+      "EST",
+      "Estonia"
+     ],
+     [
+      "FIN",
+      "Finlandia"
+     ],
+     [
+      "FRA",
+      "Francia"
+     ],
+     [
+      "GRC",
+      "Grecia"
+     ],
+     [
+      "HUN",
+      "Hungría"
+     ],
+     [
+      "IRL",
+      "Irlanda"
+     ],
+     [
+      "ITA",
+      "Italia"
+     ],
+     [
+      "LVA",
+      "Letonia"
+     ],
+     [
+      "LTU",
+      "Lituania"
+     ],
+     [
+      "LUX",
+      "Luxemburgo"
+     ],
+     [
+      "MLT",
+      "Malta"
+     ],
+     [
+      "NLD",
+      "Países Bajos"
+     ],
+     [
+      "POL",
+      "Polonia"
+     ],
+     [
+      "PRT",
+      "Portugal"
+     ],
+     [
+      "ROU",
+      "Rumanía"
+     ],
+     [
+      "SWE",
+      "Suecia"
+     ]
+    ],
+    "t": "Estado miembro de la Unión Europea. Cuenta para el mínimo europeo: hacen falta al menos dos países de la Unión Europea o asociados, con una institución de educación superior cada uno."
+   },
+   {
+    "id": "as",
+    "n": "Países asociados",
+    "c": "#6CC5EE",
+    "p": [
+     [
+      "ISL",
+      "Islandia"
+     ],
+     [
+      "LIE",
+      "Liechtenstein"
+     ],
+     [
+      "MKD",
+      "Macedonia del Norte"
+     ],
+     [
+      "NOR",
+      "Noruega"
+     ],
+     [
+      "GBR",
+      "Reino Unido"
+     ],
+     [
+      "SRB",
+      "Serbia"
+     ],
+     [
+      "CHE",
+      "Suiza"
+     ],
+     [
+      "TUR",
+      "Türkiye"
+     ]
+    ],
+    "t": "País asociado al programa. Cuenta como europeo para formar el consorcio."
+   },
+   {
+    "id": "r10",
+    "n": "Región 10, América Latina",
+    "c": "#E7625F",
+    "p": [
+     [
+      "ARG",
+      "Argentina"
+     ],
+     [
+      "BOL",
+      "Bolivia"
+     ],
+     [
+      "BRA",
+      "Brasil"
+     ],
+     [
+      "CHL",
+      "Chile"
+     ],
+     [
+      "COL",
+      "Colombia"
+     ],
+     [
+      "CRI",
+      "Costa Rica"
+     ],
+     [
+      "ECU",
+      "Ecuador"
+     ],
+     [
+      "SLV",
+      "El Salvador"
+     ],
+     [
+      "GTM",
+      "Guatemala"
+     ],
+     [
+      "HND",
+      "Honduras"
+     ],
+     [
+      "MEX",
+      "México"
+     ],
+     [
+      "NIC",
+      "Nicaragua"
+     ],
+     [
+      "PAN",
+      "Panamá"
+     ],
+     [
+      "PRY",
+      "Paraguay"
+     ],
+     [
+      "PER",
+      "Perú"
+     ],
+     [
+      "URY",
+      "Uruguay"
+     ],
+     [
+      "VEN",
+      "Venezuela"
+     ]
+    ],
+    "t": "Región 10. Sus instituciones pueden participar y coordinar proyectos multinacionales. No hay proyectos nacionales para esta región."
+   },
+   {
+    "id": "r11",
+    "n": "Región 11, Caribe",
+    "c": "#F5C549",
+    "p": [
+     [
+      "ATG",
+      "Antigua y Barbuda"
+     ],
+     [
+      "BHS",
+      "Bahamas"
+     ],
+     [
+      "BRB",
+      "Barbados"
+     ],
+     [
+      "BLZ",
+      "Belice"
+     ],
+     [
+      "CUB",
+      "Cuba"
+     ],
+     [
+      "DMA",
+      "Dominica"
+     ],
+     [
+      "GRD",
+      "Granada"
+     ],
+     [
+      "GUY",
+      "Guyana"
+     ],
+     [
+      "HTI",
+      "Haití"
+     ],
+     [
+      "JAM",
+      "Jamaica"
+     ],
+     [
+      "DOM",
+      "República Dominicana"
+     ],
+     [
+      "KNA",
+      "San Cristóbal y Nieves"
+     ],
+     [
+      "VCT",
+      "San Vicente y las Granadinas"
+     ],
+     [
+      "LCA",
+      "Santa Lucía"
+     ],
+     [
+      "SUR",
+      "Surinam"
+     ],
+     [
+      "TTO",
+      "Trinidad y Tobago"
+     ]
+    ],
+    "t": "Región 11. Sus instituciones pueden participar y coordinar proyectos multinacionales. No hay proyectos nacionales para esta región."
+   }
+  ],
+  "nota": {
+   "CHE": "Su asociación depende de que se cumplan las condiciones del acuerdo.",
+   "GBR": "Su asociación depende de que se cumplan las condiciones del acuerdo.",
+   "DOM": "Un proyecto con América Latina sería interregional."
+  },
+  "cierre": "2027-02-09T17:00:00+01:00",
+  "calendario": [
+   {
+    "q": "Diciembre de 2026",
+    "n": "Se abre la convocatoria",
+    "t": "Conviene tener ya la necesidad, los socios y los registros en marcha.",
+    "d": "2026-12-01"
+   },
+   {
+    "q": "9 de febrero de 2027",
+    "n": "Cierra el plazo",
+    "t": "A las 17:00 de Bruselas, las 12:00 de Santo Domingo. No esperes al último día: el sistema se cierra a esa hora.",
+    "d": "2027-02-09"
+   },
+   {
+    "q": "Febrero a julio de 2027",
+    "n": "Evaluación",
+    "t": "Las propuestas se valoran con cuatro criterios.",
+    "d": "2027-02-10"
+   },
+   {
+    "q": "Julio a agosto de 2027",
+    "n": "Resultados",
+    "t": "Se informa a quienes presentaron una propuesta.",
+    "d": "2027-07-15"
+   },
+   {
+    "q": "Septiembre a noviembre de 2027",
+    "n": "Firma del acuerdo",
+    "t": "Las propuestas seleccionadas preparan y firman el acuerdo de subvención. Aquí llegan las validaciones pendientes.",
+    "d": "2027-09-01"
+   }
+  ],
+  "criterios": [
+   {
+    "n": "Pertinencia",
+    "m": 30,
+    "c": "#9EC438",
+    "t": "¿La necesidad está demostrada y responde a las prioridades? En caso de empate, es el primer criterio que decide."
+   },
+   {
+    "n": "Diseño y ejecución",
+    "m": 30,
+    "c": "#6EAEAA",
+    "t": "¿El plan es viable, coherente y medible?"
+   },
+   {
+    "n": "Asociación y cooperación",
+    "m": 20,
+    "c": "#F08D86",
+    "t": "¿Los socios se complementan y tienen tareas claras?"
+   },
+   {
+    "n": "Sostenibilidad, impacto y difusión",
+    "m": 20,
+    "c": "#F5C549",
+    "t": "¿Qué cambia y quién lo mantiene después?"
+   }
+  ],
+  "presupuesto": [
+   {
+    "n": "América Latina, región 10",
+    "e": 9949369,
+    "p": [
+     4,
+     6,
+     3
+    ]
+   },
+   {
+    "n": "Caribe, región 11",
+    "e": 668866,
+    "p": [
+     1,
+     0,
+     0
+    ]
+   }
+  ],
+  "strands": [
+   {
+    "n": 1,
+    "a": 200000,
+    "b": 400000
+   },
+   {
+    "n": 2,
+    "a": 400000,
+    "b": 800000
+   },
+   {
+    "n": 3,
+    "a": 600000,
+    "b": 1000000
+   }
+  ],
+  "tasa": 90
+ },
+ "galaxia": [
+  {
+   "n": 1,
+   "t": "Qué es CBHE",
+   "c": "#9EC438",
+   "e": [
+    "CBHE",
+    "Strand",
+    "Global Gateway"
+   ]
+  },
+  {
+   "n": 2,
+   "t": "Socios",
+   "c": "#6EAEAA",
+   "e": [
+    "Consorcio",
+    "PIF",
+    "Punto focal nacional"
+   ]
+  },
+  {
+   "n": 3,
+   "t": "Tu institución",
+   "c": "#F08D86",
+   "e": [
+    "PIC",
+    "EU Login",
+    "LEAR",
+    "OID"
+   ]
+  },
+  {
+   "n": 4,
+   "t": "La propuesta",
+   "c": "#F5C549",
+   "e": [
+    "Work package",
+    "Lump sum",
+    "Entregable",
+    "Indicador"
+   ]
+  },
+  {
+   "n": 5,
+   "t": "Nota conceptual",
+   "c": "#6CC5EE",
+   "e": [
+    "Nota conceptual",
+    "IES"
+   ]
+  }
  ]
 }

@@ -89,10 +89,10 @@ def inicio():
 <section class="lim sec"><h2>Cada módulo sigue el mismo camino</h2><ol class="pasos">{pasos}</ol><p class="nota">Puedes saltarte pasos, repetirlos o usar solo la guía. Nada se califica ni se envía.</p></section>
 <section class="franja" id="diagnostico"><div class="lim sec"><h2>Antes de empezar: ¿qué sabes ya?</h2><p class="ent2">Cinco preguntas voluntarias, una por módulo. Te dicen por dónde empezar y, al final del curso, te servirán para comparar.</p><details class="mas"><summary>Responder las cinco preguntas</summary>{preguntas(D['diagnostico'],'dx')}</details></div></section>
 <section class="lim sec dos"><div><h2>Para quién es</h2><p>Docentes, investigadores y personal de gestión de universidades de América Latina y el Caribe que quieren participar en un proyecto Erasmus+ y no saben por dónde empezar. No hace falta experiencia previa.</p></div><div><h2>Qué necesitas</h2><p>Un navegador y una idea, aunque sea pequeña. Si aún no la tienes, puedes trabajar con el caso ficticio de la Universidad Horizonte del Caribe. No escribas datos personales, bancarios ni confidenciales.</p></div></section>
-<section class="lim sec" id="glosario"><h2>Siglas y términos</h2><dl class="glo">{glo}</dl></section>
+<section class="lim sec" id="glosario"><h2>La galaxia de Erasmus+</h2><p class="ent2">Cada constelación es un módulo y cada estrella, un término que encontrarás en él. Toca una para saber qué significa.</p>{galaxia()}<details class="mas"><summary>Ver todos los términos en una lista</summary><dl class="glo">{glo}</dl></details></section>
 <div class="lim">{CRED}</div>
 </main>'''
-    return pagina(C['titulo']+' | RIUDICC-UASD','Curso abierto y gratuito de autoaprendizaje sobre proyectos Erasmus+ CBHE: cinco módulos con video, guía, actividades y autoevaluación.',c,'../../',True,dict(q=dict(dx=D['diagnostico'])))
+    return pagina(C['titulo']+' | RIUDICC-UASD','Curso abierto y gratuito de autoaprendizaje sobre proyectos Erasmus+ CBHE: cinco módulos con video, guía, actividades y autoevaluación.',c,'../../',True,dict(q=dict(dx=D['diagnostico']),glosario=dict((a,b) for a,b in D['glosario'])))
 
 def lateral(act):
     li=''.join(f'<li class="{"act" if m["slug"]==act else ""}" data-mod="{m["slug"]}" style="--c:{m["color"]}">'+(f'<a href="{m["slug"]}.html"{" aria-current=page" if m["slug"]==act else ""}>' if m['listo'] else '<span class="montaje">')+f'<i>{m["n"]}</i><span>{E(m["corto"])}<small>{m["min"]} min</small></span>'+('</a>' if m['listo'] else '</span>')+'</li>' for m in MODS)
@@ -108,6 +108,8 @@ def aros(st):
     return f'<svg class="aros" viewBox="0 0 600 300" role="img" aria-label="Tres arcos, uno dentro de otro: el Strand 1 llega a equipos que empiezan, el Strand 2 a la institución y el Strand 3 al sistema de un país.">{s}<path d="M20 291H580" stroke="#29235B" stroke-width="4" stroke-linecap="round"/><g id="globoAro"><image href="img/globo.svg" x="-28" y="-70" width="56" height="70"/></g></svg>'
 
 def explora_1(d):
+    return strands1(d)+mapa()
+def strands1(d):
     st=d['strands']
     bt=''.join(f'<button type="button" data-n="{t["n"]}" aria-pressed="false" style="--c:{t["col"]}"><b>Strand {t["n"]}</b>{E(t["nom"])}</button>' for t in st)
     filas=[('Qué busca','busca'),('Hasta dónde llega','alcance'),('Quién interviene','quien'),('Pregunta para decidir','preg'),('Ejemplo ficticio','ej')]
@@ -117,6 +119,15 @@ def explora_1(d):
 <details class="mas"><summary>Comparar las tres líneas en una tabla</summary><div class="desl" tabindex="0" role="region" aria-label="Tabla comparativa">{tab}</div></details>
 <p class="aviso">Esta comparación sirve para orientarte. Antes de decidir, comprueba las condiciones en la Guía vigente.</p>'''
 
+def cielo2(d):
+    P=dict(h=(500,190),r=(150,70),p=(110,190),c=(190,300),n=(420,320),b=(850,90),k=(890,215),m=(640,60),a=(690,320)); s=''; l=''
+    for x in d['socios']:
+        a,b=P[x['id']]; c={'ue':'#6CC5EE','car':'#F5C549','lat':'#F08D86'}[x['z']]
+        if x['id']!='h': l+=f'<path data-id="{x["id"]}" d="M500 190L{a} {b}" stroke="{c}"/>'
+        s+=f'<g data-id="{x["id"]}"><circle cx="{a}" cy="{b}" r="{22 if x["id"]=="h" else 13}" fill="{c}"/><text x="{a}" y="{b+(44 if x["id"]=="h" else 34)}">{E(x["n"].replace("Universidad ","").replace(" del Caribe",""))}</text></g>'
+    polvo=''.join(f'<circle cx="{(i*193)%1000}" cy="{(i*89+17)%390}" r="{.8+(i%4)*.5}"/>' for i in range(80))
+    return f'<svg class="cielo2" viewBox="0 0 1000 390" aria-hidden="true"><rect width="1000" height="390" rx="16" fill="#1D1846"/><g fill="#fff" opacity=".5">{polvo}</g>{l}{s}</svg>'
+
 def explora_2(d):
     zonas=[('ue','Unión Europea o países asociados'),('al','América Latina y el Caribe')]
     s=''
@@ -124,10 +135,11 @@ def explora_2(d):
         for_=[x for x in d['socios'] if (x['z']=='ue')==(z=='ue')]
         s+=f'<fieldset><legend>{t}</legend>'+''.join(f'<label class="uni"><input type="checkbox" id="uni-{x["id"]}" value="{x["id"]}"{" checked disabled" if x.get("fijo") else ""}><span><strong>{E(x["n"])}</strong><small>{E(x["p"])}{" · asociación, no es IES" if x.get("aso") else ""}{" · tu punto de partida" if x.get("fijo") else ""}</small>{E(x["a"])}</span></label>' for x in for_)+'</fieldset>'
     return f'''<h3>Arma un consorcio</h3><p>La Universidad Horizonte del Caribe quiere que sus recursos digitales sean accesibles. Le faltan tres capacidades: accesibilidad digital, formación docente y evaluación. Elige con quién se aliaría y mira qué condiciones se cumplen.</p>
-<div class="comp" data-w="socios"><div class="unis">{s}</div><div class="tablero" aria-live="polite"><h4>Tu consorcio</h4><ul class="reglas"></ul><p class="veredicto"></p></div></div>
+<div class="comp" data-w="socios"><div class="unis">{s}</div>{cielo2(d)}<div class="tablero" aria-live="polite"><h4>Tu consorcio</h4><ul class="reglas"></ul><p class="veredicto"></p></div></div>
 <p class="aviso">Las instituciones son ficticias. Las condiciones siguen el mínimo ordinario de la Guía 2027 para proyectos multinacionales en América Latina y el Caribe. Compruébalas en la Guía vigente, que también recoge excepciones.</p>'''
 
-def explora_3(d):
+def explora_3(d): return roles3(d)+momentos(d)
+def roles3(d):
     s=''
     for g,t,x in(('i','En la institución','Valen para toda la universidad.'),('p','En cada proyecto','Se asignan cuando hay un proyecto concreto.')):
         s+=f'<div class="nivel"><h4>{t}</h4><p>{x}</p><div class="nodos" role="group" aria-label="{t}">'+''.join(f'<button type="button" data-id="{r["id"]}" aria-pressed="false"><strong>{E(r["s"])}</strong><span>{E(r["n"])}</span><em></em></button>' for r in d['roles'] if r['g']==g)+'</div></div>'
@@ -135,15 +147,73 @@ def explora_3(d):
 <details class="mas"><summary>Leer todos los papeles</summary><dl class="lista">{''.join(f'<div><dt>{E(r["s"])}</dt><dd>{E(r["h"])}</dd></div>' for r in d['roles'])}</dl></details>
 <p class="aviso">Una misma persona puede tener varios papeles si está autorizada.</p>'''
 
-def explora_4(d):
+def explora_4(d): return cadena4(d)+anual4()
+def cadena4(d):
     c=d['cadena']; s=''
     for i,p in enumerate(c['pasos']):
         s+=f'<li data-i="{i}"><fieldset><legend>{E(p["n"])}</legend><div class="ops">'+''.join(f'<label><input type="radio" id="cad-{i}-{j}" name="cad-{i}" value="{j}"><span>{E(o[0])}</span></label>' for j,o in enumerate(p['o']))+'</div></fieldset><p class="resp" role="status" aria-live="polite"></p></li>'
     return f'''<h3>Une la cadena</h3><p>Parte de la necesidad y elige en cada eslabón lo que mejor responde al anterior. Si no encaja, la cadena se abre.</p><div class="comp" data-w="cadena"><p class="nec"><strong>Necesidad</strong>{E(c["nec"])}</p><ol class="cadena">{s}</ol><p class="veredicto" role="status" aria-live="polite"></p></div>'''
 
-def explora_5(d):
+def explora_5(d): return partes5(d)+calc()
+def partes5(d):
     s=''.join(f'<li><details{" open" if i==0 else ""}><summary>{E(p["n"])}</summary><p class="preg-n">{E(p["q"])}</p><p><b>Ejemplo ficticio</b> {E(p["e"])}</p><p><b>Error frecuente</b> {E(p["w"])}</p></details></li>' for i,p in enumerate(d['partes']))
     return f'<h3>Una nota conceptual por dentro</h3><p>Abre cada parte de esta nota y mira qué pregunta responde. El ejemplo es de la Universidad Horizonte del Caribe, que no existe.</p><div class="comp"><div class="hoja"><h4>Recursos digitales para todos</h4><ol>{s}</ol></div></div>'
+A=D['anual']
+def fuente(f): return f'<p class="aviso">Fuente: <a href="{E(f[1])}" target="_blank" rel="noopener">{E(f[0])}</a>. Consultada en {A["visto"]}. Comprueba siempre la versión vigente.</p>'
+
+def mapa():
+    # Contornos de data/mundo.js, el mapa que ya usa el observatorio del portal
+    m=json.loads(re.search(r'window\.MUNDO=(\{.*\})',(RAIZ/'data'/'mundo.js').read_text(encoding='utf-8'),re.S)[1])
+    de={c:g for g in A['grupos'] for c,_ in g['p']}; nom={c:n for g in A['grupos'] for c,n in g['p']}
+    fondo=''; act=''
+    for p in m['paises']:
+        n=[float(x) for x in re.findall(r'M(-?[\d.]+)',p['d'])]
+        if min(n)>680: continue
+        if p['id'] in de: act+=f'<path data-c="{p["id"]}" d="{p["d"]}" fill="{de[p["id"]]["c"]}"><title>{E(nom[p["id"]])}</title></path>'
+        else: fondo+=p['d']
+    ops=''.join(f'<optgroup label="{E(g["n"])}">'+''.join(f'<option value="{c}">{E(n)}</option>' for c,n in g['p'])+'</optgroup>' for g in A['grupos'])
+    ley=''.join(f'<li><button type="button" data-g="{g["id"]}" aria-pressed="false"><i style="background:{g["c"]}"></i>{E(g["n"])} <b>{len(g["p"])}</b></button></li>' for g in A['grupos'])
+    return f'''<h3>¿Quién puede participar en {A['ano']}?</h3><p>Toca un país o búscalo en la lista. Verás a qué grupo pertenece y qué significa para formar un consorcio.</p>
+<div class="comp" data-w="mapa"><div class="cam"><label for="pais">Buscar un país</label><select id="pais"><option value="">Elige un país</option>{ops}</select></div>
+<svg class="mapa" viewBox="30 0 630 441" role="img" aria-label="Mapa de América y Europa con los países de la Unión Europea, los asociados, América Latina y el Caribe"><path class="otros" d="{fondo}"/><g>{act}</g></svg>
+<ul class="ley" aria-label="Resaltar un grupo">{ley}</ul><div class="ficha-s una" aria-live="polite"></div></div>
+{fuente(A['fuente_paises'])}'''
+
+def momentos(d):
+    b=''.join(f'<button type="button" data-i="{i}" aria-pressed="false"><b>{i+1}</b>{E(x["n"])}</button>' for i,x in enumerate(d['momentos']))
+    p=''.join(f'<div class="mom" data-i="{i}"><h4>{E(x["n"])}</h4><ul>{"".join(f"<li>{E(y)}</li>" for y in x["x"])}</ul><p><strong>Recuerda:</strong> {E(x["r"])}</p></div>' for i,x in enumerate(d['momentos']))
+    return f'<h3>El recorrido de tu universidad</h3><p>Qué ocurre con los registros en cada momento. Avanza por la ruta.</p><div class="comp" data-w="momentos"><div class="via" role="group" aria-label="Momentos">{b}</div>{p}</div>'
+
+def anual4():
+    cal=''.join(f'<li data-d="{x["d"]}"><b>{E(x["q"])}</b><strong>{E(x["n"])}</strong><span>{E(x["t"])}</span></li>' for x in A['calendario'])
+    cri=''.join(f'<button type="button" data-i="{i}" aria-pressed="false" style="flex:{x["m"]};--c:{x["c"]}"><b>{x["m"]}</b><span>{E(x["n"])}</span></button>' for i,x in enumerate(A['criterios']))
+    mx=max(x['e'] for x in A['presupuesto']); f=lambda n:f'{n:,}'
+    pre=''.join(f'<li><strong>{E(x["n"])}</strong><div class="bar"><i style="width:{max(x["e"]/mx*100,1.5):.1f}%"></i></div><span>{f(x["e"])} €, para unos {sum(x["p"])} proyectos ({", ".join(f"{n} de Strand {k+1}" for k,n in enumerate(x["p"]) if n)})</span></li>'.replace('para unos 1 proyectos','para un proyecto').replace('(1 de Strand 1)','(Strand 1)') for x in A['presupuesto'])
+    return f'''<h3>La convocatoria {A['ano']}, de principio a fin</h3><div class="comp" data-w="calendario" data-cierre="{A['cierre']}"><p class="faltan" role="status"></p><ol class="cal">{cal}</ol></div>
+<h3>Dónde están los 100 puntos</h3><p>El ancho de cada bloque equivale a sus puntos. Toca uno.</p><div class="comp" data-w="criterios"><div class="cri" role="group" aria-label="Criterios de evaluación">{cri}</div><div class="ficha-s una" aria-live="polite"></div><p>Hacen falta al menos <strong>60 puntos</strong> en total y la mitad en cada criterio.</p></div>
+<h3>Cuánto dinero hay para nuestra región</h3><div class="comp"><ul class="pre">{pre}</ul><p>Es un presupuesto indicativo y puede ampliarse. Los proyectos que unen varias regiones se presentan en un tema aparte.</p></div>{fuente(A['fuente_eacea'])}'''
+
+def calc():
+    st=''.join(f'<option value="{x["n"]}">Strand {x["n"]}: de {x["a"]:,} a {x["b"]:,} €</option>' for x in A['strands'])
+    return f'''<h3>¿Cuánto podría cubrir la subvención?</h3><p>Prueba con un presupuesto inventado. La Unión Europea cubre hasta el {A['tasa']} % del coste, sin pasar del máximo de cada línea.</p>
+<div class="comp" data-w="calc"><div class="dosc"><div class="cam"><label for="cs">Línea</label><select id="cs">{st}</select></div><div class="cam"><label for="ct">Coste total del proyecto, en euros</label><input id="ct" type="number" inputmode="numeric" min="50000" max="2000000" step="10000" value="500000"></div></div>
+<div class="reparto" aria-hidden="true"><i></i><u></u></div><div class="ficha-s" aria-live="polite"></div></div><p class="aviso">Cálculo orientativo de {A['ano']}. La autoridad que concede la subvención fija el importe final.</p>{fuente(A['fuente_eacea'])}'''
+
+def galaxia():
+    import math
+    g=dict((a,b) for a,b in D['glosario']); est=''; lin=''; nom=''; pos={1:(150,150),2:(390,105),3:(640,150),4:(860,120),5:(790,330)}; alt={1:(130,330)}
+    P=[(150,130),(345,300),(530,125),(735,300),(905,125)]
+    polvo=''.join(f'<circle cx="{(i*193)%1000}" cy="{(i*89+17)%420}" r="{.8+(i%4)*.5}"/>' for i in range(110))
+    for (cx,cy),k in zip(P,D['galaxia']):
+        n=len(k['e']); pts=[]
+        for i,e in enumerate(k['e']):
+            a=-math.pi/2+i*2*math.pi/n+(.35 if k['n']%2 else -.2); r=78 if n>2 else 66
+            pts.append((cx+r*math.cos(a)*1.12,cy+r*.86*math.sin(a),e))
+        lin+=f'<g stroke="{k["c"]}">'+''.join(f'<path d="M{cx} {cy}L{x:.0f} {y:.0f}"/>' for x,y,_ in pts)+'</g>'
+        nom+=f'<circle cx="{cx}" cy="{cy}" r="21" fill="{k["c"]}"/><text x="{cx}" y="{cy+7}" class="num">{k["n"]}</text>'
+        est+=''.join(f'<button type="button" data-t="{E(e)}" data-m="{k["n"]}" aria-pressed="false" style="left:{x/10:.1f}%;top:{y/4.2:.1f}%;--c:{k["c"]}"><i></i>{E(e)}</button>' for x,y,e in pts)
+    return f'''<div class="gal" data-w="galaxia"><div class="cielo"><svg viewBox="0 0 1000 420" aria-hidden="true"><g fill="#fff" opacity=".55">{polvo}</g><g class="lz">{lin}</g>{nom}</svg><div class="est" role="group" aria-label="Términos del curso">{est}</div></div><div class="def" aria-live="polite"></div></div>'''
+
 EXPLORA={'modulo-1':explora_1,'modulo-2':explora_2,'modulo-3':explora_3,'modulo-4':explora_4,'modulo-5':explora_5}
 
 def botones(txt): return f'<div class="pie-q"><button type="button" class="b1" data-a="copiar">{txt}</button><button type="button" class="b2" data-a="bajar">Descargar (.txt)</button><button type="button" class="b3" data-a="borrar">Borrar</button></div><p class="est" role="status" aria-live="polite"></p>'
@@ -198,7 +268,7 @@ def modulo(m):
 <section id="comprueba" class="etapa"><h2>Comprueba</h2><p>{cu} para poner a prueba tu criterio. Sin tiempo ni nota: puedes repetirlas cuantas veces quieras.</p>{preguntas(d['quiz'],k+'a')}</section>
 <section class="fin"><h2>Lo que te llevas</h2><ul>{''.join(f'<li>{E(x)}</li>' for x in d['cierre'])}</ul><div class="pie-q"><button type="button" class="b1 hecho" data-m="{m['slug']}" aria-pressed="false">Marcar el módulo como terminado</button><a class="b2" href="{sig['slug'] if sig else 'cierre'}.html">{f'Ir al Módulo {sig["n"]}' if sig else 'Ir al cierre'}</a></div><p>Después: <strong>{E(sig['titulo']) if sig else 'cierre y recursos del curso'}</strong></p></section>
 {CRED}</main></div>'''
-    return pagina(f'Módulo {m["n"]}: {m["titulo"]}',d['objetivo'],c,'../../',True,dict(q=q,**{x:d[x] for x in('strands','socios','roles','cadena') if x in d}))
+    return pagina(f'Módulo {m["n"]}: {m["titulo"]}',d['objetivo'],c,'../../',True,dict(q=q,**{x:d[x] for x in('strands','socios','roles','cadena') if x in d},**({'mapa':dict(grupos=[dict(x,p=dict((c,n) for c,n in x['p'])) for x in A['grupos']],nota=A['nota'])} if m['n']==1 else {}),**({'criterios':A['criterios']} if m['n']==4 else {}),**({'limites':A['strands'],'tasa':A['tasa']} if m['n']==5 else {})))
 
 def cierre():
     en=''.join(f'<fieldset><legend>{E(t)}</legend><div class="esc">'+''.join(f'<label><input type="radio" id="en-{i}-{v}" name="en-{i}" value="{v}"><span>{v}</span></label>' for v in range(1,6))+'</div></fieldset>' for i,t in enumerate(D['encuesta']))
