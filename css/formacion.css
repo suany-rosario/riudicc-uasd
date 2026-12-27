@@ -217,7 +217,7 @@
 .bib{margin:0;padding:10px 18px 14px 38px;display:grid;gap:4px}.bib a{display:inline-block;padding:3px 0}
 .hero-c .mas{margin-top:12px}
 
-/* Mapa, galaxia, calendario, criterios y cálculo */
+/* Mapa, glosario, calendario, criterios y cálculo */
 .mapa{display:block;width:100%;height:auto;background:#fff;border-radius:12px}
 .mapa .otros{fill:#E3E8EF}.mapa g path{stroke:#fff;stroke-width:.6;cursor:pointer;transition:opacity .25s}
 .mapa g path:hover{stroke:var(--m);stroke-width:1.4}.mapa .sel{stroke:var(--m)!important;stroke-width:2.6!important}.mapa .baja{opacity:.16}
@@ -229,7 +229,7 @@
 .cielo{position:relative;aspect-ratio:1000/420}
 .cielo svg{position:absolute;inset:0;width:100%;height:100%}
 .lz path{stroke-width:2;opacity:.55}.cielo .num{font:800 20px var(--f-display);text-anchor:middle;fill:var(--m)}
-.est button{position:absolute;transform:translate(-50%,-50%);display:grid;justify-items:center;gap:1px;min-width:48px;min-height:44px;font:600 14.5px/1.2 var(--f-body);color:#fff;background:none;border:0;padding:4px 6px;cursor:pointer;border-radius:8px}
+.est button{position:absolute;transform:translate(-50%,-12px);display:grid;justify-items:center;gap:1px;min-width:48px;min-height:44px;font:600 14.5px/1.2 var(--f-body);color:#fff;background:none;border:0;padding:4px 6px;cursor:pointer;border-radius:8px}
 .est i{width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px rgba(255,255,255,.16);transition:transform .25s}
 .est button:hover i,.est [aria-pressed=true] i{transform:scale(1.6)}.est [aria-pressed=true]{background:rgba(255,255,255,.14)}
 .gal :focus-visible{outline-color:#fff}
@@ -325,3 +325,6 @@
 .banda li div{padding:0;color:var(--t);gap:2px}.banda strong{color:var(--m)}
 }
 #comprende{border-bottom:0;padding-bottom:0}
+.aglo a{font-weight:700}
+#glosario{scroll-margin-top:12px}
+@media(min-width:601px){.est .arr{transform:translate(-50%,calc(-100% + 12px));align-content:end}.est .arr i{order:1}}

@@ -12,7 +12,7 @@
  const CURSO='Cómo participar en proyectos Erasmus+ (RIUDICC-UASD)';
 
  const W={
- // Inicio: galaxia de términos
+ // Inicio: glosario interactivo
  galaxia(w,D){const f=$('.def',w), bs=$$('.est button',w);
   const elige=b=>{bs.forEach(x=>x.setAttribute('aria-pressed',x===b));const a=nuevo('a','','Lo verás en el Módulo '+b.dataset.m);a.href='modulo-'+b.dataset.m+'.html';if($('[data-vista]'))a.href='#modulo-'+b.dataset.m;f.replaceChildren(nuevo('strong','',b.dataset.t),nuevo('p','',D.glosario[b.dataset.t]),a)};
   bs.forEach(b=>b.addEventListener('click',()=>elige(b))); elige(bs[0])},

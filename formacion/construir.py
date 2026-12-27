@@ -91,17 +91,17 @@ def inicio():
 <p class="acc"><a class="b1" href="{pri['slug']}.html">Comenzar el Módulo {pri['n']}</a><a class="b2" href="#diagnostico">Ver qué sé ya</a></p></div>
 <div>{video(C['bienvenida'],'Bienvenida al curso','img/cartel-0.webp')}<details class="mas"><summary>Leer la transcripción</summary>{''.join(f'<p>{E(x)}</p>' for x in C['guion'])}</details></div></div></section>
 <section class="tramo" aria-labelledby="hRuta"><h2 id="hRuta" class="sr-only">Los cinco módulos</h2>{ruta()}</section>
+<section class="lim sec" id="glosario"><h2>Glosario</h2><p class="ent2">PIC, LEAR, PIF, EU Login… Toca una sigla o un término para saber qué significa y en qué módulo aparece.</p>{galaxia()}<details class="mas"><summary>Ver todos los términos en una lista</summary><dl class="glo">{glo}</dl></details></section>
 <section class="lim sec"><h2>Cada módulo sigue el mismo camino</h2><ol class="pasos">{pasos}</ol><p class="nota">Puedes saltarte pasos, repetirlos o usar solo la guía. Nada se califica.</p></section>
 <section class="franja" id="diagnostico"><div class="lim sec"><h2>Antes de empezar: ¿qué sabes ya?</h2><p class="ent2">Cinco preguntas voluntarias, una por módulo. Te dicen por dónde empezar y, al final del curso, te servirán para comparar.</p><details class="mas"><summary>Responder las cinco preguntas</summary>{preguntas(D['diagnostico'],'dx')}</details></div></section>
 <section class="lim sec dos"><div><h2>Para quién es</h2><p>Docentes, investigadores y personal de gestión de universidades de América Latina y el Caribe que quieren participar en un proyecto Erasmus+ y no saben por dónde empezar. No hace falta experiencia previa.</p></div><div><h2>Qué necesitas</h2><p>Un navegador y una idea, aunque sea pequeña. Si aún no la tienes, puedes trabajar con el caso ficticio de la Universidad Horizonte del Caribe. No escribas datos personales, bancarios ni confidenciales.</p></div></section>
-<section class="lim sec" id="glosario"><h2>La galaxia de Erasmus+</h2><p class="ent2">Cada constelación es un módulo y cada estrella, un término que encontrarás en él. Toca una para saber qué significa.</p>{galaxia()}<details class="mas"><summary>Ver todos los términos en una lista</summary><dl class="glo">{glo}</dl></details></section>
 <div class="lim">{CRED}</div>
 </main>'''
     return pagina(C['titulo']+' | RIUDICC-UASD','Curso abierto y gratuito de autoaprendizaje sobre proyectos Erasmus+ CBHE: cinco módulos con video, guía, actividades y autoevaluación.',c,'../../',True,dict(q=dict(dx=D['diagnostico']),glosario=dict((a,b) for a,b in D['glosario'])))
 
 def lateral(act):
     li=''.join(f'<li class="{"act" if m["slug"]==act else ""}" data-mod="{m["slug"]}" style="--c:{m["color"]}">'+(f'<a href="{m["slug"]}.html"{" aria-current=page" if m["slug"]==act else ""}>' if m['listo'] else '<span class="montaje">')+f'<i>{m["n"]}</i><span>{E(m["corto"])}<small>{m["min"]} min</small></span>'+('</a>' if m['listo'] else '</span>')+'</li>' for m in MODS)
-    return f'''<aside class="lat"><button type="button" class="abre" aria-expanded="false" aria-controls="menuCurso">Módulos del curso</button><nav id="menuCurso" aria-label="Módulos del curso"><a class="vuelve" href="index.html">{E(C['titulo'])}</a><ol>{li}</ol><a class="vuelve" href="cierre.html"{" aria-current=page" if act=="cierre" else ""}>Cierre y recursos</a><a class="vuelve" href="index.html#glosario">Siglas y términos</a></nav></aside>'''
+    return f'''<aside class="lat"><button type="button" class="abre" aria-expanded="false" aria-controls="menuCurso">Módulos del curso</button><nav id="menuCurso" aria-label="Módulos del curso"><a class="vuelve" href="index.html">{E(C['titulo'])}</a><ol>{li}</ol><a class="vuelve" href="cierre.html"{" aria-current=page" if act=="cierre" else ""}>Cierre y recursos</a><a class="vuelve" href="index.html#glosario">Glosario</a></nav></aside>'''
 
 def aros(st):
     # tres arcos concéntricos: el cambio crece del equipo al sistema
@@ -207,16 +207,16 @@ def calc():
 def galaxia():
     import math
     g=dict((a,b) for a,b in D['glosario']); est=''; lin=''; nom=''; pos={1:(150,150),2:(390,105),3:(640,150),4:(860,120),5:(790,330)}; alt={1:(130,330)}
-    P=[(150,130),(345,300),(530,125),(735,300),(905,125)]
+    P=[(150,140),(345,300),(530,140),(735,300),(905,140)]
     polvo=''.join(f'<circle cx="{(i*193)%1000}" cy="{(i*89+17)%420}" r="{.8+(i%4)*.5}"/>' for i in range(110))
     for (cx,cy),k in zip(P,D['galaxia']):
         n=len(k['e']); pts=[]
         for i,e in enumerate(k['e']):
             a=-math.pi/2+i*2*math.pi/n+(.35 if k['n']%2 else -.2); r=78 if n>2 else 66
-            pts.append((cx+r*math.cos(a)*1.12,cy+r*.86*math.sin(a),e))
-        lin+=f'<g stroke="{k["c"]}">'+''.join(f'<path d="M{cx} {cy}L{x:.0f} {y:.0f}"/>' for x,y,_ in pts)+'</g>'
+            pts.append((cx+r*math.cos(a)*1.12,cy+r*.86*math.sin(a),e,' class="arr"' if math.sin(a)<-.6 else ''))
+        lin+=f'<g stroke="{k["c"]}">'+''.join(f'<path d="M{cx} {cy}L{x:.0f} {y:.0f}"/>' for x,y,*_ in pts)+'</g>'
         nom+=f'<circle cx="{cx}" cy="{cy}" r="21" fill="{k["c"]}"/><text x="{cx}" y="{cy+7}" class="num">{k["n"]}</text>'
-        est+=''.join(f'<button type="button" data-t="{E(e)}" data-m="{k["n"]}" aria-pressed="false" style="left:{x/10:.1f}%;top:{y/4.2:.1f}%;--c:{k["c"]}"><i></i>{E(e)}</button>' for x,y,e in pts)
+        est+=''.join(f'<button type="button"{u} data-t="{E(e)}" data-m="{k["n"]}" aria-pressed="false" style="left:{x/10:.1f}%;top:{y/4.2:.1f}%;--c:{k["c"]}"><i></i>{E(e)}</button>' for x,y,e,u in pts)
     return f'''<div class="gal" data-w="galaxia"><div class="cielo"><svg viewBox="0 0 1000 420" aria-hidden="true"><g fill="#fff" opacity=".55">{polvo}</g><g class="lz">{lin}</g>{nom}</svg><div class="est" role="group" aria-label="Términos del curso">{est}</div></div><div class="def" aria-live="polite"></div></div>'''
 
 EXPLORA={'modulo-1':explora_1,'modulo-2':explora_2,'modulo-3':explora_3,'modulo-4':explora_4,'modulo-5':explora_5}
@@ -265,6 +265,7 @@ def modulo(m):
 <section id="mira" class="etapa"><h2>Mira</h2>{video(d['video'],m['titulo'],f"img/cartel-{m['n']}.webp")}
 <details class="mas"><summary>Leer la transcripción</summary>{''.join(f'<p>{E(x)}</p>' for x in d['guion'])}</details></section>
 <section id="comprende" class="etapa"><h2>Comprende</h2><div class="prosa">{''.join(f'<p>{x}</p>' for x in d['sintesis'])}</div>
+<p class="aglo"><a href="index.html#glosario">¿Una sigla que no conoces? Abre el glosario interactivo</a></p>
 <a class="guia" href="{d['guia'][0]}" target="_blank" rel="noopener"><img src="img/portada-{m['n']}.webp" alt="" width="240" height="311"><span><strong>Guía de autoaprendizaje del Módulo {m['n']}</strong><span>PDF, {d['guia'][1]} ({peso(d['guia'][0])})</span><em>Abrir la guía</em></span></a>{pla}
 <h3>En la Comisión Europea</h3><ul class="enl">{enl}</ul></section>
 {resumen(m,d)}
