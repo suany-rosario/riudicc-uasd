@@ -88,7 +88,7 @@ def inicio():
 <section class="hero-c"><div class="lim"><div><p class="miga"><a href="../index.html">Formación abierta</a></p><h1>{E(C['titulo'])}</h1>
 <p class="ent">Aprende a encontrar socios, preparar a tu universidad y escribir tu primera nota conceptual para CBHE, la acción de Erasmus+ que fortalece universidades.</p>
 <p class="datos">Cinco módulos · {tot} minutos en total · gratis, sin registro y a tu ritmo</p>
-<p class="acc"><a class="b1" href="{pri['slug']}.html">Comenzar el Módulo {pri['n']}</a><a class="b2" href="#diagnostico">Ver qué sé ya</a></p></div>
+<p class="acc"><a class="b1" href="{pri['slug']}.html">Comenzar el Módulo {pri['n']}</a><a class="b2" href="#diagnostico">Ver qué sabes ya</a></p></div>
 <div>{video(C['bienvenida'],'Bienvenida al curso','img/cartel-0.webp')}<details class="mas"><summary>Leer la transcripción</summary>{''.join(f'<p>{E(x)}</p>' for x in C['guion'])}</details></div></div></section>
 <section class="tramo" aria-labelledby="hRuta"><h2 id="hRuta" class="sr-only">Los cinco módulos</h2>{ruta()}</section>
 <section class="lim sec" id="glosario"><h2>Glosario</h2><p class="ent2">PIC, LEAR, PIF, EU Login… Toca una sigla o un término para saber qué significa y en qué módulo aparece.</p>{galaxia()}<details class="mas"><summary>Ver todos los términos en una lista</summary><dl class="glo">{glo}</dl></details></section>
