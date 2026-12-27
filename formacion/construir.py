@@ -21,7 +21,7 @@ def partes(pre):
 
 def pagina(titulo,desc,cuerpo,pre,js=True,datos=None):
     f,m,p=partes(pre)
-    dj=f'<script type="application/json" id="datos">{json.dumps(datos,ensure_ascii=False).replace("<","\\u003c")}</script>' if datos else ''
+    dj=f'<script type="application/json" class="datos">{json.dumps(datos,ensure_ascii=False).replace("<","\\u003c")}</script>' if datos else ''
     return f'''<!doctype html>
 <html lang="es" data-theme="light">
 <head>
@@ -46,9 +46,11 @@ def pagina(titulo,desc,cuerpo,pre,js=True,datos=None):
 '''
 
 def video(v,titulo,cartel):
-    # Reproductor de YouTube sin autoplay: YouTube no cuenta las visitas de los videos incrustados que arrancan solos.
-    return f'''<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/{v['id']}?rel=0&amp;hl=es" title="Video: {E(titulo)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
-<p class="nota">Dura {v['dur']} min y se carga desde YouTube. Si no lo ves, <a href="https://youtu.be/{v['id']}" target="_blank" rel="noopener">ábrelo allí</a>{' o lee la transcripción' if titulo!='Bienvenida al curso' else ''}.</p>'''
+    # YouTube sin autoplay (así cuentan las visitas) y copia propia de respaldo, de 25 MB como máximo por archivo (Cloudflare Pages).
+    f=CURSO/v['mp4']
+    if not f.exists() or f.stat().st_size>25*1048576: sys.exit(f"Falta {v['mp4']} o pasa de 25 MB.")
+    return f'''<div class="video" data-mp4="{v['mp4']}" data-cartel="{cartel}"><iframe src="https://www.youtube-nocookie.com/embed/{v['id']}?rel=0&amp;hl=es" title="Video: {E(titulo)}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<p class="nota respaldo">Dura {v['dur']} min y se carga desde YouTube. <button type="button" class="enlace">Si no se ve, usa la copia del portal</button></p>'''
 
 def preguntas(qs,clave,linea=False):
     s=''
@@ -67,7 +69,7 @@ def ruta():
         s+='<li>'+(f'<a href="{m["slug"]}.html">{dentro}</a>' if m['listo'] else f'<div class="montaje">{dentro}</div>')+'</li>'
     return f'<ol class="ruta">{s}</ol>'
 
-PASOS=[('mira','Mira','Un video de unos tres minutos y tres preguntas para confirmar lo principal.'),('comprende','Comprende','Una síntesis, la guía en PDF y enlaces de la Comisión Europea.'),('explora','Explora','Una infografía que cambia con lo que eliges.'),('aplica','Aplica','Un caso para decidir y una página de tu bitácora.'),('comprueba','Comprueba','Una autoevaluación con explicación en cada respuesta.')]
+PASOS=[('mira','Mira','Un video de unos tres minutos y tres preguntas para confirmar lo principal.'),('comprende','Comprende','Una síntesis, la guía en PDF y enlaces de la Comisión Europea.'),('explora','Explora','Una infografía que cambia con lo que eliges.'),('aplica','Aplica','Un caso o una revisión, y una página de tu bitácora.'),('comprueba','Comprueba','Una autoevaluación con explicación en cada respuesta.')]
 
 CRED='''<section class="cred" id="creditos"><h2>Créditos</h2><p>Coordinación editorial, diseño académico, desarrollo y presentación: <strong>Suany Rosario</strong>, RIUDICC-UASD. Su imagen y su voz se recrearon digitalmente con HeyGen. ChatGPT, Claude y Gemini asistieron en la elaboración del curso.</p>
 <p>Es una propuesta de formación abierta de RIUDICC-UASD, basada en fuentes oficiales de acceso público y con casos ficticios. No otorga certificado ni garantiza financiación. Para participar en una convocatoria rigen la Guía del programa y los documentos oficiales vigentes.</p>
@@ -82,7 +84,7 @@ def inicio():
 <p class="ent">Aprende a encontrar socios, preparar a tu universidad y escribir tu primera nota conceptual para CBHE, la acción de Erasmus+ que fortalece universidades.</p>
 <p class="datos">Cinco módulos · {tot} minutos en total · gratis, sin registro y a tu ritmo</p>
 <p class="acc"><a class="b1" href="{pri['slug']}.html">Comenzar el Módulo {pri['n']}</a><a class="b2" href="#diagnostico">Ver qué sé ya</a></p></div>
-<div>{video(C['bienvenida'],'Bienvenida al curso','img/cartel-0.webp')}</div></div></section>
+<div>{video(C['bienvenida'],'Bienvenida al curso','img/cartel-0.webp')}<details class="mas"><summary>Leer la transcripción</summary>{''.join(f'<p>{E(x)}</p>' for x in C['guion'])}</details></div></div></section>
 <section class="tramo" aria-labelledby="hRuta"><h2 id="hRuta" class="sr-only">Los cinco módulos</h2>{ruta()}</section>
 <section class="lim sec"><h2>Cada módulo sigue el mismo camino</h2><ol class="pasos">{pasos}</ol><p class="nota">Puedes saltarte pasos, repetirlos o usar solo la guía. Nada se califica ni se envía.</p></section>
 <section class="franja" id="diagnostico"><div class="lim sec"><h2>Antes de empezar: ¿qué sabes ya?</h2><p class="ent2">Cinco preguntas voluntarias, una por módulo. Te dicen por dónde empezar y, al final del curso, te servirán para comparar.</p><details class="mas"><summary>Responder las cinco preguntas</summary>{preguntas(D['diagnostico'],'dx')}</details></div></section>
@@ -94,7 +96,7 @@ def inicio():
 
 def lateral(act):
     li=''.join(f'<li class="{"act" if m["slug"]==act else ""}" data-mod="{m["slug"]}" style="--c:{m["color"]}">'+(f'<a href="{m["slug"]}.html"{" aria-current=page" if m["slug"]==act else ""}>' if m['listo'] else '<span class="montaje">')+f'<i>{m["n"]}</i><span>{E(m["corto"])}<small>{m["min"]} min</small></span>'+('</a>' if m['listo'] else '</span>')+'</li>' for m in MODS)
-    return f'''<aside class="lat"><button type="button" class="abre" aria-expanded="false" aria-controls="menuCurso">Módulos del curso</button><nav id="menuCurso" aria-label="Módulos del curso"><a class="vuelve" href="index.html">{E(C['titulo'])}</a><ol>{li}</ol><a class="vuelve" href="index.html#glosario">Siglas y términos</a></nav></aside>'''
+    return f'''<aside class="lat"><button type="button" class="abre" aria-expanded="false" aria-controls="menuCurso">Módulos del curso</button><nav id="menuCurso" aria-label="Módulos del curso"><a class="vuelve" href="index.html">{E(C['titulo'])}</a><ol>{li}</ol><a class="vuelve" href="cierre.html"{" aria-current=page" if act=="cierre" else ""}>Cierre y recursos</a><a class="vuelve" href="index.html#glosario">Siglas y términos</a></nav></aside>'''
 
 def aros(st):
     # tres arcos concéntricos: el cambio crece del equipo al sistema
@@ -111,10 +113,43 @@ def explora_1(d):
     filas=[('Qué busca','busca'),('Hasta dónde llega','alcance'),('Quién interviene','quien'),('Pregunta para decidir','preg'),('Ejemplo ficticio','ej')]
     tab='<table><caption class="sr-only">Comparación de las tres líneas de CBHE</caption><thead><tr><td></td>'+''.join(f'<th scope="col">Strand {t["n"]}. {E(t["nom"])}</th>' for t in st)+'</tr></thead><tbody>'+''.join(f'<tr><th scope="row">{a}</th>'+''.join(f'<td>{E(t[k])}</td>' for t in st)+'</tr>' for a,k in filas)+'</tbody></table>'
     return f'''<h3>¿Hasta dónde llega el cambio?</h3><p>Elige una línea y mira cómo crece su alcance.</p>
-<div class="comp" id="comparador"><div class="bts" role="group" aria-label="Líneas de CBHE">{bt}</div>{aros(st)}<div class="ficha-s" aria-live="polite"></div></div>
+<div class="comp" data-w="strands"><div class="bts" role="group" aria-label="Líneas de CBHE">{bt}</div>{aros(st)}<div class="ficha-s" aria-live="polite"></div></div>
 <details class="mas"><summary>Comparar las tres líneas en una tabla</summary><div class="desl" tabindex="0" role="region" aria-label="Tabla comparativa">{tab}</div></details>
 <p class="aviso">Esta comparación sirve para orientarte. Antes de decidir, comprueba las condiciones en la Guía vigente.</p>'''
-EXPLORA={'modulo-1':explora_1}
+
+def explora_2(d):
+    zonas=[('ue','Unión Europea o países asociados'),('al','América Latina y el Caribe')]
+    s=''
+    for z,t in zonas:
+        for_=[x for x in d['socios'] if (x['z']=='ue')==(z=='ue')]
+        s+=f'<fieldset><legend>{t}</legend>'+''.join(f'<label class="uni"><input type="checkbox" id="uni-{x["id"]}" value="{x["id"]}"{" checked disabled" if x.get("fijo") else ""}><span><strong>{E(x["n"])}</strong><small>{E(x["p"])}{" · asociación, no es IES" if x.get("aso") else ""}{" · tu punto de partida" if x.get("fijo") else ""}</small>{E(x["a"])}</span></label>' for x in for_)+'</fieldset>'
+    return f'''<h3>Arma un consorcio</h3><p>La Universidad Horizonte del Caribe quiere que sus recursos digitales sean accesibles. Le faltan tres capacidades: accesibilidad digital, formación docente y evaluación. Elige con quién se aliaría y mira qué condiciones se cumplen.</p>
+<div class="comp" data-w="socios"><div class="unis">{s}</div><div class="tablero" aria-live="polite"><h4>Tu consorcio</h4><ul class="reglas"></ul><p class="veredicto"></p></div></div>
+<p class="aviso">Las instituciones son ficticias. Las condiciones siguen el mínimo ordinario de la Guía 2027 para proyectos multinacionales en América Latina y el Caribe. Compruébalas en la Guía vigente, que también recoge excepciones.</p>'''
+
+def explora_3(d):
+    s=''
+    for g,t,x in(('i','En la institución','Valen para toda la universidad.'),('p','En cada proyecto','Se asignan cuando hay un proyecto concreto.')):
+        s+=f'<div class="nivel"><h4>{t}</h4><p>{x}</p><div class="nodos" role="group" aria-label="{t}">'+''.join(f'<button type="button" data-id="{r["id"]}" aria-pressed="false"><strong>{E(r["s"])}</strong><span>{E(r["n"])}</span><em></em></button>' for r in d['roles'] if r['g']==g)+'</div></div>'
+    return f'''<h3>Quién hace qué</h3><p>Elige un papel. Verás qué hace y con cuáles se relaciona.</p><div class="comp" data-w="roles">{s}<div class="ficha-s una" aria-live="polite"></div></div>
+<details class="mas"><summary>Leer todos los papeles</summary><dl class="lista">{''.join(f'<div><dt>{E(r["s"])}</dt><dd>{E(r["h"])}</dd></div>' for r in d['roles'])}</dl></details>
+<p class="aviso">Una misma persona puede tener varios papeles si está autorizada.</p>'''
+
+def explora_4(d):
+    c=d['cadena']; s=''
+    for i,p in enumerate(c['pasos']):
+        s+=f'<li data-i="{i}"><fieldset><legend>{E(p["n"])}</legend><div class="ops">'+''.join(f'<label><input type="radio" id="cad-{i}-{j}" name="cad-{i}" value="{j}"><span>{E(o[0])}</span></label>' for j,o in enumerate(p['o']))+'</div></fieldset><p class="resp" role="status" aria-live="polite"></p></li>'
+    return f'''<h3>Une la cadena</h3><p>Parte de la necesidad y elige en cada eslabón lo que mejor responde al anterior. Si no encaja, la cadena se abre.</p><div class="comp" data-w="cadena"><p class="nec"><strong>Necesidad</strong>{E(c["nec"])}</p><ol class="cadena">{s}</ol><p class="veredicto" role="status" aria-live="polite"></p></div>'''
+
+def explora_5(d):
+    s=''.join(f'<li><details{" open" if i==0 else ""}><summary>{E(p["n"])}</summary><p class="preg-n">{E(p["q"])}</p><p><b>Ejemplo ficticio</b> {E(p["e"])}</p><p><b>Error frecuente</b> {E(p["w"])}</p></details></li>' for i,p in enumerate(d['partes']))
+    return f'<h3>Una nota conceptual por dentro</h3><p>Abre cada parte de esta nota y mira qué pregunta responde. El ejemplo es de la Universidad Horizonte del Caribe, que no existe.</p><div class="comp"><div class="hoja"><h4>Recursos digitales para todos</h4><ol>{s}</ol></div></div>'
+EXPLORA={'modulo-1':explora_1,'modulo-2':explora_2,'modulo-3':explora_3,'modulo-4':explora_4,'modulo-5':explora_5}
+
+def botones(txt): return f'<div class="pie-q"><button type="button" class="b1" data-a="copiar">{txt}</button><button type="button" class="b2" data-a="bajar">Descargar (.txt)</button><button type="button" class="b3" data-a="borrar">Borrar</button></div><p class="est" role="status" aria-live="polite"></p>'
+def guardar(i):
+    para='que tu nota aparezca en el cierre' if i=='g5' else 'que tus respuestas pasen al Módulo 5'
+    return f'<label class="che"><input type="checkbox" class="guarda" id="{i}"><span>Guardar en este navegador <small>Márcalo para {para}. No salen de tu dispositivo y se pierden si borras los datos del navegador.</small></span></label>'
 
 def bitacora(m,campos):
     s=''
@@ -124,31 +159,63 @@ def bitacora(m,campos):
         if isinstance(a,list): s+=f'<select id="{i}" data-b="{k}"><option value="">Elige una opción</option>'+''.join(f'<option>{E(x)}</option>' for x in a)+'</select>'
         else: s+=f'<p class="ayu" id="{i}-a">{E(a)}</p><textarea id="{i}" data-b="{k}" rows="{f}" aria-describedby="{i}-a"></textarea>'
         s+=(f'<p class="pista" id="{i}-p" role="status" aria-live="polite"></p>' if k=='necesidad' else '')+'</div>'
-    return f'''<section class="bit" id="bitacora" data-m="{m['slug']}" aria-labelledby="hBit"><div class="bit-t"><h3 id="hBit">Tu bitácora, página {m['n']} de 5</h3><p>Al final del curso, tus cinco páginas se convierten en el borrador de una nota conceptual.</p></div>
-<form>{s}<label class="che"><input type="checkbox" id="guardaBit"><span>Guardar en este navegador <small>Tus respuestas no salen de tu dispositivo. Se pierden si borras los datos del navegador.</small></span></label>
-<div class="pie-q"><button type="button" class="b1" data-a="copiar">Copiar mi página</button><button type="button" class="b2" data-a="bajar">Descargar (.txt)</button><button type="button" class="b3" data-a="borrar">Borrar</button></div><p class="est" role="status" aria-live="polite"></p></form></section>'''
+    return f'''<section class="bit" data-w="bitacora" data-m="{m['slug']}" aria-labelledby="hBit{m['n']}"><div class="bit-t"><h3 id="hBit{m['n']}">Tu bitácora, página {m['n']} de 5</h3><p>En el Módulo 5, tus respuestas se convierten en el borrador de una nota conceptual.</p></div>
+<form>{s}{guardar(f"g{m['n']}")}{botones('Copiar mi página')}</form></section>'''
+
+def nota5(m,d):
+    s=''.join(f'<div class="cam"><label for="b5-{k}">{E(t)}</label><textarea id="b5-{k}" data-b="{k}" data-de="{" ".join(de)}" rows="{r}"></textarea></div>' for k,t,r,de in d['nota'])
+    ni=['Por desarrollar','En revisión','Listo para conversar']
+    ru=''.join(f'<fieldset data-m="{c["m"]}"><legend>{E(c["n"])}</legend><p class="ayu">{E(c["p"])}</p><div class="ops">'+''.join(f'<label><input type="radio" id="ru-{i}-{j}" name="ru-{i}" value="{j}"><span>{x}</span></label>' for j,x in enumerate(ni))+'</div></fieldset>' for i,c in enumerate(d['rubrica']))
+    return f'''<p>Aquí se juntan tus páginas. Trae lo que guardaste, corrígelo y completa lo que falte. Si no guardaste nada, escribe directamente o usa la plantilla.</p>
+<section class="bit" data-w="bitacora" data-m="{m['slug']}" aria-labelledby="hBit5"><div class="bit-t"><h3 id="hBit5">Tu nota conceptual, página 5 de 5</h3><p>Una idea preliminar para conversar. No es una solicitud ni la valida nadie.</p></div>
+<form><div class="pie-q"><button type="button" class="b2" data-a="traer">Traer mis respuestas</button></div><p class="est traido" role="status" aria-live="polite"></p>{s}{guardar('g5')}{botones('Copiar mi nota')}</form></section>
+<h3>Revísala antes de compartirla</h3><p>Los cuatro criterios de evaluación de CBHE, en forma de autorrevisión. Es una herramienta del curso, no la escala oficial.</p><form class="rub" data-w="rubrica">{ru}<p class="veredicto" role="status" aria-live="polite"></p></form>'''
 
 def modulo(m):
-    d=D['detalle'][m['slug']]; q=dict(v=d['breves'],c=d['caso']['items'],a=d['quiz'])
+    d=D['detalle'][m['slug']]; k=f"m{m['n']}"; caso=d.get('caso')
+    q={k+'v':d['breves'],k+'a':d['quiz']}
+    if caso: q[k+'c']=caso['items']
     sig=next((x for x in MODS if x['n']==m['n']+1),None)
     nav=''.join(f'<a href="#{i}">{n}</a>' for i,n,_ in PASOS)
     enl=''.join(f'<li><a href="{E(u)}" target="_blank" rel="noopener"><strong>{E(t)}</strong><span>{E(x)}</span></a></li>' for t,x,u in d['enlaces'])
+    pla=''.join(f'<li><strong>{E(t)}</strong><span>{E(x)}</span><p><a href="{a}" target="_blank" rel="noopener">PDF para rellenar ({peso(a)})</a><a href="{b}" download>Word editable ({peso(b)})</a></p></li>' for t,x,a,b in d.get('plantillas',[]))
+    if pla: pla=f'<h3>Para trabajar</h3><ul class="pla">{pla}</ul>'
+    if caso: apl=f'<h3>{E(caso.get("titulo","Tres ideas, tres decisiones"))}</h3><p>{E(caso["intro"])}</p>{preguntas(caso["items"],k+"c",max(len(o["t"]) for x in caso["items"] for o in x["o"])<28)}{bitacora(m,d["bitacora"])}'
+    else: apl=nota5(m,d)
+    n=len(d['quiz']); cu={6:'Seis situaciones',10:'Diez situaciones sobre todo el curso'}[n]
     c=f'''<div class="aula">{lateral(m['slug'])}
 <main id="contenido" class="mod" style="--c:{m['color']}">
 <header class="cab"><div><p>Módulo {m['n']} · {m['min']} minutos</p><h1>{E(m['titulo'])}</h1><p class="obj">{E(d['objetivo'])}</p></div><img src="img/tramo-{m['n']}.webp" alt="" width="816" height="690"></header>
 <nav class="etapas" aria-label="Pasos del módulo">{nav}</nav>
 <section id="mira" class="etapa"><h2>Mira</h2>{video(d['video'],m['titulo'],f"img/cartel-{m['n']}.webp")}
 <details class="mas"><summary>Leer la transcripción</summary>{''.join(f'<p>{E(x)}</p>' for x in d['guion'])}</details>
-<h3>¿Te quedaste con lo principal?</h3>{preguntas(d['breves'],'v')}</section>
+<h3>¿Te quedaste con lo principal?</h3>{preguntas(d['breves'],k+'v')}</section>
 <section id="comprende" class="etapa"><h2>Comprende</h2><div class="prosa">{''.join(f'<p>{x}</p>' for x in d['sintesis'])}</div>
-<a class="guia" href="{d['guia'][0]}" target="_blank" rel="noopener"><img src="img/portada-{m['n']}.webp" alt="" width="240" height="311"><span><strong>Guía de autoaprendizaje del Módulo {m['n']}</strong><span>PDF, {d['guia'][1]} ({peso(d['guia'][0])})</span><em>Abrir la guía</em></span></a>
+<a class="guia" href="{d['guia'][0]}" target="_blank" rel="noopener"><img src="img/portada-{m['n']}.webp" alt="" width="240" height="311"><span><strong>Guía de autoaprendizaje del Módulo {m['n']}</strong><span>PDF, {d['guia'][1]} ({peso(d['guia'][0])})</span><em>Abrir la guía</em></span></a>{pla}
 <h3>En la Comisión Europea</h3><ul class="enl">{enl}</ul></section>
 <section id="explora" class="etapa"><h2>Explora</h2>{EXPLORA[m['slug']](d)}</section>
-<section id="aplica" class="etapa"><h2>Aplica</h2><h3>Tres ideas, tres decisiones</h3><p>{E(d['caso']['intro'])}</p>{preguntas(d['caso']['items'],'c',True)}{bitacora(m,d['bitacora'])}</section>
-<section id="comprueba" class="etapa"><h2>Comprueba</h2><p>Seis situaciones para poner a prueba tu criterio. Sin tiempo ni nota: puedes repetirlas cuantas veces quieras.</p>{preguntas(d['quiz'],'a')}</section>
-<section class="fin"><h2>Lo que te llevas</h2><ul>{''.join(f'<li>{E(x)}</li>' for x in d['cierre'])}</ul><div class="pie-q"><button type="button" class="b1" id="hecho" data-m="{m['slug']}" aria-pressed="false">Marcar el módulo como terminado</button>{f'<a class="b2" href="{sig["slug"]}.html">Ir al Módulo {sig["n"]}</a>' if sig and sig['listo'] else ''}</div>{f'<p>Después: <strong>{E(sig["titulo"])}</strong></p>' if sig else ''}</section>
+<section id="aplica" class="etapa"><h2>Aplica</h2>{apl}</section>
+<section id="comprueba" class="etapa"><h2>Comprueba</h2><p>{cu} para poner a prueba tu criterio. Sin tiempo ni nota: puedes repetirlas cuantas veces quieras.</p>{preguntas(d['quiz'],k+'a')}</section>
+<section class="fin"><h2>Lo que te llevas</h2><ul>{''.join(f'<li>{E(x)}</li>' for x in d['cierre'])}</ul><div class="pie-q"><button type="button" class="b1 hecho" data-m="{m['slug']}" aria-pressed="false">Marcar el módulo como terminado</button><a class="b2" href="{sig['slug'] if sig else 'cierre'}.html">{f'Ir al Módulo {sig["n"]}' if sig else 'Ir al cierre'}</a></div><p>Después: <strong>{E(sig['titulo']) if sig else 'cierre y recursos del curso'}</strong></p></section>
 {CRED}</main></div>'''
-    return pagina(f'Módulo {m["n"]}: {m["titulo"]}',d['objetivo'],c,'../../',True,dict(q=q,strands=d.get('strands')))
+    return pagina(f'Módulo {m["n"]}: {m["titulo"]}',d['objetivo'],c,'../../',True,dict(q=q,**{x:d[x] for x in('strands','socios','roles','cadena') if x in d}))
+
+def cierre():
+    en=''.join(f'<fieldset><legend>{E(t)}</legend><div class="esc">'+''.join(f'<label><input type="radio" id="en-{i}-{v}" name="en-{i}" value="{v}"><span>{v}</span></label>' for v in range(1,6))+'</div></fieldset>' for i,t in enumerate(D['encuesta']))
+    bib=''
+    for m in MODS:
+        d=D['detalle'][m['slug']]; g=d['guia'][0]
+        li=f'<li><a href="{g}" target="_blank" rel="noopener">Guía del Módulo {m["n"]}</a> PDF, {peso(g)}</li>'+''.join(f'<li>{E(t)}: <a href="{a}" target="_blank" rel="noopener" aria-label="{E(t)}, PDF">PDF</a> y <a href="{b}" download aria-label="{E(t)}, Word">Word</a></li>' for t,_,a,b in d.get('plantillas',[]))+''.join(f'<li><a href="{E(u)}" target="_blank" rel="noopener">{E(t)}</a></li>' for t,_,u in d['enlaces'])
+        bib+=f'<details class="mas"><summary>Módulo {m["n"]}. {E(m["titulo"])}</summary><ul class="bib">{li}</ul></details>'
+    c=f'''<div class="aula">{lateral('cierre')}
+<main id="contenido" class="mod" style="--c:#6CC5EE">
+<header class="cab"><div><p>Cierre del curso</p><h1>Ya tienes una idea y un siguiente paso</h1><p class="obj">Comprueba cuánto has avanzado, guarda tu bitácora y cuéntanos cómo te fue.</p></div><img src="img/tramo-5.webp" alt="" width="816" height="690"></header>
+<section class="etapa" id="salida"><h2>¿Qué cambió desde el principio?</h2><p>Cinco preguntas, una por módulo, como en el diagnóstico inicial. Compara tú cómo te sientes ahora: nadie recibe tus respuestas.</p>{preguntas(D['salida'],'sal')}</section>
+<section class="etapa" id="mibitacora"><h2>Tu bitácora completa</h2><p>Reúne en un solo archivo las páginas que guardaste en este navegador.</p><div data-w="todo"><div class="pie-q"><button type="button" class="b1" data-a="copiar">Copiar todo</button><button type="button" class="b2" data-a="bajar">Descargar (.txt)</button></div><p class="est" role="status" aria-live="polite"></p></div></section>
+<section class="etapa" id="encuesta"><h2>¿Cómo te fue?</h2><p>Encuesta voluntaria. Del 1, nada de acuerdo, al 5, muy de acuerdo.</p><form class="enc" data-w="encuesta">{en}<div class="cam"><label for="en-c">¿Qué mejorarías?</label><textarea id="en-c" rows="4"></textarea></div><p class="nota">La página no envía nada por su cuenta. El primer botón prepara un correo para srosario64@uasd.edu.do, que tú decides si envías. Tu dirección de correo será visible.</p><div class="pie-q"><button type="button" class="b1" data-a="correo">Preparar el correo</button><button type="button" class="b2" data-a="copiar">Copiar mis respuestas</button></div><p class="est" role="status" aria-live="polite"></p></form></section>
+<section class="etapa" id="recursos"><h2>Todos los recursos</h2><p>Guías, plantillas y páginas oficiales del curso.</p>{bib}</section>
+{CRED}</main></div>'''
+    return pagina('Cierre y recursos | '+C['titulo'],'Diagnóstico de salida, bitácora, encuesta y recursos del curso Erasmus+ CBHE.',c,'../../',True,dict(q=dict(sal=D['salida']),bit=[dict(m=m['slug'],t=f'Página {m["n"]}. {m["titulo"]}',c=[[k,p] for k,p,*_ in (D['detalle'][m['slug']].get('bitacora') or D['detalle'][m['slug']]['nota'])]) for m in MODS]))
 
 def catalogo():
     c=f'''<main id="contenido" class="inicio"><section class="lim sec"><h1>Formación abierta</h1><p class="ent">Cursos gratuitos de RIUDICC-UASD para aprender a tu ritmo, sin registro.</p>
@@ -160,4 +227,5 @@ if __name__=='__main__':
     (CURSO/'index.html').write_text(inicio(),encoding='utf-8')
     for m in MODS:
         if m['listo']: (CURSO/f'{m["slug"]}.html').write_text(modulo(m),encoding='utf-8')
-    print('Páginas generadas:',2+sum(m['listo'] for m in MODS))
+    (CURSO/'cierre.html').write_text(cierre(),encoding='utf-8')
+    print('Páginas generadas:',3+sum(m['listo'] for m in MODS))

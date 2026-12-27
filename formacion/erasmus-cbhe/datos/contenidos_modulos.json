@@ -4,8 +4,17 @@
   "canal": "https://www.youtube.com/@riudicc-uasd",
   "bienvenida": {
    "id": "7xH4N5QzChE",
-   "dur": "1:17"
-  }
+   "dur": "1:17",
+   "mp4": "videos/bienvenida.mp4"
+  },
+  "guion": [
+   "Hola, soy Suany Rosario y te doy la bienvenida a este curso introductorio sobre cómo participar en proyectos Erasmus+ de desarrollo de capacidades en la educación superior, conocidos como CBHE.",
+   "Este curso nace con el propósito de compartir conocimientos y acercar las oportunidades de cooperación internacional a nuestra comunidad universitaria.",
+   "A lo largo de este recorrido conoceremos las diferentes líneas de acción, cómo identificar oportunidades, establecer alianzas internacionales, preparar nuestra institución y consultar los recursos oficiales para desarrollar una propuesta.",
+   "Encontrarás videos breves, lecturas, ejemplos prácticos y herramientas que podrás explorar a tu propio ritmo.",
+   "La cooperación internacional comienza con una idea, una necesidad compartida y la disposición de trabajar juntos.",
+   "Te invito a descubrir estas oportunidades y a dar el primer paso. ¡Comencemos!"
+  ]
  },
  "modulos": [
   {
@@ -26,7 +35,7 @@
    "min": 25,
    "llevas": "El perfil de tu institución en español e inglés",
    "color": "#6EAEAA",
-   "listo": false
+   "listo": true
   },
   {
    "n": 3,
@@ -36,7 +45,7 @@
    "min": 30,
    "llevas": "Una lista de verificación para hablar con tu administración",
    "color": "#E7625F",
-   "listo": false
+   "listo": true
   },
   {
    "n": 4,
@@ -46,7 +55,7 @@
    "min": 35,
    "llevas": "Una matriz que une necesidad, actividades y resultados",
    "color": "#F5C549",
-   "listo": false
+   "listo": true
   },
   {
    "n": 5,
@@ -56,7 +65,7 @@
    "min": 60,
    "llevas": "Una nota conceptual de una o dos páginas",
    "color": "#6CC5EE",
-   "listo": false
+   "listo": true
   }
  ],
  "diagnostico": [
@@ -210,7 +219,8 @@
    "objetivo": "Al terminar podrás distinguir las tres líneas de CBHE y argumentar cuál responde mejor a una necesidad de tu universidad.",
    "video": {
     "id": "9zFM0RmAZ2c",
-    "dur": "2:35"
+    "dur": "2:35",
+    "mp4": "videos/modulo-1.mp4"
    },
    "guion": [
     "Cuando hablamos de Erasmus+, muchas personas piensan en estudiantes que viajan a otro país para realizar parte de sus estudios. Sin embargo, este programa también ofrece importantes oportunidades de cooperación entre universidades.",
@@ -552,6 +562,1940 @@
     "La línea se elige por el cambio que buscas y hasta dónde llega.",
     "Las condiciones de cada año se comprueban en la Guía vigente."
    ]
+  },
+  "modulo-2": {
+   "objetivo": "Al terminar podrás distinguir los papeles de un consorcio, valorar qué socio te conviene y preparar un primer contacto.",
+   "video": {
+    "id": "CRRExzbuXh0",
+    "dur": "3:09",
+    "mp4": "videos/modulo-2.mp4"
+   },
+   "guion": [
+    "Una de las claves para participar en proyectos Erasmus+ es aprender a construir alianzas internacionales.",
+    "En los proyectos de desarrollo de capacidades en la educación superior, las instituciones colaboran para responder a necesidades compartidas, aportando conocimientos, experiencias y recursos complementarios.",
+    "Una universidad de América Latina o el Caribe puede impulsar una propuesta e incluso coordinarla si cumple los requisitos. Para participar, es necesario formar un consorcio: entre sus miembros deben figurar instituciones de al menos dos Estados miembros de la Unión Europea o países asociados al programa, además de las instituciones de terceros países elegibles que exija la convocatoria.",
+    "Pero ¿cómo podemos identificar posibles socios y dar a conocer las capacidades de nuestra universidad?",
+    "Podemos comenzar por tres acciones. La primera consiste en preparar un perfil institucional.",
+    "En el ámbito de la cooperación internacional se utiliza frecuentemente un documento conocido como PIF, por sus siglas en inglés, Partner Identification Form. Este documento permite presentar nuestra institución, sus fortalezas académicas, su experiencia y las contribuciones que podría ofrecer a un futuro consorcio.",
+    "La segunda acción consiste en explorar las herramientas oficiales. En el portal Funding and Tenders encontrarás las convocatorias y sus condiciones.",
+    "La herramienta Partner Search te ayuda a buscar posibles socios. También puedes consultar la plataforma de resultados de Erasmus+ para identificar instituciones que han participado en proyectos anteriores.",
+    "Los puntos focales nacionales de Erasmus+ pueden orientarte sobre las oportunidades y jornadas informativas.",
+    "La tercera consiste en fortalecer nuestras redes académicas. En mi experiencia, las oportunidades de colaboración muchas veces comienzan en un congreso, en un simposio o durante un intercambio académico. Cuando conversamos con colegas, compartimos nuestras inquietudes y descubrimos capacidades complementarias. Dar seguimiento a ese contacto puede ayudarnos a construir una alianza.",
+    "Al seleccionar posibles socios, conviene considerar la complementariedad de sus capacidades, su experiencia y su compromiso con los resultados del proyecto, así como los requisitos de la convocatoria vigente.",
+    "En los materiales de este módulo encontrarás orientaciones para explorar estas oportunidades y una plantilla editable que te permitirá preparar un perfil institucional preliminar.",
+    "Muchas alianzas internacionales comienzan con una pregunta, una idea compartida o una conversación entre colegas durante un congreso académico. Lo importante es reconocer esas oportunidades y cultivar las relaciones que pueden convertirlas en proyectos de cooperación."
+   ],
+   "breves": [
+    {
+     "p": "¿Quién puede impulsar una propuesta CBHE?",
+     "o": [
+      {
+       "t": "Solo una universidad europea.",
+       "f": "El video aclara que una universidad de América Latina o el Caribe también puede impulsarla e incluso coordinarla."
+      },
+      {
+       "t": "También una universidad de América Latina o el Caribe que cumpla los requisitos.",
+       "f": "Así es. Necesitará un consorcio con socios europeos."
+      },
+      {
+       "t": "Cualquier docente a título personal.",
+       "f": "Participan instituciones, no personas por su cuenta."
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "p": "¿Para qué sirve el PIF?",
+     "o": [
+      {
+       "t": "Para presentar tu institución a posibles socios.",
+       "f": "Eso es: tu carta de presentación institucional."
+      },
+      {
+       "t": "Para solicitar la subvención.",
+       "f": "La solicitud se hace en el portal europeo. El PIF es para darte a conocer."
+      },
+      {
+       "t": "Para registrar a la universidad en Europa.",
+       "f": "El registro es otro trámite. Lo verás en el Módulo 3."
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "p": "Según la experiencia que cuenta Suany, ¿dónde empiezan muchas colaboraciones?",
+     "o": [
+      {
+       "t": "En una lista de correos masivos.",
+       "f": "El video habla de conversaciones entre colegas y de dar seguimiento."
+      },
+      {
+       "t": "En un ranking de universidades.",
+       "f": "El video habla de conversaciones entre colegas y de dar seguimiento."
+      },
+      {
+       "t": "En un congreso o un intercambio académico.",
+       "f": "Sí: una conversación, y después el seguimiento."
+      }
+     ],
+     "ok": 2
+    }
+   ],
+   "sintesis": [
+    "Un <strong>consorcio</strong> es el grupo de organizaciones que prepara y ejecuta un proyecto. Una coordina y representa al grupo. Las beneficiarias asumen tareas y reciben financiación. Los socios asociados colaboran en actividades concretas, pero no cuentan para el mínimo exigido ni reciben fondos de la subvención por ese papel.",
+    "La mejor pregunta para elegir socios es <strong>qué le falta a tu equipo</strong>. Si conoces bien a tus estudiantes pero no dominas la accesibilidad digital, busca a quien la domine y comparta tu necesidad. El prestigio o el tamaño no resuelven esa carencia.",
+    "La convocatoria fija una composición mínima. En 2027, lo habitual para nuestras regiones es reunir al menos dos países de la Unión Europea o asociados, con una institución de educación superior cada uno, y al menos dos países de América Latina o el Caribe, con dos instituciones cada uno. Hay excepciones, y cumplir el mínimo no garantiza la financiación.",
+    "Para encontrar socios tienes cuatro vías: el buscador del portal europeo, la plataforma de proyectos ya financiados, los puntos focales nacionales y tus propias relaciones académicas. En todas ayuda llevar listo un <strong>PIF</strong>, la ficha que presenta a tu institución."
+   ],
+   "enlaces": [
+    [
+     "Buscar socios en Funding & Tenders",
+     "Cómo usar el buscador de socios del portal europeo. En inglés.",
+     "https://webgate.ec.europa.eu/funding-tenders-opportunities/spaces/IT/pages/8912929/Find%2Bpartners"
+    ],
+    [
+     "Plataforma de proyectos Erasmus+",
+     "Proyectos financiados, sus participantes y sus resultados.",
+     "https://erasmus-plus.ec.europa.eu/projects"
+    ],
+    [
+     "Puntos focales nacionales Erasmus+",
+     "Datos de contacto de quienes orientan sobre el programa en cada país.",
+     "https://erasmus-networks.ec.europa.eu/enfp/book/enfps_contact_details"
+    ]
+   ],
+   "guia": [
+    "materiales/modulo-2-guia.pdf",
+    "15 páginas, con campos para escribir"
+   ],
+   "plantillas": [
+    [
+     "PIF bilingüe",
+     "Para presentar a tu institución en español e inglés. Es un modelo propio, no un formulario oficial.",
+     "materiales/modulo-2-pif.pdf",
+     "materiales/modulo-2-pif.docx"
+    ]
+   ],
+   "socios": [
+    {
+     "id": "h",
+     "n": "Universidad Horizonte del Caribe",
+     "p": "República Dominicana",
+     "z": "car",
+     "c": "contexto",
+     "a": "Conoce a sus estudiantes y sus barreras.",
+     "fijo": true
+    },
+    {
+     "id": "r",
+     "n": "Universidad de la Ría",
+     "p": "España",
+     "z": "ue",
+     "c": "accesibilidad",
+     "a": "Experta en accesibilidad digital."
+    },
+    {
+     "id": "p",
+     "n": "Universidad Puerto Claro",
+     "p": "España",
+     "z": "ue",
+     "c": "docencia",
+     "a": "Forma a docentes en línea."
+    },
+    {
+     "id": "c",
+     "n": "Universidad Costa Alta",
+     "p": "Portugal",
+     "z": "ue",
+     "c": "evaluacion",
+     "a": "Evalúa recursos educativos."
+    },
+    {
+     "id": "n",
+     "n": "Universidad Bahía Nueva",
+     "p": "República Dominicana",
+     "z": "car",
+     "c": "docencia",
+     "a": "Tiene un centro de formación docente."
+    },
+    {
+     "id": "b",
+     "n": "Blue Hill College",
+     "p": "Jamaica",
+     "z": "car",
+     "c": "contexto",
+     "a": "Adapta recursos para comunidades rurales."
+    },
+    {
+     "id": "k",
+     "n": "Harbour Point College",
+     "p": "Jamaica",
+     "z": "car",
+     "c": "evaluacion",
+     "a": "Mide la experiencia de sus estudiantes."
+    },
+    {
+     "id": "m",
+     "n": "Universidad Sierra Clara",
+     "p": "México",
+     "z": "lat",
+     "c": "accesibilidad",
+     "a": "Produce materiales accesibles."
+    },
+    {
+     "id": "a",
+     "n": "Red Acceso para Todos",
+     "p": "República Dominicana",
+     "z": "car",
+     "c": "contexto",
+     "a": "Asociación de personas con discapacidad.",
+     "aso": true
+    }
+   ],
+   "caso": {
+    "titulo": "Tres decisiones antes de escribir",
+    "intro": "La Universidad Horizonte del Caribe, ficticia, quiere que sus recursos digitales sean accesibles. Ayúdala a decidir.",
+    "items": [
+     {
+      "p": "Una asociación de personas con discapacidad quiere participar en las pruebas y en la difusión, sin gestionar fondos. ¿Qué papel le conviene?",
+      "o": [
+       {
+        "t": "Coordinadora",
+        "f": "Coordinar exige ser una institución de educación superior o una organización de estas instituciones."
+       },
+       {
+        "t": "Beneficiaria",
+        "f": "Sería posible estudiarlo, pero una beneficiaria asume obligaciones y presupuesto, y la asociación no lo desea."
+       },
+       {
+        "t": "Socio asociado",
+        "f": "Sí: aporta conocimiento y difusión sin financiación de la subvención por ese papel."
+       }
+      ],
+      "ok": 2
+     },
+     {
+      "p": "Dos universidades españolas muy conocidas dicen que sí. ¿Está resuelta la parte europea?",
+      "o": [
+       {
+        "t": "Sí, son dos",
+        "f": "Son dos instituciones de un mismo país, y se piden al menos dos países."
+       },
+       {
+        "t": "Todavía no",
+        "f": "Correcto: falta al menos otro país de la Unión Europea o asociado."
+       },
+       {
+        "t": "Sí, por su prestigio",
+        "f": "El prestigio no sustituye las condiciones de la convocatoria."
+       }
+      ],
+      "ok": 1
+     },
+     {
+      "p": "¿Qué enviarías en el primer mensaje a una posible socia?",
+      "o": [
+       {
+        "t": "Un convenio para firmar",
+        "f": "Es pronto. Primero se comprueba si hay interés y capacidades que encajan."
+       },
+       {
+        "t": "Un PIF y una necesidad concreta",
+        "f": "Sí: breve, verificable y con una razón clara para conversar."
+       },
+       {
+        "t": "El presupuesto interno",
+        "f": "Esa información no va en un primer contacto."
+       }
+      ],
+      "ok": 1
+     }
+    ]
+   },
+   "bitacora": [
+    [
+     "paises",
+     "¿Qué países y qué papeles necesitas?",
+     "Por ejemplo: una universidad de Portugal con experiencia en evaluación y otra de Jamaica.",
+     2
+    ],
+    [
+     "aportes",
+     "¿Qué aporta tu universidad y qué le falta?",
+     "Una capacidad que puedas demostrar y otra que tendrías que buscar.",
+     3
+    ],
+    [
+     "canales",
+     "¿Dónde vas a buscar?",
+     "Un colega, un congreso, el buscador europeo o un proyecto anterior.",
+     2
+    ],
+    [
+     "mensaje",
+     "Escribe el borrador de tu primer mensaje",
+     "Di qué te interesó de esa institución, qué necesidad comparten y qué propones conversar. No incluyas nombres ni correos.",
+     5
+    ]
+   ],
+   "quiz": [
+    {
+     "p": "¿Qué criterio ayuda especialmente a construir una alianza CBHE pertinente?",
+     "o": [
+      {
+       "t": "La coincidencia de necesidades y la complementariedad de capacidades.",
+       "f": "Una alianza se justifica por el problema que comparte y las contribuciones de sus miembros."
+      },
+      {
+       "t": "El número de seguidores de cada universidad.",
+       "f": "Una alianza se justifica por el problema que comparte y las contribuciones de sus miembros. En la guía: página 3."
+      },
+      {
+       "t": "La proximidad geográfica como único criterio.",
+       "f": "Una alianza se justifica por el problema que comparte y las contribuciones de sus miembros. En la guía: página 3."
+      },
+      {
+       "t": "El tamaño del presupuesto esperado.",
+       "f": "Una alianza se justifica por el problema que comparte y las contribuciones de sus miembros. En la guía: página 3."
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "p": "Un proyecto de capítulo 2 (Strand 2) reúne una universidad española, una portuguesa, dos dominicanas y dos jamaiquinas. Todas son instituciones elegibles. ¿Qué describe mejor esta composición?",
+     "o": [
+      {
+       "t": "Proyecto nacional del Caribe.",
+       "f": "Son dos países de la UE y dos países de la región 11, con los mínimos ordinarios de instituciones y equilibrio geográfico. Comprueba el resto de las condiciones. En la guía: páginas 4 y 5."
+      },
+      {
+       "t": "Ejemplo regional del Caribe que reúne la composición geográfica ordinaria mínima; quedan otros requisitos por comprobar.",
+       "f": "Son dos países de la UE y dos países de la región 11, con los mínimos ordinarios de instituciones y equilibrio geográfico. Comprueba el resto de las condiciones."
+      },
+      {
+       "t": "Proyecto interregional de América Latina y el Caribe.",
+       "f": "Son dos países de la UE y dos países de la región 11, con los mínimos ordinarios de instituciones y equilibrio geográfico. Comprueba el resto de las condiciones. En la guía: páginas 4 y 5."
+      },
+      {
+       "t": "Consorcio aprobado automáticamente.",
+       "f": "Son dos países de la UE y dos países de la región 11, con los mínimos ordinarios de instituciones y equilibrio geográfico. Comprueba el resto de las condiciones. En la guía: páginas 4 y 5."
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "p": "¿Qué papel puede cumplir una organización como socio asociado?",
+     "o": [
+      {
+       "t": "Contar como una universidad para completar los mínimos.",
+       "f": "Puede aportar conocimiento, alcance y sostenibilidad; queda fuera del mínimo exigido. En la guía: página 3."
+      },
+      {
+       "t": "Recibir por ese rol una parte de la subvención como beneficiario.",
+       "f": "Puede aportar conocimiento, alcance y sostenibilidad; queda fuera del mínimo exigido. En la guía: página 3."
+      },
+      {
+       "t": "Contribuir a actividades específicas o a difusión sin recibir financiación de la subvención por ese rol.",
+       "f": "Puede aportar conocimiento, alcance y sostenibilidad; queda fuera del mínimo exigido."
+      },
+      {
+       "t": "Sustituir a la entidad coordinadora.",
+       "f": "Puede aportar conocimiento, alcance y sostenibilidad; queda fuera del mínimo exigido. En la guía: página 3."
+      }
+     ],
+     "ok": 2
+    },
+    {
+     "p": "Quieres identificar organizaciones que buscan colaborar en una convocatoria abierta. ¿Qué recurso explorarías primero?",
+     "o": [
+      {
+       "t": "Una carpeta de informes internos.",
+       "f": "Partner Search permite consultar perfiles e intereses de colaboración vinculados a temas de convocatoria. En la guía: página 6."
+      },
+      {
+       "t": "El registro de notas estudiantiles.",
+       "f": "Partner Search permite consultar perfiles e intereses de colaboración vinculados a temas de convocatoria. En la guía: página 6."
+      },
+      {
+       "t": "Una plantilla PIF vacía.",
+       "f": "Partner Search permite consultar perfiles e intereses de colaboración vinculados a temas de convocatoria. En la guía: página 6."
+      },
+      {
+       "t": "Partner Search, en el Funding & Tenders Portal.",
+       "f": "Partner Search permite consultar perfiles e intereses de colaboración vinculados a temas de convocatoria."
+      }
+     ],
+     "ok": 3
+    },
+    {
+     "p": "¿Qué recurso resulta adecuado para conocer proyectos Erasmus+ financiados y sus resultados publicados?",
+     "o": [
+      {
+       "t": "Erasmus+ Project Results Platform.",
+       "f": "La plataforma reúne información pública de proyectos y resultados disponibles."
+      },
+      {
+       "t": "EU Login.",
+       "f": "La plataforma reúne información pública de proyectos y resultados disponibles. En la guía: página 6."
+      },
+      {
+       "t": "Una solicitud de subvención ya enviada.",
+       "f": "La plataforma reúne información pública de proyectos y resultados disponibles. En la guía: página 6."
+      },
+      {
+       "t": "Un PIF sin completar.",
+       "f": "La plataforma reúne información pública de proyectos y resultados disponibles. En la guía: página 6."
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "p": "¿Cuál sería el mejor perfil para un primer contacto académico?",
+     "o": [
+      {
+       "t": "Una lista extensa de datos personales y presupuestos internos.",
+       "f": "El perfil facilita una conversación informada con evidencias y un canal institucional. En la guía: página 8."
+      },
+      {
+       "t": "Una descripción breve con fortalezas verificables, aportes pertinentes y un contacto institucional autorizado.",
+       "f": "El perfil facilita una conversación informada con evidencias y un canal institucional."
+      },
+      {
+       "t": "Una carta que prometa participar y aportar fondos sin autorización.",
+       "f": "El perfil facilita una conversación informada con evidencias y un canal institucional. En la guía: página 8."
+      },
+      {
+       "t": "Un documento que garantice la aprobación del proyecto.",
+       "f": "El perfil facilita una conversación informada con evidencias y un canal institucional. En la guía: página 8."
+      }
+     ],
+     "ok": 1
+    }
+   ],
+   "cierre": [
+    "Un buen socio cubre lo que a tu equipo le falta y comparte la necesidad.",
+    "La composición mínima se comprueba cada año, y cumplirla no garantiza la financiación.",
+    "Un PIF breve y un mensaje concreto abren más puertas que un correo masivo."
+   ]
+  },
+  "modulo-3": {
+   "objetivo": "Al terminar podrás distinguir registros y papeles, y saber qué debe comprobar tu universidad antes de presentar una propuesta.",
+   "video": {
+    "id": "0bMMf5MJ67A",
+    "dur": "2:42",
+    "mp4": "videos/modulo-3.mp4"
+   },
+   "guion": [
+    "En el módulo anterior vimos cómo encontrar posibles socios y construir alianzas internacionales. Imaginemos ahora que tenemos una idea de proyecto y que varias universidades están interesadas en participar.",
+    "¿Qué debemos hacer para preparar nuestra institución? Podemos comenzar por tres pasos.",
+    "El primer paso es comprobar los registros institucionales. Los proyectos de desarrollo de capacidades en educación superior se presentan a través del portal Funding and Tenders de la Unión Europea. Allí encontramos el EU Login, que es la cuenta personal de acceso, y el PIC, que identifica a la institución.",
+    "También encontrarás el OID, utilizado en las acciones gestionadas por las agencias nacionales, y el PIF, que vimos en el módulo anterior, para presentar el perfil de nuestra institución a posibles socios.",
+    "Antes de registrar una universidad, conviene consultar si ya dispone de un PIC y confirmar con el área correspondiente que identifica a la entidad jurídica adecuada. Obtener un código y validar la institución son trámites distintos.",
+    "El segundo paso es identificar quiénes tienen las responsabilidades institucionales. En el portal existe una figura conocida como LEAR, que es la persona designada por el representante legal de la institución para gestionar sus datos y determinados permisos institucionales. Los contactos del proyecto y las personas autorizadas para la firma desempeñan funciones diferentes.",
+    "El tercer paso es coordinar la preparación con las áreas de investigación, internacionalización, proyectos y administración que correspondan en nuestra universidad.",
+    "Así podremos revisar las autorizaciones, los recursos y las responsabilidades que asumirá cada institución. Antes de incluir a otra universidad como beneficiaria en la propuesta, debemos contar con su consentimiento explícito por escrito.",
+    "En la guía de este módulo encontrarás una explicación de los principales roles y una lista de verificación que podrás adaptar a tu institución. Te invito a identificar qué aspectos ya están resueltos y cuáles necesitan confirmación.",
+    "Una buena idea de proyecto también necesita una institución preparada para convertirla en realidad.",
+    "En el próximo módulo veremos cómo se estructura una propuesta y dónde encontrar las plantillas oficiales."
+   ],
+   "breves": [
+    {
+     "p": "¿Qué identifica a la universidad en el portal europeo?",
+     "o": [
+      {
+       "t": "El EU Login.",
+       "f": "El EU Login es tu cuenta personal. La institución se identifica con el PIC."
+      },
+      {
+       "t": "El PIC.",
+       "f": "Exacto: es el código de la institución."
+      },
+      {
+       "t": "El PIF.",
+       "f": "El PIF la presenta a posibles socios, pero no la identifica en el portal."
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "p": "Antes de registrar a tu universidad, ¿qué conviene hacer?",
+     "o": [
+      {
+       "t": "Comprobar si ya tiene un PIC.",
+       "f": "Así evitas duplicarlo."
+      },
+      {
+       "t": "Crear uno nuevo para tu facultad.",
+       "f": "Podrías duplicar un registro. Primero hay que comprobar."
+      },
+      {
+       "t": "Esperar a que aprueben el proyecto.",
+       "f": "El PIC se necesita ya en la solicitud."
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "p": "Quieres incluir a otra universidad como beneficiaria. ¿Qué necesitas?",
+     "o": [
+      {
+       "t": "Que un colega te diga que sí por teléfono.",
+       "f": "El interés de un colega ayuda, pero no compromete a su institución."
+      },
+      {
+       "t": "Su PIC, que es público.",
+       "f": "Tener el código no equivale a tener su permiso."
+      },
+      {
+       "t": "Su consentimiento explícito por escrito.",
+       "f": "Correcto. El video lo subraya."
+      }
+     ],
+     "ok": 2
+    }
+   ],
+   "sintesis": [
+    "Una propuesta la presentan instituciones, así que tu universidad debe estar identificada. En CBHE se usa el <strong>PIC</strong>, un código de nueve cifras del portal Funding & Tenders. Tu <strong>EU Login</strong> es otra cosa: una cuenta personal que te permite entrar, según los permisos que tengas.",
+    "Antes de registrar nada, conviene buscar si la universidad ya tiene un PIC y confirmarlo con el área responsable. Muchas ya lo obtuvieron para otro programa. Tener el código tampoco significa que la entidad esté validada: esa comprobación llega después, si la propuesta es seleccionada.",
+    "El <strong>LEAR</strong> es la persona que el representante legal designa para gestionar los datos de la institución en el portal. Quienes firman y quienes gestionan cada proyecto tienen funciones distintas, aunque una misma persona pueda reunir varias.",
+    "La preparación se hace en equipo. Investigación, internacionalización, finanzas y administración tienen parte de las respuestas. Y ninguna otra universidad entra como beneficiaria sin su <strong>consentimiento explícito por escrito</strong>."
+   ],
+   "enlaces": [
+    [
+     "Registro de participantes",
+     "Busca aquí si tu universidad ya tiene un PIC. Consultar no obliga a registrarse.",
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/how-to-participate/participant-register"
+    ],
+    [
+     "Registro y validación de la organización",
+     "Manual en línea del portal europeo. En inglés.",
+     "https://webgate.ec.europa.eu/funding-tenders-opportunities/spaces/OM/pages/1867802/Participant%2BRegister%2B%E2%80%94%2BRegister%2Byour%2Borganisation"
+    ],
+    [
+     "Papeles y permisos",
+     "Quién puede hacer qué en el portal: LEAR, firmantes y contactos. En inglés.",
+     "https://webgate.ec.europa.eu/funding-tenders-opportunities/spaces/OM/pages/1867805/Roles%2Band%2Baccess%2Brights"
+    ]
+   ],
+   "guia": [
+    "materiales/modulo-3-guia.pdf",
+    "15 páginas, con campos para escribir"
+   ],
+   "plantillas": [
+    [
+     "Lista de verificación institucional",
+     "Para revisar registros, responsables y autorizaciones con tu administración.",
+     "materiales/modulo-3-lista-verificacion.pdf",
+     "materiales/modulo-3-lista-verificacion.docx"
+    ]
+   ],
+   "roles": [
+    {
+     "id": "rl",
+     "g": "i",
+     "s": "Representante legal",
+     "n": "Quien puede comprometer a la universidad",
+     "h": "Tiene autoridad para obligar a la institución según sus normas. Formaliza el nombramiento del LEAR.",
+     "r": {
+      "lear": "lo nombra el representante legal"
+     },
+     "t": "Autorizar que la universidad participe."
+    },
+    {
+     "id": "lear",
+     "g": "i",
+     "s": "LEAR",
+     "n": "Representante designado ante el portal",
+     "h": "Gestiona los datos de la institución en el portal y los permisos institucionales. Puede apoyarse en administradores de cuenta.",
+     "r": {
+      "rl": "nombra al LEAR",
+      "adm": "recibe tareas del LEAR",
+      "sig": "los nomina el LEAR"
+     },
+     "t": "Actualizar los datos de la universidad."
+    },
+    {
+     "id": "adm",
+     "g": "i",
+     "s": "Administrador de cuenta",
+     "n": "Account Administrator",
+     "h": "Ayuda al LEAR a gestionar los datos y los papeles de la institución.",
+     "r": {
+      "lear": "delega tareas en el administrador",
+      "sig": "el administrador puede nominarlos"
+     },
+     "t": "Apoyar la gestión diaria del registro."
+    },
+    {
+     "id": "sig",
+     "g": "i",
+     "s": "LSIGN y FSIGN",
+     "n": "Firmantes de la institución",
+     "h": "Personas habilitadas por la institución para firmar en lo jurídico (LSIGN) o en lo financiero (FSIGN). Aún no están asignadas a un proyecto.",
+     "r": {
+      "lear": "nomina a estos firmantes",
+      "psig": "son firmantes ya asignados a un proyecto"
+     },
+     "t": "Estar disponibles como firmantes de la universidad."
+    },
+    {
+     "id": "con",
+     "g": "p",
+     "s": "PCoCo y PaCo",
+     "n": "Contactos del proyecto",
+     "h": "PCoCo es el contacto principal de la entidad coordinadora y PaCo, el de cada beneficiaria. Gestionan el proyecto en el portal.",
+     "r": {
+      "psig": "los asignan los contactos"
+     },
+     "t": "Gestionar el proyecto y asignar a sus firmantes."
+    },
+    {
+     "id": "psig",
+     "g": "p",
+     "s": "PLSIGN y PFSIGN",
+     "n": "Firmantes del proyecto",
+     "h": "Firmantes de la institución asignados a un proyecto concreto: PLSIGN en lo jurídico y PFSIGN en lo financiero.",
+     "r": {
+      "sig": "de aquí salen los firmantes del proyecto",
+      "con": "los asignan al proyecto"
+     },
+     "t": "Firmar los documentos de ese proyecto."
+    }
+   ],
+   "caso": {
+    "titulo": "¿A quién acudes?",
+    "intro": "La Universidad Horizonte del Caribe, ficticia, quiere preparar una propuesta. Resuelve cuatro situaciones que suelen aparecer.",
+    "items": [
+     {
+      "p": "El equipo encuentra dos registros con nombres parecidos a los de la universidad.",
+      "o": [
+       {
+        "t": "Usar el más reciente",
+        "f": "La fecha no demuestra cuál corresponde a la entidad jurídica."
+       },
+       {
+        "t": "Consultar al área responsable",
+        "f": "Sí: hay que confirmar cuál identifica a la entidad jurídica correcta."
+       },
+       {
+        "t": "Crear un tercero",
+        "f": "Añadiría otro duplicado al problema."
+       }
+      ],
+      "ok": 1
+     },
+     {
+      "p": "Una docente tiene EU Login y se ofrece a firmar por la universidad.",
+      "o": [
+       {
+        "t": "Puede firmar",
+        "f": "Tener una cuenta no da autoridad para firmar."
+       },
+       {
+        "t": "No le corresponde por tener una cuenta",
+        "f": "Correcto. Para firmar hay que ser nominada y asignada."
+       },
+       {
+        "t": "Puede si es la investigadora principal",
+        "f": "Dirigir la investigación y firmar por la institución son funciones distintas."
+       }
+      ],
+      "ok": 1
+     },
+     {
+      "p": "Nadie en el equipo sabe quién es el LEAR.",
+      "o": [
+       {
+        "t": "Preguntar en administración o en la unidad de proyectos",
+        "f": "Sí: son quienes suelen gestionar el registro o saber quién lo hace."
+       },
+       {
+        "t": "Nombrar a alguien del equipo",
+        "f": "El nombramiento corresponde al representante legal."
+       },
+       {
+        "t": "Seguir sin él",
+        "f": "Conviene aclararlo pronto: gestiona los datos y los permisos."
+       }
+      ],
+      "ok": 0
+     },
+     {
+      "p": "Un colega de otra universidad dice por teléfono que se suman.",
+      "o": [
+       {
+        "t": "Incluirla como beneficiaria",
+        "f": "Falta el consentimiento de la institución, y podría invalidar tu preparación."
+       },
+       {
+        "t": "Pedirle una copia de su identificación",
+        "f": "Un documento personal no compromete a la institución."
+       },
+       {
+        "t": "Pedir el consentimiento por escrito de su universidad",
+        "f": "Correcto: explícito, por escrito y por el canal autorizado."
+       }
+      ],
+      "ok": 2
+     }
+    ]
+   },
+   "bitacora": [
+    [
+     "pic",
+     "La universidad tiene un PIC y sé cuál es",
+     [
+      "Confirmado",
+      "Por verificar",
+      "No aplica"
+     ],
+     0
+    ],
+    [
+     "lear",
+     "Sé qué unidad gestiona el registro o quién es el LEAR",
+     [
+      "Confirmado",
+      "Por verificar",
+      "No aplica"
+     ],
+     0
+    ],
+    [
+     "firmas",
+     "Conozco la ruta interna para autorizar y firmar",
+     [
+      "Confirmado",
+      "Por verificar",
+      "No aplica"
+     ],
+     0
+    ],
+    [
+     "consentimiento",
+     "Los posibles socios han dado su consentimiento por escrito",
+     [
+      "Confirmado",
+      "Por verificar",
+      "No aplica"
+     ],
+     0
+    ],
+    [
+     "finanzas",
+     "Finanzas conoce la idea y puede orientar",
+     [
+      "Confirmado",
+      "Por verificar",
+      "No aplica"
+     ],
+     0
+    ],
+    [
+     "siguiente",
+     "¿Cuál es tu siguiente paso y con qué área?",
+     "Anota la unidad, no el nombre de la persona. No escribas aquí el PIC ni datos bancarios.",
+     3
+    ]
+   ],
+   "quiz": [
+    {
+     "p": "Una profesora quiere acceder a servicios de la Comisión Europea. ¿Qué necesita para identificarse como usuaria?",
+     "o": [
+      {
+       "t": "Un EU Login personal.",
+       "f": "EU Login identifica a la persona y permite acceder a los servicios del portal según sus permisos."
+      },
+      {
+       "t": "Un PIC a su nombre como profesora.",
+       "f": "EU Login identifica a la persona y permite acceder a los servicios del portal según sus permisos. En la guía: página 3."
+      },
+      {
+       "t": "Un nuevo PIF institucional.",
+       "f": "EU Login identifica a la persona y permite acceder a los servicios del portal según sus permisos. En la guía: página 3."
+      },
+      {
+       "t": "El acceso personal del LEAR.",
+       "f": "EU Login identifica a la persona y permite acceder a los servicios del portal según sus permisos. En la guía: página 3."
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "p": "La universidad obtuvo un PIC en otro programa europeo. ¿Qué procede al preparar un CBHE?",
+     "o": [
+      {
+       "t": "Crear otro PIC para cada facultad.",
+       "f": "El registro se reutiliza en nuevas solicitudes; verifica identidad, estado y datos con la unidad autorizada. En la guía: página 4."
+      },
+      {
+       "t": "Confirmar con la unidad competente que el PIC corresponde a la entidad jurídica y utilizar ese registro.",
+       "f": "El registro se reutiliza en nuevas solicitudes; verifica identidad, estado y datos con la unidad autorizada."
+      },
+      {
+       "t": "Sustituir el PIC por el OID.",
+       "f": "El registro se reutiliza en nuevas solicitudes; verifica identidad, estado y datos con la unidad autorizada. En la guía: página 4."
+      },
+      {
+       "t": "Registrar nuevamente la universidad para cada propuesta.",
+       "f": "El registro se reutiliza en nuevas solicitudes; verifica identidad, estado y datos con la unidad autorizada. En la guía: página 4."
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "p": "Una institución elegible obtiene un PIC al terminar su registro, todavía sin validar. ¿Qué puede concluir el equipo?",
+     "o": [
+      {
+       "t": "Ya obtuvo una subvención.",
+       "f": "Un PIC recién generado permite identificar a la organización en la solicitud; se valida posteriormente si procede. En la guía: página 5."
+      },
+      {
+       "t": "Ya tiene un LEAR validado.",
+       "f": "Un PIC recién generado permite identificar a la organización en la solicitud; se valida posteriormente si procede. En la guía: página 5."
+      },
+      {
+       "t": "Dispone de un identificador para solicitar; la validación es un trámite distinto.",
+       "f": "Un PIC recién generado permite identificar a la organización en la solicitud; se valida posteriormente si procede."
+      },
+      {
+       "t": "La entidad queda exenta de comprobar las condiciones de la convocatoria.",
+       "f": "Un PIC recién generado permite identificar a la organización en la solicitud; se valida posteriormente si procede. En la guía: página 5."
+      }
+     ],
+     "ok": 2
+    },
+    {
+     "p": "¿Quién designa formalmente al LEAR de una universidad?",
+     "o": [
+      {
+       "t": "La persona que prepara el PIF.",
+       "f": "La nominación se formaliza por la autoridad competente y se valida por el servicio correspondiente. En la guía: página 6."
+      },
+      {
+       "t": "El consorcio europeo.",
+       "f": "La nominación se formaliza por la autoridad competente y se valida por el servicio correspondiente. En la guía: página 6."
+      },
+      {
+       "t": "Cualquier investigador con una cuenta EU Login.",
+       "f": "La nominación se formaliza por la autoridad competente y se valida por el servicio correspondiente. En la guía: página 6."
+      },
+      {
+       "t": "El representante legal con autoridad para hacerlo, conforme a las normas de la organización.",
+       "f": "La nominación se formaliza por la autoridad competente y se valida por el servicio correspondiente."
+      }
+     ],
+     "ok": 3
+    },
+    {
+     "p": "Un proyecto necesita un firmante jurídico para ese proyecto. ¿Qué secuencia corresponde a los roles del portal?",
+     "o": [
+      {
+       "t": "El LEAR o administrador habilitado nomina un LSIGN institucional; el contacto competente del proyecto lo asigna como PLSIGN.",
+       "f": "La nominación a nivel de entidad y la asignación a un proyecto concreto son funciones distintas."
+      },
+      {
+       "t": "Cualquier docente con EU Login firma por la universidad.",
+       "f": "La nominación a nivel de entidad y la asignación a un proyecto concreto son funciones distintas. En la guía: página 7."
+      },
+      {
+       "t": "El LEAR se convierte automáticamente en firmante de todos los proyectos.",
+       "f": "La nominación a nivel de entidad y la asignación a un proyecto concreto son funciones distintas. En la guía: página 7."
+      },
+      {
+       "t": "El socio asociado asigna el firmante de cada beneficiario.",
+       "f": "La nominación a nivel de entidad y la asignación a un proyecto concreto son funciones distintas. En la guía: página 7."
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "p": "Un equipo quiere indicar otra universidad como beneficiaria en la propuesta. Posee su PIC público, pero aún no tiene confirmación escrita. ¿Qué acción es adecuada?",
+     "o": [
+      {
+       "t": "Incluir el PIC y considerar confirmado su compromiso.",
+       "f": "La Guía exige consentimiento explícito por escrito para incluir a otra organización y su PIC como beneficiaria. En la guía: página 8."
+      },
+      {
+       "t": "Solicitar el consentimiento escrito explícito de la institución por el canal autorizado antes de incluirla como beneficiaria.",
+       "f": "La Guía exige consentimiento explícito por escrito para incluir a otra organización y su PIC como beneficiaria."
+      },
+      {
+       "t": "Solicitar documentos de identidad al investigador para suplir el consentimiento.",
+       "f": "La Guía exige consentimiento explícito por escrito para incluir a otra organización y su PIC como beneficiaria. En la guía: página 8."
+      },
+      {
+       "t": "Usar una invitación informal de un colega como aprobación institucional.",
+       "f": "La Guía exige consentimiento explícito por escrito para incluir a otra organización y su PIC como beneficiaria. En la guía: página 8."
+      }
+     ],
+     "ok": 1
+    }
+   ],
+   "cierre": [
+    "EU Login identifica a una persona. El PIC identifica a una institución.",
+    "Primero se comprueba el registro existente y después, si hace falta, se crea.",
+    "Ningún socio entra como beneficiario sin su consentimiento por escrito."
+   ]
+  },
+  "modulo-4": {
+   "objetivo": "Al terminar podrás localizar las plantillas oficiales, reconocer las partes de una propuesta y comprobar que todo encaja.",
+   "video": {
+    "id": "8YyJqKaqEF0",
+    "dur": "3:18",
+    "mp4": "videos/modulo-4.mp4"
+   },
+   "guion": [
+    "Ya hemos explorado las oportunidades de Erasmus+, la búsqueda de socios y la preparación institucional.",
+    "Ahora surge una pregunta: ¿cómo convertir una idea compartida en una propuesta de proyecto?",
+    "El punto de partida es la Guía del Programa y el portal Funding and Tenders. En el menú de orientación y documentos, abre los documentos de referencia y selecciona Erasmus+.",
+    "Allí encontrarás modelos para conocer la estructura de la propuesta. Cuando prepares una solicitud, busca la convocatoria correspondiente, revisa sus condiciones y descarga las plantillas vigentes desde su sistema de presentación.",
+    "La solicitud comprende dos partes principales.",
+    "La parte A reúne los datos administrativos de las instituciones participantes y el resumen presupuestario.",
+    "La parte B describe la propuesta técnica: qué queremos lograr, cómo vamos a hacerlo, quiénes participarán y qué recursos necesitamos.",
+    "A esto se añaden los anexos que exige la convocatoria.",
+    "Imaginemos que varias universidades desean mejorar la accesibilidad de sus recursos educativos. Primero identifican las barreras mediante un diagnóstico. A partir de esa necesidad, definen los objetivos, organizan las actividades en paquetes de trabajo, determinan los productos que entregarán y establecen indicadores para medir los avances.",
+    "Al diseñar una propuesta, conviene trabajar desde el inicio con cuatro criterios de evaluación.",
+    "El primero es la pertinencia: ¿respondemos a una necesidad real y a las prioridades de la convocatoria?",
+    "El segundo es la calidad del diseño y la ejecución: ¿es viable nuestro plan de trabajo?",
+    "El tercero es la calidad de la asociación y la cooperación: ¿aportan los socios capacidades complementarias?",
+    "Y el cuarto es la sostenibilidad, el impacto y la difusión: ¿cómo se utilizarán los resultados y qué cambios esperamos generar?",
+    "Otro aspecto importante es la financiación a suma alzada, conocida en inglés como Lump Sum.",
+    "En los proyectos de desarrollo de capacidades en educación superior, es obligatorio presentar una tabla de presupuesto detallado.",
+    "En el portal se identifica en inglés como Detailed Budget Table. En ella, el consorcio estima los costos por beneficiario y paquete de trabajo.",
+    "La subvención se determina conforme a las condiciones de la convocatoria. Los pagos se vinculan a la ejecución aceptada de los paquetes de trabajo, según el acuerdo de subvención.",
+    "En la guía encontrarás un ejemplo práctico y las referencias para consultar las plantillas oficiales. También tienes una ficha actualizable con la información de la convocatoria.",
+    "Recuerda que una buena propuesta nace de una necesidad compartida y se construye con objetivos claros, responsabilidades bien definidas y una visión común de los resultados.",
+    "En el próximo módulo pondremos en práctica lo aprendido."
+   ],
+   "breves": [
+    {
+     "p": "¿De dónde se descargan las plantillas vigentes para presentar?",
+     "o": [
+      {
+       "t": "Del sistema de presentación de la convocatoria.",
+       "f": "Eso es. Los documentos de referencia sirven para conocer la estructura."
+      },
+      {
+       "t": "De un proyecto aprobado el año pasado.",
+       "f": "Puede haber cambiado. Usa siempre las del sistema."
+      },
+      {
+       "t": "De la guía de este curso.",
+       "f": "La guía te orienta. Las plantillas oficiales están en el portal."
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "p": "¿Qué contiene la Parte B?",
+     "o": [
+      {
+       "t": "Los datos administrativos.",
+       "f": "Esos van en la Parte A, junto con el resumen presupuestario."
+      },
+      {
+       "t": "La propuesta técnica.",
+       "f": "Sí: qué se quiere lograr, cómo, con quién y con qué recursos."
+      },
+      {
+       "t": "Los contratos con los socios.",
+       "f": "No forman parte de la Parte B."
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "p": "En la suma alzada, ¿a qué se vinculan los pagos?",
+     "o": [
+      {
+       "t": "A cada factura presentada.",
+       "f": "Ese sería el reembolso de costes reales, que es otro sistema."
+      },
+      {
+       "t": "A la cantidad de socios.",
+       "f": "El número de socios no determina los pagos."
+      },
+      {
+       "t": "A los paquetes de trabajo ejecutados y aceptados.",
+       "f": "Correcto, según el acuerdo de subvención."
+      }
+     ],
+     "ok": 2
+    }
+   ],
+   "sintesis": [
+    "Empieza por la convocatoria. La Guía del programa explica las condiciones y el portal Funding & Tenders reúne los documentos. Los <strong>documentos de referencia</strong> te sirven para estudiar la estructura. Las plantillas definitivas se descargan del sistema de presentación de tu convocatoria.",
+    "La solicitud tiene una <strong>Parte A</strong>, con datos administrativos y resumen presupuestario, una <strong>Parte B</strong>, con la propuesta técnica, y los anexos que se pidan. Las tres deben contar la misma historia: los mismos socios, las mismas tareas y los mismos recursos.",
+    "La propuesta funciona como una cadena. Una <strong>necesidad</strong> demostrada lleva a un <strong>objetivo</strong>, el objetivo a unas <strong>actividades</strong>, y estas a productos e <strong>indicadores</strong> que permiten comprobar el avance. Si un eslabón no responde al anterior, quien evalúa lo nota.",
+    "Cuatro criterios guían la evaluación: pertinencia, calidad del diseño, calidad de la asociación y sostenibilidad e impacto. El presupuesto se estima por paquetes de trabajo y por beneficiario. Con la <strong>suma alzada</strong>, los pagos dependen de que esos paquetes se ejecuten y se acepten."
+   ],
+   "enlaces": [
+    [
+     "Documentos de referencia",
+     "Modelos de formularios y orientaciones. Elige Erasmus+ en el listado.",
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/how-to-participate/reference-documents"
+    ],
+    [
+     "Guía del programa 2027: criterios de CBHE",
+     "Los cuatro criterios de evaluación y las reglas de financiación. En inglés.",
+     "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-higher-education"
+    ],
+    [
+     "Cómo gestionar una subvención a suma alzada (PDF)",
+     "Manual de la Comisión Europea sobre lump sum. En inglés.",
+     "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/common/guidance/how-to-manage-your-lump-sum-grants_en.pdf"
+    ]
+   ],
+   "guia": [
+    "materiales/modulo-4-guia.pdf",
+    "14 páginas, con campos para escribir"
+   ],
+   "plantillas": [
+    [
+     "Ficha de la convocatoria CBHE 2027",
+     "Fechas, importes, duración y criterios de este año, con sus fuentes. Verifica los datos en la página oficial antes de usarlos.",
+     "materiales/modulo-4-ficha-convocatoria-2027.pdf",
+     "materiales/modulo-4-ficha-convocatoria-2027.docx"
+    ]
+   ],
+   "cadena": {
+    "nec": "Muchos estudiantes con discapacidad visual no pueden usar los recursos digitales de la universidad.",
+    "pasos": [
+     {
+      "n": "Objetivo",
+      "o": [
+       [
+        "Mejorar la accesibilidad de los recursos digitales más usados.",
+        "Responde a la necesidad y se puede comprobar.",
+        1
+       ],
+       [
+        "Aumentar la visibilidad internacional de la universidad.",
+        "Puede ser deseable, pero no resuelve la barrera de los estudiantes.",
+        0
+       ],
+       [
+        "Comprar una plataforma nueva.",
+        "Es un medio. Falta decir qué mejora y para quién.",
+        0
+       ]
+      ]
+     },
+     {
+      "n": "Actividad",
+      "o": [
+       [
+        "Organizar un congreso sobre inclusión.",
+        "Difunde el tema, pero ningún recurso cambia por ello.",
+        0
+       ],
+       [
+        "Revisar 25 recursos y formar a sus docentes para mejorarlos.",
+        "Actúa sobre los recursos y sobre quienes los crean.",
+        1
+       ],
+       [
+        "Enviar una encuesta de satisfacción general.",
+        "Da información, pero no mejora los recursos.",
+        0
+       ]
+      ]
+     },
+     {
+      "n": "Producto",
+      "o": [
+       [
+        "Una lista de asistencia.",
+        "Prueba que hubo una reunión, no que exista un resultado útil.",
+        0
+       ],
+       [
+        "Un folleto del proyecto.",
+        "Informa sobre el proyecto. No recoge lo que se hizo con los recursos.",
+        0
+       ],
+       [
+        "Una guía de revisión y 25 recursos corregidos.",
+        "Es verificable y sale directamente de la actividad.",
+        1
+       ]
+      ]
+     },
+     {
+      "n": "Indicador",
+      "o": [
+       [
+        "Al mes 18, 20 de 25 recursos cumplen la lista de accesibilidad.",
+        "Tiene unidad, meta y plazo, y mide el objetivo.",
+        1
+       ],
+       [
+        "Número de reuniones celebradas.",
+        "Cuenta trabajo hecho, no mejoras.",
+        0
+       ],
+       [
+        "Los recursos serán mucho mejores.",
+        "No dice cuánto, cuándo ni cómo se comprobará.",
+        0
+       ]
+      ]
+     },
+     {
+      "n": "Recursos",
+      "o": [
+       [
+        "El mismo importe para cada socio.",
+        "Repartir por igual no justifica qué necesita cada tarea.",
+        0
+       ],
+       [
+        "Horas de revisión, formación y pruebas con estudiantes.",
+        "Cada recurso corresponde a una tarea de la cadena.",
+        1
+       ],
+       [
+        "El máximo que permite la convocatoria.",
+        "El máximo es un límite, no una justificación.",
+        0
+       ]
+      ]
+     }
+    ]
+   },
+   "caso": {
+    "titulo": "¿Qué criterio falla?",
+    "intro": "Lee tres comentarios como los que podría hacer quien evalúa. Son ficticios. ¿Qué criterio habría que reforzar?",
+    "items": [
+     {
+      "p": "«La necesidad se afirma, pero no se aporta ningún dato».",
+      "o": [
+       {
+        "t": "Pertinencia",
+        "f": "Sí: la necesidad debe apoyarse en evidencia y en las prioridades."
+       },
+       {
+        "t": "Diseño",
+        "f": "El plan puede ser bueno. Lo que falta es demostrar la necesidad."
+       },
+       {
+        "t": "Impacto",
+        "f": "El problema está antes: no se demuestra la necesidad."
+       }
+      ],
+      "ok": 0
+     },
+     {
+      "p": "«Cuatro socios harán lo mismo y ninguno sabe de evaluación».",
+      "o": [
+       {
+        "t": "Pertinencia",
+        "f": "La necesidad puede ser real. Lo que falla es quién hace qué."
+       },
+       {
+        "t": "Asociación",
+        "f": "Sí: los aportes deben complementarse y cubrir lo que el plan necesita."
+       },
+       {
+        "t": "Impacto",
+        "f": "El problema está en el reparto de capacidades."
+       }
+      ],
+      "ok": 1
+     },
+     {
+      "p": "«Al terminar la financiación, nadie mantendrá los recursos».",
+      "o": [
+       {
+        "t": "Diseño",
+        "f": "El plan puede ejecutarse. El problema viene después."
+       },
+       {
+        "t": "Asociación",
+        "f": "Los socios pueden colaborar bien y, aun así, faltar un responsable futuro."
+       },
+       {
+        "t": "Sostenibilidad e impacto",
+        "f": "Sí: hay que decir quién mantendrá los resultados y cómo."
+       }
+      ],
+      "ok": 2
+     }
+    ]
+   },
+   "bitacora": [
+    [
+     "objetivo",
+     "¿Qué quieres lograr?",
+     "Un objetivo que responda a la necesidad de la página 1.",
+     2
+    ],
+    [
+     "actividad",
+     "¿Qué harán para lograrlo?",
+     "Dos o tres actividades y quién se encargaría.",
+     3
+    ],
+    [
+     "producto",
+     "¿Qué quedará hecho?",
+     "Una guía, un curso, un procedimiento. Algo que se pueda ver.",
+     2
+    ],
+    [
+     "indicador",
+     "¿Cómo sabrás que funcionó?",
+     "Qué medirás, cuánto esperas y para cuándo.",
+     2
+    ],
+    [
+     "recurso",
+     "¿Qué recursos necesitas?",
+     "Personas, tiempo, viajes o servicios, y para qué tarea.",
+     2
+    ],
+    [
+     "uso",
+     "¿Quién lo mantendrá después?",
+     "Una unidad o un equipo de tu universidad.",
+     2
+    ],
+    [
+     "pendiente",
+     "¿Qué te falta comprobar?",
+     "Un dato, un documento o una condición de la convocatoria.",
+     2
+    ]
+   ],
+   "quiz": [
+    {
+     "p": "¿Cuál es la fuente adecuada para obtener la versión definitiva de la Parte B de una propuesta?",
+     "o": [
+      {
+       "t": "La plantilla que ofrece el sistema electrónico de presentación del tema seleccionado.",
+       "f": "La plantilla específica del sistema incorpora los requisitos de presentación del tema elegido."
+      },
+      {
+       "t": "Un formulario de un proyecto financiado en años anteriores.",
+       "f": "La plantilla específica del sistema incorpora los requisitos de presentación del tema elegido. En la guía: página 3."
+      },
+      {
+       "t": "Una presentación de una sesión informativa.",
+       "f": "La plantilla específica del sistema incorpora los requisitos de presentación del tema elegido. En la guía: página 3."
+      },
+      {
+       "t": "Un modelo genérico de elaboración propia.",
+       "f": "La plantilla específica del sistema incorpora los requisitos de presentación del tema elegido. En la guía: página 3."
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "p": "Un equipo identifica barreras de accesibilidad. ¿Qué evidencia fortalece principalmente la pertinencia de su propuesta?",
+     "o": [
+      {
+       "t": "Una lista de congresos previstos.",
+       "f": "La pertinencia relaciona necesidades comprobables, grupos destinatarios y prioridades aplicables. En la guía: página 5."
+      },
+      {
+       "t": "Un diagnóstico de las barreras y su vínculo con las prioridades de la convocatoria.",
+       "f": "La pertinencia relaciona necesidades comprobables, grupos destinatarios y prioridades aplicables."
+      },
+      {
+       "t": "Un presupuesto de equipos sin justificación.",
+       "f": "La pertinencia relaciona necesidades comprobables, grupos destinatarios y prioridades aplicables. En la guía: página 5."
+      },
+      {
+       "t": "La cantidad de universidades invitadas.",
+       "f": "La pertinencia relaciona necesidades comprobables, grupos destinatarios y prioridades aplicables. En la guía: página 5."
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "p": "¿Qué secuencia expresa mejor la lógica de intervención?",
+     "o": [
+      {
+       "t": "Presupuesto → actividades → búsqueda del problema.",
+       "f": "Cada actividad debe contribuir a un objetivo que responda a una necesidad y produzca resultados observables. En la guía: página 6."
+      },
+      {
+       "t": "Entregables → socios → título.",
+       "f": "Cada actividad debe contribuir a un objetivo que responda a una necesidad y produzca resultados observables. En la guía: página 6."
+      },
+      {
+       "t": "Necesidad → objetivo → actividades → resultados medibles.",
+       "f": "Cada actividad debe contribuir a un objetivo que responda a una necesidad y produzca resultados observables."
+      },
+      {
+       "t": "Difusión → presupuesto → necesidad.",
+       "f": "Cada actividad debe contribuir a un objetivo que responda a una necesidad y produzca resultados observables. En la guía: página 6."
+      }
+     ],
+     "ok": 2
+    },
+    {
+     "p": "¿Cuál de estos enunciados combina un producto y un indicador comprobable?",
+     "o": [
+      {
+       "t": "Mejorar mucho la cooperación.",
+       "f": "Distingue un producto verificable y un indicador con meta, unidad y momento de medición. En la guía: página 7."
+      },
+      {
+       "t": "Realizar un proyecto innovador.",
+       "f": "Distingue un producto verificable y un indicador con meta, unidad y momento de medición. En la guía: página 7."
+      },
+      {
+       "t": "Asegurar la participación activa.",
+       "f": "Distingue un producto verificable y un indicador con meta, unidad y momento de medición. En la guía: página 7."
+      },
+      {
+       "t": "Guía accesible publicada; 20 de 25 recursos revisados cumplen la lista de accesibilidad al cierre del piloto.",
+       "f": "Distingue un producto verificable y un indicador con meta, unidad y momento de medición."
+      }
+     ],
+     "ok": 3
+    },
+    {
+     "p": "¿Qué caracteriza la preparación del presupuesto de CBHE con financiación a suma alzada?",
+     "o": [
+      {
+       "t": "Estimar recursos justificados por actividad, paquete de trabajo y beneficiario, según el formulario.",
+       "f": "El presupuesto estimado respalda la viabilidad de la propuesta y la determinación de la suma alzada."
+      },
+      {
+       "t": "Dividir el importe total en partes iguales entre los socios.",
+       "f": "El presupuesto estimado respalda la viabilidad de la propuesta y la determinación de la suma alzada. En la guía: página 8."
+      },
+      {
+       "t": "Asignar los recursos sin relacionarlos con el plan de trabajo.",
+       "f": "El presupuesto estimado respalda la viabilidad de la propuesta y la determinación de la suma alzada. En la guía: página 8."
+      },
+      {
+       "t": "Asumir que todos los gastos se reembolsan automáticamente según factura.",
+       "f": "El presupuesto estimado respalda la viabilidad de la propuesta y la determinación de la suma alzada. En la guía: página 8."
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "p": "¿Qué decisión refuerza la sostenibilidad de una propuesta?",
+     "o": [
+      {
+       "t": "Publicar un anuncio el último día y cerrar todos los recursos.",
+       "f": "Una estrategia de aprovechamiento, responsables y evidencia permite valorar la continuidad. En la guía: página 5."
+      },
+      {
+       "t": "Definir quién mantendrá los resultados, cómo se usarán y cómo se comprobará su continuidad.",
+       "f": "Una estrategia de aprovechamiento, responsables y evidencia permite valorar la continuidad."
+      },
+      {
+       "t": "Aumentar el tamaño del consorcio aunque las funciones se repitan.",
+       "f": "Una estrategia de aprovechamiento, responsables y evidencia permite valorar la continuidad. En la guía: página 5."
+      },
+      {
+       "t": "Concentrar la estrategia en la cantidad de eventos.",
+       "f": "Una estrategia de aprovechamiento, responsables y evidencia permite valorar la continuidad. En la guía: página 5."
+      }
+     ],
+     "ok": 1
+    }
+   ],
+   "cierre": [
+    "Las plantillas definitivas salen del sistema de presentación de la convocatoria.",
+    "Necesidad, objetivo, actividades, productos e indicadores forman una sola cadena.",
+    "El presupuesto se justifica por tareas, paquetes de trabajo y beneficiarios."
+   ]
+  },
+  "modulo-5": {
+   "objetivo": "Al terminar tendrás el borrador de una nota conceptual y sabrás qué te falta para conversar con tu universidad y con posibles socios.",
+   "video": {
+    "id": "xmjXjWgtaec",
+    "dur": "2:13",
+    "mp4": "videos/modulo-5.mp4"
+   },
+   "guion": [
+    "Llegamos al último módulo de este curso. Ya conoces los fundamentos de los proyectos Erasmus+ de desarrollo de capacidades en la educación superior. Has explorado cómo buscar socios, qué necesita tu universidad para participar y cómo se estructura una propuesta.",
+    "Ahora te invito a convertir esa información en un primer paso concreto. Te propongo tres acciones.",
+    "La primera es recuperar la necesidad que identificaste en el módulo uno. Busca una evidencia que la sustente, piensa en las personas que se beneficiarían y contrasta esa necesidad con la convocatoria que te interesa.",
+    "La segunda es revisar el perfil de tu universidad e identificar posibles socios. Piensa en qué conocimientos y experiencias puede aportar cada institución, qué requisitos debes verificar y con quién conviene conversar.",
+    "La tercera es organizar tu idea en una nota conceptual breve. Describe el cambio esperado, las actividades que podrían hacerlo posible, los resultados que deseas alcanzar y los recursos que necesitarías.",
+    "En los materiales de este módulo encontrarás una plantilla editable que te ayudará a hacerlo.",
+    "Utiliza la guía para revisar la pertinencia de tu idea, la coherencia de su diseño, los aportes de los posibles socios y la continuidad de los resultados. Verifica los requisitos en las fuentes oficiales y completa la autoevaluación a tu ritmo.",
+    "Si utilizas inteligencia artificial como apoyo, comprueba la información y declara su contribución.",
+    "La cooperación internacional se construye a partir de necesidades compartidas, relaciones de confianza y voluntad de aprender. Una conversación con un colega puede ser el comienzo de una alianza.",
+    "Espero que este recorrido te ayude a reconocer esas oportunidades y a dar el siguiente paso desde tu universidad. Gracias por acompañarme."
+   ],
+   "breves": [
+    {
+     "p": "¿Qué propone el video como primera acción?",
+     "o": [
+      {
+       "t": "Recuperar la necesidad del Módulo 1.",
+       "f": "Sí, y buscar una evidencia que la sostenga."
+      },
+      {
+       "t": "Escribir a todas las universidades posibles.",
+       "f": "Los socios vienen después. Primero, la necesidad."
+      },
+      {
+       "t": "Calcular el presupuesto total.",
+       "f": "Los recursos se estiman cuando ya hay actividades."
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "p": "¿Cómo debe ser la nota conceptual?",
+     "o": [
+      {
+       "t": "Larga y definitiva.",
+       "f": "Es breve y preliminar: sirve para conversar."
+      },
+      {
+       "t": "Breve, con el cambio, las actividades, los resultados y los recursos.",
+       "f": "Eso es, en una o dos páginas."
+      },
+      {
+       "t": "Igual que el formulario oficial.",
+       "f": "El formulario oficial está en el portal. La nota es un paso previo."
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "p": "Si usas inteligencia artificial como apoyo, ¿qué debes hacer?",
+     "o": [
+      {
+       "t": "Nada en especial.",
+       "f": "El video pide comprobar la información y declarar la ayuda."
+      },
+      {
+       "t": "Evitar mencionarlo.",
+       "f": "El video pide lo contrario: declararlo."
+      },
+      {
+       "t": "Comprobar la información y declarar su contribución.",
+       "f": "Correcto."
+      }
+     ],
+     "ok": 2
+    }
+   ],
+   "sintesis": [
+    "Una <strong>nota conceptual</strong> cuenta una idea de proyecto en una o dos páginas. Sirve para que tu equipo, tu universidad y posibles socios entiendan lo mismo y decidan si vale la pena seguir. No es una solicitud ni compromete a nadie.",
+    "Ya tienes casi todo: la necesidad y la línea del Módulo 1, los socios del Módulo 2, las comprobaciones del Módulo 3 y la cadena del Módulo 4. Ahora toca <strong>reunirlo y ver si encaja</strong>.",
+    "Escribe con honestidad lo que no sabes. «Por confirmar» es una respuesta válida, y da más confianza que un dato inventado o un socio que todavía no ha aceptado.",
+    "Antes de compartirla, revísala con los cuatro criterios de evaluación. Después elige <strong>un solo paso</strong>: una reunión, una consulta o un mensaje. Las ideas avanzan cuando alguien da ese paso."
+   ],
+   "enlaces": [
+    [
+     "Portal Funding & Tenders",
+     "Convocatorias abiertas y sistema de presentación.",
+     "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/home"
+    ],
+    [
+     "Guía del programa 2027: CBHE",
+     "Requisitos, criterios y condiciones para contrastar tu nota. En inglés.",
+     "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/capacity-building-higher-education"
+    ],
+    [
+     "Prioridades de Global Gateway para CBHE",
+     "Las prioridades de América Latina y del Caribe para 2027.",
+     "https://international-partnerships.ec.europa.eu/erasmus-capacity-building-actions-global-gateway-related-priorities_en"
+    ]
+   ],
+   "guia": [
+    "materiales/modulo-5-guia.pdf",
+    "12 páginas, con campos para escribir"
+   ],
+   "plantillas": [
+    [
+     "Nota conceptual",
+     "La plantilla de una o dos páginas, por si prefieres trabajar fuera del aula.",
+     "materiales/modulo-5-nota-conceptual.pdf",
+     "materiales/modulo-5-nota-conceptual.docx"
+    ]
+   ],
+   "partes": [
+    {
+     "n": "Necesidad y evidencia",
+     "q": "¿Qué ocurre y cómo lo sabemos?",
+     "e": "Una muestra de los recursos digitales de la universidad presenta barreras para estudiantes con discapacidad visual.",
+     "w": "Empezar por la solución: «Queremos una plataforma»."
+    },
+    {
+     "n": "Línea y prioridad",
+     "q": "¿Por qué esta línea y qué prioridad atiende?",
+     "e": "Strand 2, porque busca cambiar la forma en que la institución crea sus recursos. Prioridad digital, por contrastar.",
+     "w": "Elegir la línea por el importe."
+    },
+    {
+     "n": "Socios y aportes",
+     "q": "¿Quién aporta qué?",
+     "e": "Una universidad con experiencia en accesibilidad, otra en evaluación y dos que conocen el contexto. Interés por confirmar.",
+     "w": "Nombrar socios que aún no han aceptado."
+    },
+    {
+     "n": "Objetivo y plan",
+     "q": "¿Qué cambiará y con qué actividades?",
+     "e": "Mejorar los recursos más usados mediante una metodología común y pruebas en cada institución.",
+     "w": "Una lista de eventos sin relación con el objetivo."
+    },
+    {
+     "n": "Resultado e indicador",
+     "q": "¿Cómo se comprobará?",
+     "e": "Al mes 18, al menos 20 de 25 recursos cumplen la lista acordada.",
+     "w": "Metas imposibles de medir."
+    },
+    {
+     "n": "Recursos y continuidad",
+     "q": "¿Qué hace falta y quién lo mantendrá?",
+     "e": "Horas de revisión y formación. La unidad de docencia incorporará la metodología.",
+     "w": "Pedir el máximo sin explicar para qué."
+    }
+   ],
+   "nota": [
+    [
+     "titulo",
+     "Título provisional",
+     1,
+     []
+    ],
+    [
+     "necesidad",
+     "Necesidad y evidencia",
+     4,
+     [
+      "modulo-1.necesidad",
+      "modulo-1.evidencia"
+     ]
+    ],
+    [
+     "linea",
+     "Línea y por qué",
+     3,
+     [
+      "modulo-1.linea",
+      "modulo-1.porque"
+     ]
+    ],
+    [
+     "socios",
+     "Socios y aportes",
+     4,
+     [
+      "modulo-2.paises",
+      "modulo-2.aportes"
+     ]
+    ],
+    [
+     "objetivo",
+     "Objetivo",
+     3,
+     [
+      "modulo-4.objetivo"
+     ]
+    ],
+    [
+     "plan",
+     "Actividades y productos",
+     4,
+     [
+      "modulo-4.actividad",
+      "modulo-4.producto"
+     ]
+    ],
+    [
+     "indicador",
+     "Indicador",
+     2,
+     [
+      "modulo-4.indicador"
+     ]
+    ],
+    [
+     "recursos",
+     "Recursos",
+     3,
+     [
+      "modulo-4.recurso"
+     ]
+    ],
+    [
+     "continuidad",
+     "Continuidad",
+     2,
+     [
+      "modulo-4.uso"
+     ]
+    ],
+    [
+     "pendientes",
+     "Por confirmar",
+     4,
+     [
+      "modulo-1.verificar",
+      "modulo-3.siguiente",
+      "modulo-4.pendiente"
+     ]
+    ],
+    [
+     "paso",
+     "Mi próximo paso",
+     2,
+     []
+    ]
+   ],
+   "rubrica": [
+    {
+     "n": "Pertinencia",
+     "p": "La necesidad tiene evidencia, y la línea y la prioridad están justificadas.",
+     "m": 1
+    },
+    {
+     "n": "Diseño y ejecución",
+     "p": "Objetivo, actividades, productos, indicador y recursos encajan entre sí.",
+     "m": 4
+    },
+    {
+     "n": "Asociación y cooperación",
+     "p": "Los aportes se complementan y se dice qué falta por confirmar.",
+     "m": 2
+    },
+    {
+     "n": "Impacto y sostenibilidad",
+     "p": "Se sabe quién se beneficia, cómo se medirá y quién dará continuidad.",
+     "m": 4
+    }
+   ],
+   "quiz": [
+    {
+     "p": "Un equipo desea cambiar la forma en que varias universidades enseñan y apoyan a sus estudiantes. ¿Qué acción conviene explorar?",
+     "o": [
+      {
+       "t": "Una movilidad individual como objetivo único.",
+       "f": "La cooperación para fortalecer capacidades institucionales es el propósito de CBHE. Repasa el Módulo 1."
+      },
+      {
+       "t": "CBHE, si el cambio institucional responde a sus condiciones.",
+       "f": "La cooperación para fortalecer capacidades institucionales es el propósito de CBHE."
+      },
+      {
+       "t": "Una beca personal para cada integrante.",
+       "f": "La cooperación para fortalecer capacidades institucionales es el propósito de CBHE. Repasa el Módulo 1."
+      },
+      {
+       "t": "Cualquier convocatoria solo porque ofrece fondos.",
+       "f": "La cooperación para fortalecer capacidades institucionales es el propósito de CBHE. Repasa el Módulo 1."
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "p": "Una red plantea una reforma de alcance nacional reconocida por las autoridades competentes. ¿Cuál de las tres líneas conviene explorar?",
+     "o": [
+      {
+       "t": "Strand 1: acceso.",
+       "f": "La línea 3 se orienta a cambios del sistema y requiere la participación de las autoridades competentes según la Guía. Repasa el Módulo 1."
+      },
+      {
+       "t": "Strand 2: transformación.",
+       "f": "La línea 3 se orienta a cambios del sistema y requiere la participación de las autoridades competentes según la Guía. Repasa el Módulo 1."
+      },
+      {
+       "t": "Strand 3: reformas estructurales.",
+       "f": "La línea 3 se orienta a cambios del sistema y requiere la participación de las autoridades competentes según la Guía."
+      },
+      {
+       "t": "Seleccionar una línea únicamente por su importe.",
+       "f": "La línea 3 se orienta a cambios del sistema y requiere la participación de las autoridades competentes según la Guía. Repasa el Módulo 1."
+      }
+     ],
+     "ok": 2
+    },
+    {
+     "p": "Para un proyecto multinacional CBHE en las regiones de América Latina o el Caribe, ¿qué composición inicial corresponde al mínimo ordinario de 2027, sujeta a las excepciones y demás requisitos?",
+     "o": [
+      {
+       "t": "Dos IES de dos países de la UE o asociados y dos IES de cada uno de al menos dos terceros países elegibles no asociados.",
+       "f": "Esta composición satisface el mínimo ordinario indicado; hay que comprobar el equilibrio, la modalidad, las excepciones y las condiciones del tema."
+      },
+      {
+       "t": "Una universidad de cada lado del Atlántico.",
+       "f": "Esta composición satisface el mínimo ordinario indicado; hay que comprobar el equilibrio, la modalidad, las excepciones y las condiciones del tema. Repasa el Módulo 2."
+      },
+      {
+       "t": "Dos universidades de un solo país de la UE y dos de un solo país caribeño.",
+       "f": "Esta composición satisface el mínimo ordinario indicado; hay que comprobar el equilibrio, la modalidad, las excepciones y las condiciones del tema. Repasa el Módulo 2."
+      },
+      {
+       "t": "Cuatro universidades de un país de la UE y dos socios asociados de otros países.",
+       "f": "Esta composición satisface el mínimo ordinario indicado; hay que comprobar el equilibrio, la modalidad, las excepciones y las condiciones del tema. Repasa el Módulo 2."
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "p": "¿Cómo conviene identificar y acercarse a posibles socios?",
+     "o": [
+      {
+       "t": "Enviar una propuesta confidencial a toda una lista de contactos.",
+       "f": "Las fuentes oficiales y las relaciones académicas ayudan a identificar capacidades y construir colaboraciones. Repasa el Módulo 2."
+      },
+      {
+       "t": "Esperar a que la plataforma proponga automáticamente un consorcio.",
+       "f": "Las fuentes oficiales y las relaciones académicas ayudan a identificar capacidades y construir colaboraciones. Repasa el Módulo 2."
+      },
+      {
+       "t": "Elegir solo por el tamaño de la institución.",
+       "f": "Las fuentes oficiales y las relaciones académicas ayudan a identificar capacidades y construir colaboraciones. Repasa el Módulo 2."
+      },
+      {
+       "t": "Explorar Partner Search, proyectos públicos y redes académicas, y presentar un perfil pertinente.",
+       "f": "Las fuentes oficiales y las relaciones académicas ayudan a identificar capacidades y construir colaboraciones."
+      }
+     ],
+     "ok": 3
+    },
+    {
+     "p": "Antes de iniciar una solicitud, el equipo necesita verificar la identidad de su universidad y sus responsables. ¿Qué corresponde hacer?",
+     "o": [
+      {
+       "t": "Crear un nuevo PIC a cada facultad.",
+       "f": "Identificar el registro y las personas autorizadas permite organizar la preparación. Repasa el Módulo 3."
+      },
+      {
+       "t": "Consultar si existe un PIC institucional y confirmar con el LEAR o enlace autorizado la ruta interna.",
+       "f": "Identificar el registro y las personas autorizadas permite organizar la preparación."
+      },
+      {
+       "t": "Usar la cuenta personal de otro investigador.",
+       "f": "Identificar el registro y las personas autorizadas permite organizar la preparación. Repasa el Módulo 3."
+      },
+      {
+       "t": "Comenzar la solicitud y buscar las firmas al final.",
+       "f": "Identificar el registro y las personas autorizadas permite organizar la preparación. Repasa el Módulo 3."
+      }
+     ],
+     "ok": 1
+    },
+    {
+     "p": "¿Dónde se obtiene la versión definitiva de la Parte B y los anexos para una solicitud real?",
+     "o": [
+      {
+       "t": "Del sistema de presentación del tema seleccionado en Funding & Tenders.",
+       "f": "La versión del sistema del tema seleccionado rige la presentación."
+      },
+      {
+       "t": "Del primer proyecto publicado que encuentres.",
+       "f": "La versión del sistema del tema seleccionado rige la presentación. Repasa el Módulo 4."
+      },
+      {
+       "t": "De una plantilla de elaboración propia que no se compare con la oficial.",
+       "f": "La versión del sistema del tema seleccionado rige la presentación. Repasa el Módulo 4."
+      },
+      {
+       "t": "De la nota conceptual de este curso.",
+       "f": "La versión del sistema del tema seleccionado rige la presentación. Repasa el Módulo 4."
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "p": "Una universidad detecta barreras de accesibilidad digital. ¿Qué diseño vincula mejor la necesidad con los resultados?",
+     "o": [
+      {
+       "t": "Comprar equipos y después determinar qué problema resuelven.",
+       "f": "El diagnóstico, la meta, las actividades y la medición forman una secuencia coherente. Repasa el Módulo 4."
+      },
+      {
+       "t": "Organizar eventos sin definir el cambio esperado.",
+       "f": "El diagnóstico, la meta, las actividades y la medición forman una secuencia coherente. Repasa el Módulo 4."
+      },
+      {
+       "t": "Documentar las barreras, definir una meta, pilotar mejoras y medirlas mediante un indicador.",
+       "f": "El diagnóstico, la meta, las actividades y la medición forman una secuencia coherente."
+      },
+      {
+       "t": "Describir la ambición del consorcio sin precisar evidencias.",
+       "f": "El diagnóstico, la meta, las actividades y la medición forman una secuencia coherente. Repasa el Módulo 4."
+      }
+     ],
+     "ok": 2
+    },
+    {
+     "p": "En una nota conceptual, ¿cómo debe elaborarse la estimación preliminar de recursos?",
+     "o": [
+      {
+       "t": "Repartir el total en cantidades iguales entre todos los socios.",
+       "f": "Esta es la base para elaborar posteriormente la tabla oficial por paquetes y beneficiarios. En la guía: página 5."
+      },
+      {
+       "t": "Sumar los gastos históricos de otras iniciativas sin justificar su relación.",
+       "f": "Esta es la base para elaborar posteriormente la tabla oficial por paquetes y beneficiarios. En la guía: página 5."
+      },
+      {
+       "t": "Tomar el máximo de la convocatoria como subvención garantizada.",
+       "f": "Esta es la base para elaborar posteriormente la tabla oficial por paquetes y beneficiarios. En la guía: página 5."
+      },
+      {
+       "t": "Relacionar los recursos estimados con tareas y responsables, y contrastarlos con las reglas vigentes.",
+       "f": "Esta es la base para elaborar posteriormente la tabla oficial por paquetes y beneficiarios."
+      }
+     ],
+     "ok": 3
+    },
+    {
+     "p": "Un equipo desea demostrar que sus resultados seguirán siendo útiles después del financiamiento. ¿Qué opción fortalece este aspecto?",
+     "o": [
+      {
+       "t": "Definir responsables de mantenimiento, condiciones de acceso, uso posterior y evidencias de continuidad.",
+       "f": "Sostenibilidad, impacto y difusión requieren prever el uso de los resultados más allá de la ejecución."
+      },
+      {
+       "t": "Publicar al cierre sin prever quién mantendrá los resultados.",
+       "f": "Sostenibilidad, impacto y difusión requieren prever el uso de los resultados más allá de la ejecución. Repasa el Módulo 4."
+      },
+      {
+       "t": "Aumentar la cantidad de eventos sin objetivos de uso.",
+       "f": "Sostenibilidad, impacto y difusión requieren prever el uso de los resultados más allá de la ejecución. Repasa el Módulo 4."
+      },
+      {
+       "t": "Concentrar los resultados únicamente en el informe final.",
+       "f": "Sostenibilidad, impacto y difusión requieren prever el uso de los resultados más allá de la ejecución. Repasa el Módulo 4."
+      }
+     ],
+     "ok": 0
+    },
+    {
+     "p": "¿Qué hacer antes de circular una nota conceptual elaborada con apoyo de IA?",
+     "o": [
+      {
+       "t": "Incluir documentos internos de proyectos activos para enriquecerla.",
+       "f": "La autoría y la verificación documental siguen siendo responsabilidades humanas; el uso de IA debe ser transparente. En la guía: página 6."
+      },
+      {
+       "t": "Declarar el apoyo de IA, verificar fuentes y cifras, y compartir solo información pública o autorizada.",
+       "f": "La autoría y la verificación documental siguen siendo responsabilidades humanas; el uso de IA debe ser transparente."
+      },
+      {
+       "t": "Utilizar una salida de IA como comprobación oficial de elegibilidad.",
+       "f": "La autoría y la verificación documental siguen siendo responsabilidades humanas; el uso de IA debe ser transparente. En la guía: página 6."
+      },
+      {
+       "t": "Presentarla como una solicitud aprobada por la universidad.",
+       "f": "La autoría y la verificación documental siguen siendo responsabilidades humanas; el uso de IA debe ser transparente. En la guía: página 6."
+      }
+     ],
+     "ok": 1
+    }
+   ],
+   "cierre": [
+    "Una nota conceptual abre una conversación. No es una solicitud.",
+    "Lo que falta por confirmar se escribe, no se esconde.",
+    "Tu siguiente paso debe ser uno, concreto y pronto."
+   ]
   }
- }
+ },
+ "salida": [
+  {
+   "p": "Tu universidad quiere que cambie la forma en que se forma a los docentes en todas las facultades. ¿Qué línea explorarías?",
+   "o": [
+    {
+     "t": "Strand 1, porque incluye formación.",
+     "f": "La formación aparece en varias líneas. Aquí el cambio alcanza a toda la institución. Repasa el Módulo 1."
+    },
+    {
+     "t": "Strand 2, porque transforma la institución.",
+     "f": "Así es: un cambio institucional que debe durar."
+    },
+    {
+     "t": "Strand 3, porque participan docentes de todas las facultades.",
+     "f": "El Strand 3 reforma el sistema nacional con sus autoridades. Repasa el Módulo 1."
+    }
+   ],
+   "ok": 1
+  },
+  {
+   "p": "Tienes socios en España, Portugal y dos universidades dominicanas. ¿Qué falta para el mínimo ordinario de un proyecto multinacional?",
+   "o": [
+    {
+     "t": "Nada, son cuatro instituciones.",
+     "f": "Falta un segundo país de la región, con dos instituciones. Repasa el Módulo 2."
+    },
+    {
+     "t": "Una universidad europea más.",
+     "f": "Ya hay dos países europeos. Repasa el Módulo 2."
+    },
+    {
+     "t": "Otro país de América Latina o el Caribe con dos instituciones.",
+     "f": "Correcto, salvo que se aplique alguna excepción de la Guía."
+    }
+   ],
+   "ok": 2
+  },
+  {
+   "p": "La oficina de proyectos confirma que existe un PIC, todavía sin validar. ¿Se puede preparar la solicitud?",
+   "o": [
+    {
+     "t": "Sí: el PIC ya identifica a la institución y la validación es otro trámite.",
+     "f": "Correcto. La validación llega más adelante, si procede."
+    },
+    {
+     "t": "No, hasta que termine la validación.",
+     "f": "El PIC sirve para la solicitud aunque la validación esté pendiente. Repasa el Módulo 3."
+    },
+    {
+     "t": "Sí, pero con un PIC nuevo.",
+     "f": "Se reutiliza el que existe. Repasa el Módulo 3."
+    }
+   ],
+   "ok": 0
+  },
+  {
+   "p": "Un proyecto promete «una guía publicada». ¿Qué es eso?",
+   "o": [
+    {
+     "t": "Un indicador.",
+     "f": "Un indicador mide un avance: cuánto y para cuándo. Repasa el Módulo 4."
+    },
+    {
+     "t": "Un producto.",
+     "f": "Sí: algo hecho y verificable. Falta un indicador que mida el cambio."
+    },
+    {
+     "t": "El impacto.",
+     "f": "El impacto es el cambio que queda después. Repasa el Módulo 4."
+    }
+   ],
+   "ok": 1
+  },
+  {
+   "p": "Tu nota menciona a una universidad que respondió «suena interesante». ¿Cómo la presentas?",
+   "o": [
+    {
+     "t": "Como socia del proyecto.",
+     "f": "Todavía no hay consentimiento. Repasa el Módulo 5."
+    },
+    {
+     "t": "La quito para no complicarme.",
+     "f": "Puedes conservar el contacto si dices en qué punto está. Repasa el Módulo 5."
+    },
+    {
+     "t": "Como contacto inicial, con su participación por confirmar.",
+     "f": "Correcto: honesto y útil para seguir conversando."
+    }
+   ],
+   "ok": 2
+  }
+ ],
+ "encuesta": [
+  "Las explicaciones fueron claras",
+  "El contenido me sirve en mi trabajo",
+  "Fue fácil moverme por el curso",
+  "Los recursos descargables son útiles",
+  "Pude usarlo sin barreras de acceso"
+ ]
 }
