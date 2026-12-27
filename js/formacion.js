@@ -8,11 +8,6 @@
  const pon=(k,v)=>{try{localStorage.setItem(K+k,JSON.stringify(v));return true}catch(e){return false}};
  const quita=k=>{try{localStorage.removeItem(K+k)}catch(e){}};
 
- // Video propio: el botón grande desaparece al empezar y quedan los controles del reproductor
- $$('.video').forEach(v=>{const b=$('.play',v),m=$('video',v); if(!b||!m)return;
-  m.controls=false; const ya=()=>{m.controls=true;b.hidden=true};
-  b.addEventListener('click',()=>{ya();m.play().catch(()=>{});m.focus()}); m.addEventListener('play',ya)});
-
  // Preguntas con explicación
  $$('.preg').forEach(f=>{
   const q=D.q[f.dataset.q][+f.dataset.i], r=$('.resp',f), otra=$('[type=reset]',f), ir=$('[type=submit]',f);
