@@ -1,0 +1,25 @@
+/* Encabezado común: se carga en todas las páginas, después de los demás estilos del portal. */
+/* Barra de navegación: idéntica en todas las páginas, también en Formación abierta */
+@font-face{font-family:Montserrat;src:url(fuentes/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Open Sans";src:url(fuentes/opensans.woff2) format("woff2");font-weight:300 800;font-display:swap}
+:root{--tb:62px}
+html{scroll-padding-top:calc(var(--tb) + 12px)}
+.topbar .brand-txt b{font:800 18px/1 Montserrat,"Helvetica Neue",Arial,sans-serif}
+.topbar .brand-txt span{font:600 12px/1 "Open Sans","Segoe UI",Arial,sans-serif}
+.topbar .nav a{font:600 14px/20px "Open Sans","Segoe UI",Arial,sans-serif;padding:7px 11px}
+.topbar .nav a.cta,.topbar .nav a.cta.on{background:#17499E;color:#fff}
+.uasd-band{font-family:"Open Sans","Segoe UI",Arial,sans-serif}
+.uasd-band .in *{font-family:inherit}
+.migas{max-width:1120px;margin:0 auto;padding:12px 16px;font:400 14px/1.5 "Open Sans","Segoe UI",Arial,sans-serif;color:var(--muted)}
+.migas ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap}
+.migas li+li::before{content:"›";margin:0 8px}
+.migas a{color:var(--accent);text-underline-offset:3px}
+@media (max-width:860px){:root{--tb:82px}}
+@media (max-width:600px){
+  :root{--tb:118px}
+  .topbar .nav{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:3px 0;overflow:visible}
+  .topbar .nav a{font-size:13px;padding:6px 8px;text-align:center}
+  .topbar .nav a.cta{margin-left:0}
+  .migas{font-size:13px}.migas li+li::before{margin:0 6px}
+}
+@media (max-width:380px){.topbar .nav a{font-size:12px;padding:6px 6px}}

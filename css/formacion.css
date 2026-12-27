@@ -1,9 +1,6 @@
 /* Formación abierta: aula de cursos. Se carga después de estilos.css y sobrio.css. */
-@font-face{font-family:Montserrat;src:url(fuentes/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
-@font-face{font-family:"Open Sans";src:url(fuentes/opensans.woff2) format("woff2");font-weight:300 800;font-display:swap}
 .fa{color-scheme:light;--bg:#fff;--surface:#fff;--sunk:#ECEFF4;--ink:#1C2740;--muted:#4F5A70;--line:#D9DEE7;--accent:#17499E;--accent-ink:#fff;--accent-soft:#E6EDF8;--navy:#12305F;--m:#29235B;--a:#035C99;--v:#4F6F10;--s:#EAF5FB;--g:#D5DDE8;--t:#2B2F4A;--t2:#525A75;--f-display:Montserrat,"Helvetica Neue",Arial,sans-serif;--f-body:"Open Sans","Segoe UI",Arial,sans-serif;background:#fff;color:var(--t);font:17px/1.65 var(--f-body);overflow-x:clip}
 .fa *{min-width:0}
-.fa .topbar{position:static}
 .fa main a,.fa .lat a{color:var(--a)}
 .fa h1,.fa h2,.fa h3{font-family:var(--f-display);color:var(--m);letter-spacing:-.01em;margin:0;text-wrap:balance}
 .fa h1{font-size:clamp(30px,4.4vw,50px);line-height:1.08;font-weight:800}
@@ -65,7 +62,7 @@
 
 /* Aula */
 .aula{max-width:1240px;margin-inline:auto;padding-inline:20px;display:grid;grid-template-columns:248px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
-.lat{position:sticky;top:0;padding-block:28px;max-height:100vh;overflow:auto}
+.lat{position:sticky;top:var(--tb);padding-block:28px;max-height:calc(100vh - var(--tb));overflow:auto}
 .abre{display:none}
 .lat nav{display:grid;gap:14px;font-size:16px;line-height:1.35}
 .lat .vuelve{font-weight:600}
@@ -85,7 +82,7 @@
 .fa .cab h1{color:#fff;font-size:clamp(27px,3.3vw,38px)}
 .cab img{width:100%;height:100%;object-fit:cover;object-position:80% 100%}
 .cab p:first-child{color:#CFE9F7}
-.etapas{position:sticky;top:0;z-index:5;background:#fff;display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--g);scrollbar-width:none}
+.etapas{position:sticky;top:var(--tb);z-index:5;background:#fff;display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--g);scrollbar-width:none}
 .fa .etapas a{flex:none;display:flex;align-items:center;min-height:52px;padding:0 14px;font-weight:600;font-size:16px;color:var(--t2);text-decoration:none;border-bottom:4px solid transparent}
 .fa .etapas a:hover{color:var(--m)}.fa .etapas a[aria-current]{color:var(--m);border-color:var(--c)}
 .etapas a:focus-visible{outline-offset:-4px}
@@ -300,7 +297,8 @@
 }
 @media(max-width:360px){.fa .uasd-band .in{gap:6px}.fa .uasd-band .lg-uasd img{height:26px}.fa .uasd-band .lg-riu img{height:15px}.fa .uasd-band .ue-flag{width:36px;height:24px}}
 @media(prefers-reduced-motion:reduce){.fa *{transition:none!important;animation:none!important}}
-@media print{.uasd-band,.topbar,.lat,.etapas,.pie-q,footer.site{display:none!important}}
+@media(max-width:600px){.etapas{position:static}.etapa{scroll-margin-top:0}}
+@media print{.migas,.uasd-band,.topbar,.lat,.etapas,.pie-q,footer.site{display:none!important}}
 
 /* Banner de resumen: separa el contenido de las actividades */
 .banda{overflow:hidden;border-radius:16px;margin-top:clamp(28px,4vw,44px);background:linear-gradient(#EAF6FC,#BFE3F4 280px);isolation:isolate}
@@ -326,5 +324,5 @@
 }
 #comprende{border-bottom:0;padding-bottom:0}
 .aglo a{font-weight:700}
-#glosario{scroll-margin-top:12px}
+#glosario{scroll-margin-top:0}
 @media(min-width:601px){.est .arr{transform:translate(-50%,calc(-100% + 12px));align-content:end}.est .arr i{order:1}}
