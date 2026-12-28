@@ -4,6 +4,7 @@
   "use strict";
   const L=["es","en","it","fr"], K="riudicc.idioma", A=["aria-label","placeholder","alt","title"], barra=document.getElementById("idiomas");
   if(!barra) return;
+  const sel=barra.querySelector("select"); sel.value="es";
   const NOTA={en:"AI translation, pending review. The other pages and the course are in Spanish.",it:"Traduzione fatta con l'IA, da revisionare. Le altre pagine e il corso sono in spagnolo.",fr:"Traduction réalisée avec l'IA, en attente de révision. Les autres pages et le cours sont en espagnol."};
   const MES={en:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],it:["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"],fr:["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."]};
   const ES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
@@ -28,7 +29,7 @@
   const txt=new WeakMap(), atr=new WeakMap();
   function nodo(n){ const g=txt.get(n), es=g&&g.p===n.data?g.es:n.data, p=en(es,idioma); txt.set(n,{es,p}); if(n.data!==p) n.data=p; }
   function atrs(e){ const g=atr.get(e)||{}; A.forEach(a=>{ const v=e.getAttribute(a); if(v==null) return; const h=g[a], es=h&&h.p===v?h.es:v, p=en(es,idioma); g[a]={es,p}; if(p!==v) e.setAttribute(a,p); }); atr.set(e,g); }
-  const fuera=e=>!e||e.closest("script,style,#idiomas button,#idiomaNota,textarea");
+  const fuera=e=>!e||e.closest("script,style,#idiomas select,#idiomaNota,textarea");
   function rama(r){
     if(r.nodeType===3){ if(!fuera(r.parentElement)) nodo(r); return; }
     if(r.nodeType!==1||fuera(r)) return;
@@ -41,7 +42,7 @@
     document.documentElement.lang=idioma;
     rama(document.body);
     document.querySelectorAll(".tm-frase,.tm-mas p,.conv-t,.conv-m,.dest h3,.dest p,#organismos a").forEach(e=>{ if(idioma==="es"||(txt.get(e.firstChild)||{}).es!==(e.firstChild||{}).data) e.removeAttribute("lang"); else e.lang="es"; });
-    barra.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.idioma===idioma)));
+    sel.value=idioma;
     const N=document.getElementById("idiomaNota"); N.hidden=idioma==="es"; N.textContent=NOTA[idioma]||"";
     if(!mira){ mira=true; mo.observe(document.body,{childList:true,characterData:true,subtree:true,attributes:true,attributeFilter:A}); }
     document.dispatchEvent(new Event("idioma"));
@@ -53,7 +54,7 @@
     if(window.TEXTOS) return ya();
     const s=document.createElement("script"); s.src="data/idiomas.js"; s.onload=ya; document.body.append(s);
   }
-  barra.addEventListener("click",e=>{ const b=e.target.closest("[data-idioma]"); if(b) elige(b.dataset.idioma,true); });
+  sel.addEventListener("change",()=>elige(sel.value,true));
   const q=new URLSearchParams(location.search).get("lang");
   document.addEventListener("DOMContentLoaded",()=>elige(q||guard()||"es"));
 })();
