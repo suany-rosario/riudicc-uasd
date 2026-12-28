@@ -17,12 +17,13 @@ def partes(pre):
     pie=re.sub(r'\s*<p>Actualizado: <span id="actualizado"></span></p>','',pie)
     # El menú sale de index.html, para que sea el mismo en todas las páginas
     menu=re.search(r'<header class="topbar">.*?</header>',PORTAL,re.S)[0].replace('href="#','href="index.html#')
+    menu=re.sub(r'<div class="idioma" id="idiomas">.*?</div>','',menu,flags=re.S)  # solo la portada está traducida
+    pie=pie.replace('\n  <p id="idiomaNota" hidden></p>','')
     menu=rutas(menu).replace(f'<a href="{pre}formacion/index.html">',f'<a href="{pre}formacion/index.html" class="on">')
     return franja,menu,pie
 
 FA=('Formación abierta','../index.html'); CU=('Curso Erasmus+','index.html')
-TEMA=re.search(r'<button type="button" class="tema".*?</button>',PORTAL,re.S)[0]
-def migas(*x): return '<div class="bajo"><nav class="migas" aria-label="Ruta de navegación"><ol>'+''.join(f'<li><a href="{h}">{E(t)}</a></li>' if h else f'<li aria-current="page">{E(t)}</li>' for t,h in x)+'</ol></nav>'+TEMA+'</div>'
+def migas(*x): return '<div class="bajo"><nav class="migas" aria-label="Ruta de navegación"><ol>'+''.join(f'<li><a href="{h}">{E(t)}</a></li>' if h else f'<li aria-current="page">{E(t)}</li>' for t,h in x)+'</ol></nav></div>'
 
 def pagina(titulo,desc,cuerpo,pre,js=True,datos=None,ruta_m=()):
     f,m,p=partes(pre)

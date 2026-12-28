@@ -3,11 +3,13 @@
 @font-face{font-family:Montserrat;src:url(fuentes/montserrat.woff2) format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"Open Sans";src:url(fuentes/opensans.woff2) format("woff2");font-weight:300 800;font-display:swap}
 :root{--tb:62px}
-.topbar .nav{flex:1 1 100%;margin-left:-11px}
-.topbar .nav a.cta{margin-left:auto}
+.topbar .in{position:relative;flex-wrap:nowrap}
+.topbar .nav{flex:0 1 auto;margin-left:-11px}
+.ajustes{flex:none;display:flex;align-items:center;margin-left:auto}
 html{scroll-padding-top:calc(var(--tb) + 12px)}
 .topbar .nav a{font:600 14px/20px "Open Sans","Segoe UI",Arial,sans-serif;padding:7px 11px}
-.topbar .nav a.cta,.topbar .nav a.cta.on{background:#17499E;color:#fff}
+.topbar .nav a.on{background:none;color:var(--accent);box-shadow:inset 0 -3px 0 var(--accent);border-radius:0}
+.topbar .nav a.cta,.topbar .nav a.cta.on{border-radius:999px;box-shadow:none;background:#17499E;color:#fff}
 .uasd-band{font-family:"Open Sans","Segoe UI",Arial,sans-serif}
 .uasd-band .in *{font-family:inherit}
 .bajo{max-width:1120px;margin:0 auto;padding:4px 16px;display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
@@ -15,28 +17,35 @@ html{scroll-padding-top:calc(var(--tb) + 12px)}
 .migas ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap}
 .migas li+li::before{content:"›";margin:0 8px}
 .migas a{color:var(--accent);text-underline-offset:3px}
-@media (max-width:860px){:root{--tb:62px}}
-@media (max-width:600px){
+/* Logos de la franja, un poco más pequeños. El emblema de la UE no debe quedar por debajo de los demás */
+.uasd-band .lg-uasd img{height:44px}.uasd-band .lg-riu img{height:28px}.uasd-band .ue-flag{width:66px;height:44px}.uasd-band .lg-ue{font-size:12px}
+@media (max-width:600px){.uasd-band .lg-uasd img{height:32px}.uasd-band .lg-riu img{height:18px}.uasd-band .ue-flag{width:48px;height:32px}.uasd-band .lg-ue,.uasd-band .lg-ue span{font-size:10px}.migas{font-size:13px}.migas li+li::before{margin:0 6px}}
+/* Teléfono y tableta: tres secciones arriba; abajo, las otras tres con el idioma y el modo claro/oscuro */
+@media (max-width:860px){
   :root{--tb:90px}
-  .topbar .nav{margin-left:0;display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:3px 0;overflow:visible}
-  .topbar .nav a{font-size:13px;padding:6px 8px;text-align:center}
-  .topbar .nav a.cta{margin-inline:0}
-  .migas{font-size:12.5px}.migas li+li::before{margin:0 4px}.bajo{gap:0}
+  .topbar .nav{flex:1 1 100%;margin-left:-8px;display:flex;flex-wrap:wrap;gap:3px 2px;overflow:visible}
+  .topbar .nav::before{content:"";flex-basis:100%;order:2}
+  .topbar .nav a{order:1;font-size:13px;padding:6px 8px;text-align:center}
+  .topbar .nav a:nth-child(n+4){order:3}
+  .topbar .nav a.cta{margin:0}
+  .ajustes{position:absolute;right:10px;bottom:6px}
 }
 @media (max-width:380px){.topbar .nav a{font-size:12px;padding:6px 6px}}
 
 /* Botón claro/oscuro, en todas las páginas */
-.tema{flex:none;display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:none;color:var(--ink);cursor:pointer;margin-right:-10px}
+.tema{flex:none;display:grid;place-items:center;width:40px;height:40px;padding:0;border:0;border-radius:50%;background:none;color:var(--ink);cursor:pointer}
+@media (min-width:861px){.tema{margin-right:-10px}}
 .tema[hidden]{display:none}.tema:hover{background:var(--sunk)}.tema:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 .tema .sol,.tema.osc .luna{display:none}.tema.osc .sol{display:block}
 /* Idioma de la página principal, junto al botón claro/oscuro */
-.idioma{flex:none;display:flex;align-items:center;margin-left:auto;position:relative;color:var(--ink);font:600 15px/1 "Open Sans","Segoe UI",Arial,sans-serif}
+.idioma{flex:none;display:flex;align-items:center;position:relative;color:var(--ink);font:600 15px/1 "Open Sans","Segoe UI",Arial,sans-serif}
 .idioma svg{position:absolute;left:10px;pointer-events:none}
 .idioma::after{content:"";position:absolute;right:13px;width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:translateY(-2px) rotate(45deg);pointer-events:none}
 .idioma select{appearance:none;-webkit-appearance:none;font:inherit;color:inherit;background:none;border:0;border-radius:20px;height:40px;padding:0 30px 0 38px;cursor:pointer}
 .idioma select:hover{background:var(--sunk)}.idioma select:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
 .idioma option{color:var(--ink);background:var(--surface)}
-#idiomaNota{margin:0;padding:10px 0;font:400 13px/1.5 "Open Sans","Segoe UI",Arial,sans-serif;color:var(--muted)}
+#idiomaNota{max-width:1120px;margin:6px auto 0;padding-inline:16px;font-size:13px}
+@media (max-width:860px){.tema{width:32px;height:36px}.idioma{font-size:13px}.idioma svg{left:4px;width:17px}.idioma::after{right:7px;width:6px;height:6px}.idioma select{height:36px;padding:0 18px 0 25px}}
 /* Pantallas muy estrechas */
 @media (max-width:360px){.uasd-band .in{gap:6px}.uasd-band .lg-uasd img{height:26px}.uasd-band .lg-riu img{height:15px}.uasd-band .ue-flag{width:36px;height:24px}.uasd-band .lg-ue{font-size:10px}.topbar .nav a{font-size:11px;padding:6px 3px}}
 @media (max-width:600px){html:not([lang=es]) .hero h1{font-size:min(32px,8.1vw)}}

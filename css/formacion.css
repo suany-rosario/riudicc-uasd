@@ -302,7 +302,6 @@
  .cielo2 text{font-size:0}.cielo2 [data-id] circle{r:20px}
  .guia{padding:14px;gap:14px}.guia img{width:84px}
 }
-@media(max-width:360px){.fa .uasd-band .in{gap:6px}.fa .uasd-band .lg-uasd img{height:26px}.fa .uasd-band .lg-riu img{height:15px}.fa .uasd-band .ue-flag{width:36px;height:24px}}
 @media(prefers-reduced-motion:reduce){.fa *{transition:none!important;animation:none!important}}
 @media(max-width:600px){.etapas{position:static}.etapa{scroll-margin-top:0}}
 @media print{.bajo,.uasd-band,.topbar,.lat,.etapas,.pie-q,footer.site{display:none!important}}
