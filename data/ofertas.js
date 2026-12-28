@@ -4,7 +4,7 @@
      una persona del equipo revisa y aprueba el cambio (ver agente/INSTRUCCIONES.md).
    - Formato: lo que va entre "window.OFERTAS=" y el ";" final es JSON válido.
    - Las convocatorias vencidas se ocultan solas; se pueden borrar de vez en cuando.
-   Última revisión: 2026-12-21. */
+   Última revisión: 2026-12-28. */
 window.OFERTAS=[
  {
   "id": "erasmus-mundus-maestrias-2027",
@@ -1424,6 +1424,86 @@ window.OFERTAS=[
   "cubre": "Estipendio mensual, matrícula, plaza universitaria, un año de curso de turco, alojamiento, seguro médico y pasaje de ida al inicio y de vuelta al final",
   "descripcion": "Convocatoria pendiente de actualización: según el calendario oficial, la postulación en línea abre cada año del 10 de enero al 20 de febrero; las fechas exactas de 2027 aún no se han publicado. Está abierta a estudiantes internacionales; la página no publica una lista de países. Los requisitos académicos y de idioma se confirman en la convocatoria oficial.",
   "enlace": "https://www.turkiyeburslari.gov.tr/tamzamanlibursprogram",
+  "contacto": "",
+  "apoyos_inclusion": false
+ },
+ {
+  "id": "erasmusmundus-fipdes-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "titulo": "FIPDes – Máster Erasmus Mundus en Innovación Alimentaria y Diseño de Productos (ingreso 2027)",
+  "entidad": "Consorcio FIPDes, coordinado por AgroParisTech (Francia), con la Universidad de Nápoles Federico II, la Universidad de Lund, TU Dublin y KNUST (Ghana)",
+  "tipo": "Beca",
+  "pais": "Francia, Italia, Suecia e Irlanda",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Ciencia e innovación alimentaria, diseño de productos alimentarios",
+  "fecha_limite": "2027-01-25",
+  "plazas": "",
+  "cubre": "Becas Erasmus Mundus según las condiciones del programa",
+  "descripcion": "Máster conjunto de dos años en innovación y diseño de productos alimentarios. El plazo de solicitud para el ingreso de 2027 cierra el 25 de enero de 2027; la página oficial no indica la hora. Las becas Erasmus Mundus están abiertas a estudiantes de cualquier país, incluida República Dominicana. Requisitos, becas y formulario en el sitio del programa.",
+  "enlace": "https://fipdes.eu/?Application-procedure-159=",
+  "contacto": "",
+  "apoyos_inclusion": false
+ },
+ {
+  "id": "erasmusmundus-smaccs-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "titulo": "SMACCs – Máster Erasmus Mundus en Ciudades y Sociedades Inteligentes (cohorte 2027-2029)",
+  "entidad": "Consorcio SMACCs: Universidad de Mons (Bélgica), International Hellenic University (Grecia), Universidad del País Vasco UPV/EHU (España) y Universidad de Vaasa (Finlandia)",
+  "tipo": "Beca",
+  "pais": "Bélgica, Grecia, España y Finlandia",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Ciudades inteligentes, energía, movilidad y sociedad digital",
+  "fecha_limite": "2027-02-01",
+  "plazas": "",
+  "cubre": "Becas Erasmus Mundus según las condiciones del programa",
+  "descripcion": "Quienes quieran optar a beca deben enviar la solicitud antes del 1 de febrero de 2027; las entrevistas son en abril de 2027. Plazos posteriores para candidaturas autofinanciadas: 30 de abril de 2027 (con visado) y 8 de junio de 2027 (sin visado). La página oficial no indica la hora de cierre. Las becas Erasmus Mundus están abiertas a estudiantes de cualquier país, incluida República Dominicana.",
+  "enlace": "https://www.smaccs.eu/admissions/deadlines/",
+  "contacto": "",
+  "apoyos_inclusion": false
+ },
+ {
+  "id": "erasmusmundus-biopham-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "titulo": "BioPham – Máster Erasmus Mundus en Biofísica y Farmacia (cohorte 6, 2027-2029)",
+  "entidad": "Consorcio BioPham, coordinado por la Universidad de Lille (Francia), con la Universidad de Silesia en Katowice, la Universitat Politècnica de Catalunya y la Universidad de Pisa",
+  "tipo": "Beca",
+  "pais": "Francia, Polonia, España e Italia",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Biofísica, ciencias farmacéuticas, química y materiales",
+  "fecha_limite": "2027-02-01",
+  "plazas": "",
+  "cubre": "Becas Erasmus Mundus según las condiciones del programa",
+  "descripcion": "Convocatoria única para candidaturas con y sin beca. Solicitud en línea del 1 de noviembre de 2026 al 1 de febrero de 2027, 23:59 hora de Bruselas (6:59 p. m. en RD). Entrevistas en marzo de 2027 y decisión a comienzos de abril; el programa empieza el 1 de septiembre de 2027. Las becas Erasmus Mundus están abiertas a estudiantes de cualquier país, incluida República Dominicana; los requisitos están en la sección «Who can apply» del sitio oficial.",
+  "enlace": "https://www.master-biopham.eu/how-to-apply/application-procedure/2/selection-procedure-1-1-1-1",
+  "contacto": "",
+  "apoyos_inclusion": false
+ },
+ {
+  "id": "erasmusmundus-maia-2027",
+  "estado": "Aprobada",
+  "tipo_registro": "convocatoria",
+  "origen": "agente",
+  "titulo": "MAIA – Máster Erasmus Mundus en Imagen Médica y Aplicaciones (ingreso septiembre de 2027)",
+  "entidad": "Consorcio MAIA, coordinado por la Universitat de Girona (España)",
+  "tipo": "Beca",
+  "pais": "España y otros países europeos del consorcio",
+  "nivel": "Postgrado",
+  "modalidad": "Presencial",
+  "area": "Imagen médica, inteligencia artificial, ingeniería biomédica",
+  "fecha_limite": "2027-02-19",
+  "plazas": "",
+  "cubre": "Beca Erasmus Mundus: exención total de matrícula, 1,400 € al mes hasta 24 meses y seguro. También hay 3 becas del consorcio que reducen la matrícula total a 500 €",
+  "descripcion": "Unas 17 becas Erasmus Mundus por cohorte, abiertas a candidaturas de todo el mundo (ninguna nacionalidad puede recibir más del 10 %). Las solicitudes con beca cierran el 19 de febrero de 2027 y los resultados se comunican el 12 de abril. Sin beca, quienes no son de la UE pueden postular del 1 de marzo al 30 de abril (matrícula total de 13,000 €). Se piden carta de motivación, CV, título y notas, certificado de inglés y dos referencias.",
+  "enlace": "https://maiamaster.org/admission/",
   "contacto": "",
   "apoyos_inclusion": false
  }
