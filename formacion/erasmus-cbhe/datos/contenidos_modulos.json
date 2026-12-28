@@ -3382,7 +3382,7 @@
    "arch": "acerca.html",
    "mi": "Información académica",
    "titulo": "Información académica del curso",
-   "ent": "Modalidad, fuentes documentales, actualización, resultados de aprendizaje y condiciones de uso.",
+   "ent": "Curso abierto de RIUDICC-UASD para docentes, investigadores y personal de gestión de universidades de América Latina y el Caribe que se inician en CBHE.",
    "act": "Actualización y vigencia",
    "act_p": [
     "Los contenidos se revisan cada año, tras la publicación de la Guía del programa Erasmus+. Esta edición toma como referencia la <strong>convocatoria 2027</strong>."
@@ -3405,60 +3405,6 @@
    "res": "Resultados de aprendizaje por módulo",
    "res_i": "Al terminar podrás:",
    "mod": "Módulos",
-   "f": {
-    "a": [
-     [
-      "Público destinatario",
-      "Docentes, investigadores y personal de gestión de universidades de América Latina y el Caribe"
-     ],
-     [
-      "Requisitos",
-      "No se requiere experiencia previa"
-     ],
-     [
-      "Modalidad",
-      "En línea y autoguiada: cinco módulos con video, guía en PDF, actividades y autoevaluación"
-     ],
-     [
-      "Dedicación estimada",
-      "3 horas"
-     ],
-     [
-      "Idioma",
-      "Español"
-     ],
-     [
-      "Acceso",
-      "Gratuito, sin registro"
-     ],
-     [
-      "Evaluación",
-      "Formativa, mediante autoevaluaciones"
-     ],
-     [
-      "Certificación",
-      "No otorga certificado ni créditos"
-     ]
-    ],
-    "b": [
-     [
-      "Licencia",
-      "<a href=\"https://creativecommons.org/licenses/by/4.0/deed.es\" target=\"_blank\" rel=\"license noopener\">CC BY 4.0</a>. No incluye los logos, el emblema de la Unión Europea, los documentos enlazados ni el uso de la imagen y la voz de la autora para crear contenido nuevo"
-     ],
-     [
-      "Cita recomendada",
-      "Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+ CBHE</cite> (versión 1.1) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/"
-     ],
-     [
-      "Versión",
-      "1.1 (piloto), edición 2027, diciembre de 2026"
-     ],
-     [
-      "Contacto",
-      "<a href=\"mailto:srosario64@uasd.edu.do\">srosario64@uasd.edu.do</a>"
-     ]
-    ]
-   },
    "ir": "Acceder al curso",
    "nota": "",
    "res_l": [
@@ -3485,10 +3431,6 @@
      "Guía del programa Erasmus+ y documentación oficial de la Agencia Ejecutiva Europea de Educación y Cultura (EACEA). Los casos prácticos son ficticios y tienen fines didácticos."
     ]
    ],
-   "g": [
-    "Modalidad y acceso",
-    "Condiciones de uso y reutilización"
-   ],
    "autora": {
     "h": "Autoría y responsabilidad académica",
     "p": "<strong>Suany Rosario</strong>, docente investigadora de la Universidad Autónoma de Santo Domingo, es responsable de la dirección académica, la gestión, el desarrollo y la coordinación editorial del curso.",
@@ -3501,11 +3443,6 @@
     "z": "El curso se fundamenta en su experiencia en cooperación internacional y en su participación en <a href=\"https://riudicc.github.io/\" target=\"_blank\" rel=\"noopener\">RIUDICC</a>, proyecto Erasmus+ n.º 101178033, cofinanciado por la Unión Europea."
    },
    "coh": {
-    "h": [
-     "Módulo y resultado de aprendizaje",
-     "Actividad",
-     "Evidencia de aprendizaje"
-    ],
     "f": [
      [
       "Comparación de líneas y resolución de un caso",
@@ -3528,13 +3465,120 @@
       "Nota conceptual y rúbrica"
      ]
     ]
-   }
+   },
+   "meta": {
+    "t": "Información académica | Cómo participar en proyectos Erasmus+ CBHE",
+    "d": "Curso abierto y gratuito en español sobre proyectos Erasmus+ CBHE: modalidad, resultados de aprendizaje, fuentes, licencia y autoría. Proyecto RIUDICC (101178033), UASD."
+   },
+   "ceja": "Recurso educativo abierto · Proyecto Erasmus+ 101178033",
+   "imp": "Imprimir o guardar en PDF",
+   "dat": [
+    [
+     "Idioma",
+     "Español"
+    ],
+    [
+     "Modalidad",
+     "En línea y autoguiada"
+    ],
+    [
+     "Dedicación",
+     "3 horas, cinco módulos"
+    ],
+    [
+     "Acceso",
+     "Gratuito, sin registro"
+    ],
+    [
+     "Requisitos",
+     "Ninguno"
+    ],
+    [
+     "Evaluación",
+     "Formativa"
+    ],
+    [
+     "Certificación",
+     "Sin certificado ni créditos"
+    ],
+    [
+     "Licencia",
+     "CC BY 4.0"
+    ]
+   ],
+   "dis": "Diseño del aprendizaje",
+   "dis_p": "Los cinco módulos siguen la misma secuencia. Un caso ficticio, la Universidad Horizonte del Caribe, recorre todo el curso.",
+   "paso": "Paso",
+   "pas": [
+    [
+     "Mira",
+     "Video breve con transcripción."
+    ],
+    [
+     "Comprende",
+     "Explicación, guía en PDF y fuentes oficiales."
+    ],
+    [
+     "Explora",
+     "Preguntas breves e infografía interactiva."
+    ],
+    [
+     "Aplica",
+     "Caso práctico y bitácora."
+    ],
+    [
+     "Comprueba",
+     "Autoevaluación con explicaciones."
+    ]
+   ],
+   "th": [
+    "Módulo y resultado de aprendizaje",
+    "Duración",
+    "Actividad",
+    "Evidencia de aprendizaje"
+   ],
+   "rec": "Recursos del curso",
+   "rc": [
+    [
+     "Herramientas interactivas",
+     [
+      "Mapa de los países que pueden participar en 2027.",
+      "Simulador de consorcio.",
+      "Cadena de coherencia y criterios de evaluación.",
+      "Calculadora orientativa de la subvención.",
+      "Glosario de 16 términos."
+     ]
+    ],
+    [
+     "Materiales descargables",
+     [
+      "Cinco guías de autoaprendizaje en PDF.",
+      "Cuatro plantillas en PDF y Word: perfil institucional (PIF), lista de verificación, ficha de la convocatoria y nota conceptual.",
+      "Nota conceptual de ejemplo, con comentarios.",
+      "Bitácora que se puede guardar en PDF."
+     ]
+    ]
+   ],
+   "fa": "Fuentes y actualización",
+   "lic_p": "Los textos, guías, plantillas y actividades originales se publican con licencia <a href=\"https://creativecommons.org/licenses/by/4.0/deed.es\" target=\"_blank\" rel=\"license noopener\">Creative Commons Atribución 4.0 (CC BY 4.0)</a>. Se pueden reutilizar, traducir y adaptar citando a la autora. La licencia no incluye los logos, el emblema de la Unión Europea, los documentos enlazados ni el uso de la imagen y la voz de la autora para crear contenido nuevo.",
+   "priv": [
+    "Privacidad",
+    "El curso no pide registro. La bitácora se guarda solo en el navegador, si la persona lo elige. La encuesta final es voluntaria."
+   ],
+   "ver": [
+    "Versión y contacto",
+    "1.1 (piloto), edición 2027, diciembre de 2026."
+   ],
+   "cit": "Cita recomendada",
+   "cop": "Copiar la cita",
+   "copd": "Cita copiada",
+   "lic": "Condiciones de uso y reutilización"
   },
   "en": {
    "arch": "about.html",
    "mi": "Academic information",
    "titulo": "How to take part in Erasmus+ CBHE projects",
-   "ent": "Free, open and self-paced course in Spanish on Erasmus+ Capacity Building in Higher Education (CBHE). Academic information.",
+   "ent": "Open course by RIUDICC-UASD, taught in Spanish, for teaching, research and administrative staff at universities in Latin America and the Caribbean who are new to Capacity Building in Higher Education (CBHE).",
    "act": "Updates and validity",
    "act_p": [
     "The content is reviewed every year, after the publication of the Erasmus+ Programme Guide. This edition refers to the <strong>2027 call</strong>."
@@ -3571,60 +3615,6 @@
     "Structuring a CBHE proposal",
     "Writing your first concept note"
    ],
-   "f": {
-    "a": [
-     [
-      "Target audience",
-      "Teaching, research and administrative staff at universities in Latin America and the Caribbean"
-     ],
-     [
-      "Prerequisites",
-      "No previous experience required"
-     ],
-     [
-      "Format",
-      "Online and self-paced: five modules with video, PDF guide, activities and self-assessment"
-     ],
-     [
-      "Estimated workload",
-      "3 hours"
-     ],
-     [
-      "Language",
-      "Spanish"
-     ],
-     [
-      "Access",
-      "Free, no registration"
-     ],
-     [
-      "Assessment",
-      "Formative, through self-assessment"
-     ],
-     [
-      "Certification",
-      "No certificate or credits are awarded"
-     ]
-    ],
-    "b": [
-     [
-      "Licence",
-      "<a href=\"https://creativecommons.org/licenses/by/4.0/deed.en\" target=\"_blank\" rel=\"license noopener\">CC BY 4.0</a>. It does not cover logos, the European Union emblem, linked documents or the use of the author’s image and voice to create new content"
-     ],
-     [
-      "Recommended citation",
-      "Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+ CBHE</cite> (versión 1.1) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/"
-     ],
-     [
-      "Version",
-      "1.1 (pilot), 2027 edition, December 2026"
-     ],
-     [
-      "Contact",
-      "<a href=\"mailto:srosario64@uasd.edu.do\">srosario64@uasd.edu.do</a>"
-     ]
-    ]
-   },
    "ir": "Access the course (in Spanish)",
    "nota": "Translated from Spanish with AI assistance.",
    "bl": [
@@ -3636,10 +3626,6 @@
      "Documentary sources",
      "Erasmus+ Programme Guide and official documentation from the European Education and Culture Executive Agency (EACEA). The case studies are fictional and serve educational purposes."
     ]
-   ],
-   "g": [
-    "Format and access",
-    "Terms of use and reuse"
    ],
    "autora": {
     "h": "Authorship and academic responsibility",
@@ -3653,11 +3639,6 @@
     "z": "The course is grounded in her experience in international cooperation and her participation in <a href=\"https://riudicc.github.io/\" target=\"_blank\" rel=\"noopener\">RIUDICC</a>, Erasmus+ project No. 101178033, co-funded by the European Union."
    },
    "coh": {
-    "h": [
-     "Module and learning outcome",
-     "Activity",
-     "Evidence of learning"
-    ],
     "f": [
      [
       "Comparison of strands and case study",
@@ -3680,13 +3661,120 @@
       "Concept note and rubric"
      ]
     ]
-   }
+   },
+   "meta": {
+    "t": "How to take part in Erasmus+ CBHE projects: course overview | RIUDICC-UASD",
+    "d": "Overview in English of the free, open online course in Spanish on Erasmus+ CBHE, developed within the RIUDICC project (101178033) at UASD."
+   },
+   "ceja": "Open educational resource · Erasmus+ project 101178033",
+   "imp": "Print or save as PDF",
+   "dat": [
+    [
+     "Language",
+     "Spanish"
+    ],
+    [
+     "Format",
+     "Online and self-paced"
+    ],
+    [
+     "Workload",
+     "3 hours, five modules"
+    ],
+    [
+     "Access",
+     "Free, no registration"
+    ],
+    [
+     "Prerequisites",
+     "None"
+    ],
+    [
+     "Assessment",
+     "Formative"
+    ],
+    [
+     "Certification",
+     "No certificate or credits"
+    ],
+    [
+     "Licence",
+     "CC BY 4.0"
+    ]
+   ],
+   "dis": "Learning design",
+   "dis_p": "The five modules follow the same sequence. A fictional case, Universidad Horizonte del Caribe, runs through the whole course.",
+   "paso": "Step",
+   "pas": [
+    [
+     "Watch",
+     "Short video with transcript."
+    ],
+    [
+     "Understand",
+     "Explanation, PDF guide and official sources."
+    ],
+    [
+     "Explore",
+     "Short questions and interactive infographic."
+    ],
+    [
+     "Apply",
+     "Case study and workbook."
+    ],
+    [
+     "Check",
+     "Self-assessment with explanations."
+    ]
+   ],
+   "th": [
+    "Module and learning outcome",
+    "Duration",
+    "Activity",
+    "Evidence of learning"
+   ],
+   "rec": "Course resources",
+   "rc": [
+    [
+     "Interactive tools",
+     [
+      "Map of the countries that can take part in 2027.",
+      "Consortium simulator.",
+      "Coherence chain and award criteria.",
+      "Indicative grant calculator.",
+      "Glossary of 16 terms."
+     ]
+    ],
+    [
+     "Downloadable materials (in Spanish)",
+     [
+      "Five self-study guides in PDF.",
+      "Four templates in PDF and Word: institutional profile (PIF, Spanish and English), checklist, call sheet and concept note.",
+      "Sample concept note with comments.",
+      "Workbook that can be saved as PDF."
+     ]
+    ]
+   ],
+   "fa": "Sources and updates",
+   "lic_p": "The original texts, guides, templates and activities are published under a <a href=\"https://creativecommons.org/licenses/by/4.0/deed.en\" target=\"_blank\" rel=\"license noopener\">Creative Commons Attribution 4.0 (CC BY 4.0)</a> licence. They may be reused, translated and adapted with credit to the author. The licence does not cover logos, the European Union emblem, linked documents or the use of the author’s image and voice to create new content.",
+   "priv": [
+    "Privacy",
+    "The course requires no registration. The workbook is stored only in the browser, if the learner chooses to. The final survey is voluntary."
+   ],
+   "ver": [
+    "Version and contact",
+    "1.1 (pilot), 2027 edition, December 2026."
+   ],
+   "cit": "Recommended citation",
+   "cop": "Copy citation",
+   "copd": "Citation copied",
+   "lic": "Terms of use and reuse"
   },
   "it": {
    "arch": "informazioni.html",
    "mi": "Informazioni accademiche",
    "titulo": "Come partecipare ai progetti Erasmus+ CBHE",
-   "ent": "Corso in spagnolo, aperto, gratuito e in autoapprendimento, sull’azione Erasmus+ Capacity Building in Higher Education (CBHE). Informazioni accademiche.",
+   "ent": "Corso aperto di RIUDICC-UASD, in spagnolo, per docenti, ricercatori e personale amministrativo delle università dell’America Latina e dei Caraibi che si avvicinano per la prima volta a Capacity Building in Higher Education (CBHE).",
    "act": "Aggiornamento e validità",
    "act_p": [
     "I contenuti vengono rivisti ogni anno, dopo la pubblicazione della Guida del programma Erasmus+. Questa edizione fa riferimento al <strong>bando 2027</strong>."
@@ -3723,60 +3811,6 @@
     "Strutturare una proposta CBHE",
     "Scrivere la tua prima nota concettuale"
    ],
-   "f": {
-    "a": [
-     [
-      "Destinatari",
-      "Docenti, ricercatori e personale amministrativo delle università dell’America Latina e dei Caraibi"
-     ],
-     [
-      "Requisiti",
-      "Non è richiesta esperienza precedente"
-     ],
-     [
-      "Modalità",
-      "Online e in autoapprendimento: cinque moduli con video, guida in PDF, attività e autovalutazione"
-     ],
-     [
-      "Impegno stimato",
-      "3 ore"
-     ],
-     [
-      "Lingua",
-      "Spagnolo"
-     ],
-     [
-      "Accesso",
-      "Gratuito, senza registrazione"
-     ],
-     [
-      "Valutazione",
-      "Formativa, mediante autovalutazione"
-     ],
-     [
-      "Certificazione",
-      "Non rilascia certificati né crediti"
-     ]
-    ],
-    "b": [
-     [
-      "Licenza",
-      "<a href=\"https://creativecommons.org/licenses/by/4.0/deed.it\" target=\"_blank\" rel=\"license noopener\">CC BY 4.0</a>. Non comprende i loghi, l’emblema dell’Unione europea, i documenti collegati né l’uso dell’immagine e della voce dell’autrice per creare nuovi contenuti"
-     ],
-     [
-      "Citazione consigliata",
-      "Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+ CBHE</cite> (versión 1.1) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/"
-     ],
-     [
-      "Versione",
-      "1.1 (pilota), edizione 2027, dicembre 2026"
-     ],
-     [
-      "Contatti",
-      "<a href=\"mailto:srosario64@uasd.edu.do\">srosario64@uasd.edu.do</a>"
-     ]
-    ]
-   },
    "ir": "Accedere al corso (in spagnolo)",
    "nota": "Tradotto dallo spagnolo con l’aiuto dell’IA.",
    "bl": [
@@ -3788,10 +3822,6 @@
      "Fonti documentali",
      "Guida del programma Erasmus+ e documentazione ufficiale dell’Agenzia esecutiva europea per l’istruzione e la cultura (EACEA). I casi di studio sono fittizi e hanno finalità didattiche."
     ]
-   ],
-   "g": [
-    "Modalità e accesso",
-    "Condizioni d’uso e riutilizzo"
    ],
    "autora": {
     "h": "Autrice e responsabilità accademica",
@@ -3805,11 +3835,6 @@
     "z": "Il corso si fonda sulla sua esperienza nella cooperazione internazionale e sulla sua partecipazione a <a href=\"https://riudicc.github.io/\" target=\"_blank\" rel=\"noopener\">RIUDICC</a>, progetto Erasmus+ n. 101178033, cofinanziato dall’Unione europea."
    },
    "coh": {
-    "h": [
-     "Modulo e risultato di apprendimento",
-     "Attività",
-     "Evidenza di apprendimento"
-    ],
     "f": [
      [
       "Confronto degli Strand e risoluzione di un caso",
@@ -3832,7 +3857,114 @@
       "Nota concettuale e rubrica"
      ]
     ]
-   }
+   },
+   "meta": {
+    "t": "Come partecipare ai progetti Erasmus+ CBHE: scheda del corso | RIUDICC-UASD",
+    "d": "Scheda in italiano del corso online in spagnolo, aperto e gratuito, su Erasmus+ CBHE, sviluppato nel progetto RIUDICC (101178033) presso la UASD."
+   },
+   "ceja": "Risorsa educativa aperta · Progetto Erasmus+ 101178033",
+   "imp": "Stampare o salvare in PDF",
+   "dat": [
+    [
+     "Lingua",
+     "Spagnolo"
+    ],
+    [
+     "Modalità",
+     "Online e in autoapprendimento"
+    ],
+    [
+     "Impegno",
+     "3 ore, cinque moduli"
+    ],
+    [
+     "Accesso",
+     "Gratuito, senza registrazione"
+    ],
+    [
+     "Requisiti",
+     "Nessuno"
+    ],
+    [
+     "Valutazione",
+     "Formativa"
+    ],
+    [
+     "Certificazione",
+     "Senza certificato né crediti"
+    ],
+    [
+     "Licenza",
+     "CC BY 4.0"
+    ]
+   ],
+   "dis": "Progettazione dell’apprendimento",
+   "dis_p": "I cinque moduli seguono la stessa sequenza. Un caso fittizio, la Universidad Horizonte del Caribe, accompagna tutto il corso.",
+   "paso": "Passo",
+   "pas": [
+    [
+     "Guarda",
+     "Video breve con trascrizione."
+    ],
+    [
+     "Comprendi",
+     "Spiegazione, guida in PDF e fonti ufficiali."
+    ],
+    [
+     "Esplora",
+     "Domande brevi e infografica interattiva."
+    ],
+    [
+     "Applica",
+     "Caso di studio e diario di lavoro."
+    ],
+    [
+     "Verifica",
+     "Autovalutazione con spiegazioni."
+    ]
+   ],
+   "th": [
+    "Modulo e risultato di apprendimento",
+    "Durata",
+    "Attività",
+    "Evidenza di apprendimento"
+   ],
+   "rec": "Risorse del corso",
+   "rc": [
+    [
+     "Strumenti interattivi",
+     [
+      "Mappa dei Paesi che possono partecipare nel 2027.",
+      "Simulatore di consorzio.",
+      "Catena di coerenza e criteri di valutazione.",
+      "Calcolatore indicativo della sovvenzione.",
+      "Glossario di 16 termini."
+     ]
+    ],
+    [
+     "Materiali scaricabili (in spagnolo)",
+     [
+      "Cinque guide di autoapprendimento in PDF.",
+      "Quattro modelli in PDF e Word: profilo istituzionale (PIF, spagnolo e inglese), lista di controllo, scheda del bando e nota concettuale.",
+      "Nota concettuale di esempio, con commenti.",
+      "Diario di lavoro che si può salvare in PDF."
+     ]
+    ]
+   ],
+   "fa": "Fonti e aggiornamento",
+   "lic_p": "I testi, le guide, i modelli e le attività originali sono pubblicati con licenza <a href=\"https://creativecommons.org/licenses/by/4.0/deed.it\" target=\"_blank\" rel=\"license noopener\">Creative Commons Attribuzione 4.0 (CC BY 4.0)</a>. Si possono riutilizzare, tradurre e adattare citando l’autrice. La licenza non comprende i loghi, l’emblema dell’Unione europea, i documenti collegati né l’uso dell’immagine e della voce dell’autrice per creare nuovi contenuti.",
+   "priv": [
+    "Privacy",
+    "Il corso non richiede registrazione. Il diario di lavoro si salva solo nel browser, se la persona lo sceglie. Il questionario finale è facoltativo."
+   ],
+   "ver": [
+    "Versione e contatti",
+    "1.1 (pilota), edizione 2027, dicembre 2026."
+   ],
+   "cit": "Citazione consigliata",
+   "cop": "Copiare la citazione",
+   "copd": "Citazione copiata",
+   "lic": "Condizioni d’uso e riutilizzo"
   }
  }
 }
