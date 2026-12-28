@@ -8,6 +8,9 @@
  const pon=(k,v)=>{try{localStorage.setItem(K+k,JSON.stringify(v));return true}catch(e){return false}};
  const quita=k=>{try{localStorage.removeItem(K+k)}catch(e){}};
  const copia=async(t,dice)=>{try{await navigator.clipboard.writeText(t);dice('Copiado. Pégalo en un documento o en un correo para ti.')}catch(e){dice('No se pudo copiar. Selecciona el texto y cópialo a mano.')}};
+ // Imprime solo el texto indicado; el navegador permite guardarlo en PDF
+ const imprime=t=>{const d=nuevo('div','imp'),[h,s,...r]=t.split('\n');d.append(nuevo('h1','',h),nuevo('p','',s),nuevo('pre','',r.join('\n').trim()));document.body.append(d);document.body.classList.add('imprime');
+  const fin=()=>{d.remove();document.body.classList.remove('imprime');removeEventListener('afterprint',fin)};addEventListener('afterprint',fin);print()};
  const baja=(t,n,dice)=>{const a=nuevo('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/plain;charset=utf-8'}));a.download=n;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);dice('Descarga iniciada.')};
  const CURSO='Cómo participar en proyectos Erasmus+ (RIUDICC-UASD)';
 
@@ -91,6 +94,7 @@
   if(nec)nec.addEventListener('change',()=>{pi.textContent=/^\s*(comprar|crear|hacer|organizar|desarrollar|implementar|realizar|construir|dise[ñn]ar|una plataforma|un taller|talleres|equipos)\b/i.test(nec.value)?'Esto suena más a una solución. ¿Qué problema resolvería? Escribe primero lo que ocurre hoy.':''});
   $$('[data-a]',bi).forEach(b=>b.addEventListener('click',()=>{const a=b.dataset.a;
    if(a==='copiar')copia(texto(),dice);
+   if(a==='imprimir')imprime(texto());
    if(a==='bajar')baja(texto(),'bitacora-'+m+'.txt',dice);
    if(a==='traer'){const t=lee('bitacora');let n=0;cs.forEach(c=>{if(c.value.trim())return;const x=(c.dataset.de||'').split(' ').filter(Boolean).map(r=>{const[p,k]=r.split('.');return((t[p]||{})[k]||'').trim()}).filter(Boolean).join('\n');if(x){c.value=x;n++}});
      const f=t['modulo-3'], pe=$('[data-b=pendientes]',bi), no={pic:'PIC de la universidad',lear:'LEAR o unidad que gestiona el registro',firmas:'ruta interna de firmas',consentimiento:'consentimiento escrito de los socios',finanzas:'consulta con finanzas'};
@@ -110,7 +114,7 @@
  // Cierre
  todo(w,D){const es=$('.est',w), dice=t=>{es.textContent=t};
   const texto=()=>{const t=lee('bitacora'), p=D.bit.filter(x=>t[x.m]);return p.length?'Bitácora\n'+CURSO+'\n\n'+p.map(x=>x.t+'\n\n'+x.c.map(([k,q])=>q+'\n'+((t[x.m][k]||'').trim()||'(sin responder)')).join('\n\n')).join('\n\n----------\n\n')+'\n':''};
-  $$('[data-a]',w).forEach(b=>b.addEventListener('click',()=>{const x=texto();if(!x){dice('No hay páginas guardadas en este navegador. Se guardan solo si marcaste «Guardar en este navegador».');return}b.dataset.a==='copiar'?copia(x,dice):baja(x,'bitacora-erasmus-cbhe.txt',dice)}))},
+  $$('[data-a]',w).forEach(b=>b.addEventListener('click',()=>{const x=texto();if(!x){dice('No hay páginas guardadas en este navegador. Se guardan solo si marcaste «Guardar en este navegador».');return}b.dataset.a==='copiar'?copia(x,dice):b.dataset.a==='imprimir'?imprime(x):baja(x,'bitacora-erasmus-cbhe.txt',dice)}))},
  // Encuesta en Tally: su script ajusta la altura; si no carga, el formulario se abre igual
  encuesta(f){const ya=()=>{if(!f.src)f.src=f.dataset.tallySrc}, t=document.createElement('script');
   t.src='https://tally.so/widgets/embed.js';t.onload=()=>window.Tally?window.Tally.loadEmbeds():ya();t.onerror=ya;document.body.append(t)}
