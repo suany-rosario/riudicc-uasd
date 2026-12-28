@@ -19,11 +19,11 @@
 .saltar{position:absolute;left:12px;top:-80px;z-index:50;background:var(--w);color:var(--a);padding:12px 18px;font-weight:700}
 .saltar:focus{top:8px}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.lim{max-width:1152px;margin-inline:auto;padding-inline:20px}
+.lim{max-width:1120px;margin-inline:auto;padding-inline:16px}
 .sec{padding-block:clamp(44px,6vw,76px);display:grid;gap:20px}
 .nota{font-size:15px;color:var(--t2)}
 .ent{font-size:19px;line-height:1.55}
-.ent2{max-width:66ch}
+.ent2{max-width:none}
 .b1,.b2,.b3{font:700 16px/1.25 var(--f-body);min-height:46px;padding:11px 20px;border-radius:8px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;border:2px solid var(--a)}
 .fa main .b1{border-color:var(--ab);background:var(--ab);color:#fff}.fa main .b1:hover{background:#024873;border-color:#024873}
 .fa main .b2{background:var(--w);color:var(--a)}.fa main .b2:hover{background:var(--s)}
@@ -61,14 +61,14 @@
 .glo div{break-inside:avoid;padding:12px 0;border-bottom:1px solid var(--g)}
 .glo dt{font:700 17px/1.3 var(--f-display);color:var(--m)}.glo dd{margin:3px 0 0;font-size:16px;line-height:1.55}
 .cred{border-top:1px solid var(--g);padding-block:32px 48px;display:grid;gap:10px;font-size:15px;color:var(--t2)}
-.fa .cred h2{font-size:19px}.cred p{max-width:78ch}
+.fa .cred h2{font-size:19px}
 .curso{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);background:var(--p);border-radius:14px;overflow:hidden;text-decoration:none}
 .curso img{width:100%;height:100%;object-fit:cover}
 .fa main .curso>span{padding:clamp(20px,3vw,40px);display:grid;gap:12px;align-content:center;color:#fff}
 .curso strong{font:800 clamp(22px,2.4vw,30px)/1.15 var(--f-display)}.curso em{font-style:normal;font-weight:700;text-decoration:underline;text-underline-offset:4px}
 
 /* Aula */
-.aula{max-width:1240px;margin-inline:auto;padding-inline:20px;display:grid;grid-template-columns:248px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.aula{max-width:1120px;margin-inline:auto;padding-inline:16px;display:grid;grid-template-columns:248px minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
 .lat{position:sticky;top:var(--tb);padding-block:28px;max-height:calc(100vh - var(--tb));overflow:auto}
 .abre{display:none}
 .lat nav{display:grid;gap:14px;font-size:16px;line-height:1.35}
@@ -95,12 +95,12 @@
 .etapas a:focus-visible{outline-offset:-4px}
 .etapa{padding-block:clamp(36px,5vw,56px);display:grid;gap:18px;scroll-margin-top:44px;border-bottom:1px solid var(--g)}
 .etapa>h3{margin-top:14px}
-.prosa{display:grid;gap:16px;max-width:68ch}
+.prosa{display:grid;gap:16px;max-width:none}
 .mas{border:1px solid var(--g);border-radius:10px}
 .mas summary{cursor:pointer;padding:12px 18px;font-weight:700;color:var(--a);min-height:48px}
 .mas[open] summary{border-bottom:1px solid var(--g)}
 .mas .pregs{padding:18px;background:var(--w);border-radius:0 0 10px 10px}.franja .mas{background:var(--w)}
-.mas>p{padding:0 18px;margin-top:14px!important;max-width:70ch}.mas>p:last-child{padding-bottom:18px}
+.mas>p{padding:0 18px;margin-top:14px!important}.mas>p:last-child{padding-bottom:18px}
 .guia{display:flex;gap:22px;align-items:center;background:var(--s);border-radius:14px;padding:18px 22px;text-decoration:none;margin-top:8px}
 .guia img{width:112px;height:auto;border-radius:4px;box-shadow:0 3px 12px rgba(41,35,91,.25);flex:none}
 .guia>span{display:grid;gap:5px;color:var(--t)}.guia strong{font:700 19px/1.25 var(--f-display);color:var(--m)}
@@ -336,7 +336,7 @@
 .rap li span{display:flex;flex-wrap:wrap;gap:2px 16px}.rap li a{padding-block:4px}
 .pleg>summary{list-style:none;pointer-events:none}.pleg>summary::-webkit-details-marker{display:none}
 .pleg[open]>*+*{margin-top:20px}
-.cred h2+p,.cred details{margin:0}.cred p+h2{margin-top:14px}.cred .mas{max-width:78ch}
+.cred h2+p,.cred details{margin:0}.cred p+h2{margin-top:14px}
 .banda{scroll-margin-top:52px}
 @media(max-width:600px){
 .rap ol{grid-template-columns:minmax(0,1fr)}
@@ -366,7 +366,7 @@
 @media print{body.imprime>*:not(.imp){display:none!important}body.imprime{background:#fff!important}.imp{display:block;color:#111;font:12pt/1.5 var(--f-body)}.fa .imp h1{font-size:20pt;color:#29235B;margin:0 0 4pt}.imp pre{white-space:pre-wrap;font:inherit;margin:14pt 0 0}}
 
 /* Sobre el curso */
-.acerca{display:grid;gap:18px;max-width:860px}.acerca section{display:grid;gap:12px;padding-top:14px}.acerca p,.acerca li{max-width:72ch}
+.acerca{display:grid;gap:18px;max-width:860px}.acerca section{display:grid;gap:12px;padding-top:14px}
 .acerca section ul,.acerca section ol{margin:0;padding-left:22px;display:grid;gap:6px}
 .idi{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 20px}.idi a{display:inline-block;padding:10px 0}.idi [aria-current]{font-weight:700;text-decoration:none;color:var(--m)}
 .dosl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px 32px}.dosl>div{display:grid;gap:8px;align-content:start}
@@ -378,3 +378,7 @@
 .coh{width:100%;border-collapse:collapse;font-size:16px;line-height:1.5}.coh th,.coh td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-top:1px solid var(--g);font-weight:400}.coh thead th{font-weight:700;color:var(--m);border-top:0}.coh tbody th{width:46%}.coh b{display:block;color:var(--m)}
 @media(max-width:600px){.coh thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.coh tr,.coh tbody th,.coh td{display:block;width:auto}.coh tr{border-top:1px solid var(--g);padding:10px 0}.coh tbody th,.coh td{border:0;padding:4px 0}.coh td::before{content:attr(data-t)": ";font-weight:700;color:var(--m)}}
 .fa .coh th{text-transform:none;letter-spacing:0;font-size:16px;line-height:1.5;color:var(--t);background:none}.fa .coh thead th{color:var(--m);font-weight:700}
+/* Márgenes: textos hasta el borde y pie alineado con el contenido */
+@media(min-width:900px){.cred{display:block;columns:2;column-gap:48px}.cred>*{break-inside:avoid;margin:0 0 10px!important}.cred>h2{break-after:avoid;margin-top:14px!important}.cred>h2:first-child{margin-top:0!important}}
+.fa footer.site{padding-inline:0}.fa footer.site .logos{width:calc(100% - 32px);max-width:1088px}
+.fa footer.site .foot-links,.fa footer.site .autoria{width:calc(100% - 32px);max-width:1088px;padding-inline:0}

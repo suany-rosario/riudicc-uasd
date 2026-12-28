@@ -91,7 +91,8 @@
   bi.addEventListener('input',e=>{if(e.target!==ch&&ch.checked)guarda()});
   ch.addEventListener('change',()=>{if(ch.checked)dice(guarda()?'Guardado en este navegador.':'Este navegador no permite guardar. Copia tu página para conservarla.');else{olvida();dice('Ya no se guarda. Lo escrito sigue aquí hasta que cierres la página.')}});
   const nec=$('#b1-necesidad',bi), pi=nec&&$('#b1-necesidad-p',bi);
-  if(nec)nec.addEventListener('change',()=>{pi.textContent=/^\s*(comprar|crear|hacer|organizar|desarrollar|implementar|realizar|construir|dise[ñn]ar|una plataforma|un taller|talleres|equipos)\b/i.test(nec.value)?'Esto suena más a una solución. ¿Qué problema resolvería? Escribe primero lo que ocurre hoy.':''});
+  // La pista no cambia en pleno clic, para que la casilla no se mueva
+  if(nec){const mal=()=>/^\s*(comprar|crear|hacer|organizar|desarrollar|implementar|realizar|construir|dise[ñn]ar|una plataforma|un taller|talleres|equipos)\b/i.test(nec.value);nec.addEventListener('input',()=>{if(!mal())pi.textContent=''});nec.addEventListener('change',()=>setTimeout(()=>{pi.textContent=mal()?'Esto suena más a una solución. ¿Qué problema resolvería? Escribe primero lo que ocurre hoy.':''},300))}
   $$('[data-a]',bi).forEach(b=>b.addEventListener('click',()=>{const a=b.dataset.a;
    if(a==='copiar')copia(texto(),dice);
    if(a==='imprimir')imprime(texto());

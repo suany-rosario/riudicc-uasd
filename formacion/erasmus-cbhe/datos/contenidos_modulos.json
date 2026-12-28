@@ -3380,64 +3380,64 @@
  "acerca": {
   "es": {
    "arch": "acerca.html",
-   "mi": "Detrás del curso",
-   "titulo": "Detrás del curso",
-   "ent": "Curso piloto. Quién lo hizo, de dónde salen los datos y cuándo se renuevan.",
-   "act": "Una edición por convocatoria",
+   "mi": "Información académica",
+   "titulo": "Información académica del curso",
+   "ent": "Autoría, diseño académico, fuentes documentales y criterios de actualización de esta edición.",
+   "act": "Actualización y vigencia",
    "act_p": [
-    "El curso se revisa cada año, cuando la Comisión Europea publica la Guía del programa, normalmente en noviembre. Esta es la <strong>edición 2027</strong>."
+    "Los contenidos se revisan cada año, tras la publicación de la Guía del programa Erasmus+. Esta edición toma como referencia la <strong>convocatoria 2027</strong>."
    ],
-   "cambia": "Lo que se actualiza cada año",
+   "cambia": "Contenidos sujetos a actualización",
    "cambia_l": [
     "Fechas y calendario.",
     "Presupuesto y número de proyectos por región.",
-    "Países que pueden participar.",
+    "Países admisibles.",
     "Prioridades, criterios y condiciones."
    ],
-   "dura": "Lo que sigue sirviendo",
+   "dura": "Principios de aplicación permanente",
    "dura_l": [
-    "Partir de una necesidad y no de una convocatoria.",
-    "Buscar socios que se complementen.",
-    "Preparar los registros y las firmas de tu universidad.",
-    "Unir necesidad, objetivo, actividades y resultados."
+    "Partir de una necesidad institucional.",
+    "Buscar socios con capacidades complementarias.",
+    "Preparar los registros y las firmas de la institución.",
+    "Relacionar necesidad, objetivo, actividades y resultados."
    ],
-   "act_f": "La convocatoria 2027 es la última del programa actual, que va de 2021 a 2027. En la siguiente pueden cambiar las líneas, los importes y los requisitos.",
-   "res": "Resultados de aprendizaje",
+   "act_f": "La convocatoria 2027 es la última del programa 2021-2027. Las líneas, los importes y los requisitos pueden cambiar en el siguiente programa.",
+   "res": "Resultados de aprendizaje por módulo",
    "res_i": "Al terminar podrás:",
    "mod": "Módulos",
    "f": {
     "a": [
      [
-      "Para quién",
+      "Público destinatario",
       "Docentes, investigadores y personal de gestión de universidades de América Latina y el Caribe"
      ],
      [
       "Requisitos",
-      "Ninguno. No hace falta experiencia previa"
+      "No se requiere experiencia previa"
      ],
      [
-      "Formato",
-      "Cinco módulos con video, guía en PDF, actividades y autoevaluación, a tu ritmo"
+      "Modalidad",
+      "En línea y autoguiada: cinco módulos con video, guía en PDF, actividades y autoevaluación"
      ],
      [
-      "Duración",
-      "Unas 3 horas"
+      "Dedicación estimada",
+      "3 horas"
      ],
      [
       "Idioma",
       "Español"
      ],
      [
-      "Precio",
-      "Gratis, sin registro"
-     ],
-     [
-      "Certificado",
-      "No otorga certificado ni créditos"
+      "Acceso",
+      "Gratuito, sin registro"
      ],
      [
       "Evaluación",
-      "Autoevaluación, sin nota"
+      "Formativa, mediante autoevaluaciones"
+     ],
+     [
+      "Certificación",
+      "No otorga certificado ni créditos"
      ]
     ],
     "b": [
@@ -3446,12 +3446,12 @@
       "<a href=\"https://creativecommons.org/licenses/by/4.0/deed.es\" target=\"_blank\" rel=\"license noopener\">CC BY 4.0</a>. No incluye los logos, el emblema de la Unión Europea, los documentos enlazados ni el uso de la imagen y la voz de la autora para crear contenido nuevo"
      ],
      [
-      "Cómo citar",
+      "Cita recomendada",
       "Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+ CBHE</cite> (versión 1.1) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/"
      ],
      [
       "Versión",
-      "1.1, edición 2027, diciembre de 2026"
+      "1.1 (piloto), edición 2027, diciembre de 2026"
      ],
      [
       "Contacto",
@@ -3459,14 +3459,14 @@
      ]
     ]
    },
-   "ir": "Ir al curso",
+   "ir": "Acceder al curso",
    "nota": "",
    "res_l": [
-    "Elegir la línea de CBHE que responde a una necesidad de tu universidad y justificarla.",
-    "Valorar posibles socios y preparar un primer contacto.",
-    "Comprobar los registros y las firmas que necesita tu institución.",
-    "Reconocer las partes de una propuesta y comprobar que encajan.",
-    "Redactar una nota conceptual y revisarla con una rúbrica."
+    "Seleccionar y justificar una línea CBHE según una necesidad institucional.",
+    "Identificar socios potenciales y preparar un perfil institucional.",
+    "Identificar los requisitos institucionales de participación.",
+    "Relacionar necesidades, objetivos, actividades y resultados.",
+    "Elaborar y revisar una nota conceptual preliminar."
    ],
    "mod_l": [
     "Comprender CBHE e identificar oportunidades",
@@ -3477,92 +3477,92 @@
    ],
    "bl": [
     [
-     "Con qué apoyo",
-     "La autora contó con recursos de inteligencia artificial generativa. En los videos aparece su avatar digital."
+     "Recursos de producción",
+     "La autora contó con el apoyo de herramientas de inteligencia artificial generativa para producir contenidos y recursos audiovisuales. Los videos incorporan su avatar digital."
     ],
     [
-     "De dónde salen los datos",
-     "Guía del programa Erasmus+ y documentos de la agencia europea EACEA. Los casos son inventados."
+     "Fuentes documentales",
+     "Guía del programa Erasmus+ y documentación oficial de la Agencia Ejecutiva Europea de Educación y Cultura (EACEA). Los casos prácticos son ficticios y tienen fines didácticos."
     ]
    ],
    "g": [
-    "Para seguir el curso",
-    "Para reutilizarlo"
+    "Modalidad y acceso",
+    "Condiciones de uso y reutilización"
    ],
    "autora": {
-    "h": "Quién lo hizo",
-    "p": "<strong>Suany Rosario</strong>, docente investigadora de la Universidad Autónoma de Santo Domingo, dirigió, gestionó y desarrolló el curso.",
+    "h": "Autoría y responsabilidad académica",
+    "p": "<strong>Suany Rosario</strong>, docente investigadora de la Universidad Autónoma de Santo Domingo, es responsable de la dirección académica, la gestión, el desarrollo y la coordinación editorial del curso.",
     "li": [
-     "Recopiló y seleccionó los datos y las fuentes.",
-     "Definió los temas, el enfoque y el orden de los módulos.",
-     "Hizo la coordinación editorial, el diseño académico y la curaduría.",
-     "Revisó y aprobó cada versión."
+     "Recopilación, selección y revisión de datos y fuentes documentales.",
+     "Definición de los contenidos y de la secuencia de aprendizaje.",
+     "Diseño académico y curaduría de los recursos educativos.",
+     "Revisión y aprobación de las versiones del curso."
     ],
-    "z": "Parte de su experiencia en cooperación internacional y de <a href=\"https://riudicc.github.io/\" target=\"_blank\" rel=\"noopener\">RIUDICC</a>, proyecto Erasmus+ 101178033, cofinanciado por la Unión Europea."
+    "z": "El curso se fundamenta en su experiencia en cooperación internacional y en su participación en <a href=\"https://riudicc.github.io/\" target=\"_blank\" rel=\"noopener\">RIUDICC</a>, proyecto Erasmus+ n.º 101178033, cofinanciado por la Unión Europea."
    },
    "coh": {
     "h": [
-     "Módulo y resultado",
-     "Qué haces",
-     "Cómo lo compruebas"
+     "Módulo y resultado de aprendizaje",
+     "Actividad",
+     "Evidencia de aprendizaje"
     ],
     "f": [
      [
-      "Compara las tres líneas y resuelve el caso",
-      "Página 1 de la bitácora y autoevaluación"
+      "Comparación de líneas y resolución de un caso",
+      "Bitácora y autoevaluación"
      ],
      [
-      "Arma un consorcio y completa tu perfil institucional",
-      "Perfil (PIF) y autoevaluación"
+      "Diseño preliminar de un consorcio",
+      "Perfil institucional y autoevaluación"
      ],
      [
-      "Recorre los registros y los papeles",
+      "Revisión de registros y responsabilidades",
       "Lista de verificación y autoevaluación"
      ],
      [
-      "Une la cadena, de la necesidad a los resultados",
-      "Matriz y autoevaluación"
+      "Construcción de la cadena de la propuesta",
+      "Matriz de coherencia y autoevaluación"
      ],
      [
-      "Escribe tu nota y compárala con el ejemplo",
-      "Rúbrica de cuatro criterios y autoevaluación"
+      "Redacción y autorrevisión de la nota",
+      "Nota conceptual y rúbrica"
      ]
     ]
    }
   },
   "en": {
    "arch": "about.html",
-   "mi": "About the course",
+   "mi": "Academic information",
    "titulo": "How to take part in Erasmus+ CBHE projects",
-   "ent": "A free, open pilot course in Spanish on Erasmus+ Capacity Building in Higher Education (CBHE).",
-   "act": "One edition per call",
+   "ent": "Free, open and self-paced course in Spanish on Erasmus+ Capacity Building in Higher Education (CBHE). Academic information.",
+   "act": "Updates and validity",
    "act_p": [
-    "The course is reviewed every year, when the European Commission publishes the Programme Guide, usually in November. This is the <strong>2027 edition</strong>."
+    "The content is reviewed every year, after the publication of the Erasmus+ Programme Guide. This edition refers to the <strong>2027 call</strong>."
    ],
-   "cambia": "What is updated each year",
+   "cambia": "Content subject to update",
    "cambia_l": [
     "Dates and calendar.",
     "Budget and number of projects per region.",
     "Eligible countries.",
     "Priorities, criteria and conditions."
    ],
-   "dura": "What stays useful",
+   "dura": "Principles of lasting relevance",
    "dura_l": [
-    "Starting from a need, not from a call.",
-    "Looking for partners who complement each other.",
-    "Preparing your university’s registrations and signatures.",
+    "Starting from an institutional need.",
+    "Seeking partners with complementary capacities.",
+    "Preparing the institution’s registrations and signatures.",
     "Linking need, objective, activities and results."
    ],
-   "act_f": "The 2027 call is the last one of the current programme, which runs from 2021 to 2027. Strands, amounts and requirements may change in the next one.",
-   "res": "Learning outcomes",
+   "act_f": "The 2027 call is the last one of the 2021-2027 programme. Strands, amounts and requirements may change in the next programme.",
+   "res": "Learning outcomes by module",
    "res_i": "By the end you will be able to:",
    "mod": "Modules",
    "res_l": [
-    "Choose the CBHE strand that fits a need at your university and justify it.",
-    "Assess possible partners and prepare a first contact.",
-    "Check the registrations and signatures your institution needs.",
-    "Recognise the parts of a proposal and check that they fit together.",
-    "Write a concept note and review it with a rubric."
+    "Select and justify a CBHE strand according to an institutional need.",
+    "Identify potential partners and prepare an institutional profile.",
+    "Identify the institutional requirements for participation.",
+    "Relate needs, objectives, activities and results.",
+    "Write and review a preliminary concept note."
    ],
    "mod_l": [
     "Understanding CBHE and identifying opportunities",
@@ -3574,36 +3574,36 @@
    "f": {
     "a": [
      [
-      "Audience",
+      "Target audience",
       "Teaching, research and administrative staff at universities in Latin America and the Caribbean"
      ],
      [
       "Prerequisites",
-      "None. No previous experience is needed"
+      "No previous experience required"
      ],
      [
       "Format",
-      "Five self-paced modules with video, PDF guide, activities and self-assessment"
+      "Online and self-paced: five modules with video, PDF guide, activities and self-assessment"
      ],
      [
-      "Duration",
-      "About 3 hours"
+      "Estimated workload",
+      "3 hours"
      ],
      [
       "Language",
       "Spanish"
      ],
      [
-      "Price",
+      "Access",
       "Free, no registration"
      ],
      [
-      "Certificate",
-      "No certificate or credits are awarded"
+      "Assessment",
+      "Formative, through self-assessment"
      ],
      [
-      "Assessment",
-      "Self-assessment, not graded"
+      "Certification",
+      "No certificate or credits are awarded"
      ]
     ],
     "b": [
@@ -3612,12 +3612,12 @@
       "<a href=\"https://creativecommons.org/licenses/by/4.0/deed.en\" target=\"_blank\" rel=\"license noopener\">CC BY 4.0</a>. It does not cover logos, the European Union emblem, linked documents or the use of the author’s image and voice to create new content"
      ],
      [
-      "How to cite",
+      "Recommended citation",
       "Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+ CBHE</cite> (versión 1.1) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/"
      ],
      [
       "Version",
-      "1.1, 2027 edition, December 2026"
+      "1.1 (pilot), 2027 edition, December 2026"
      ],
      [
       "Contact",
@@ -3625,96 +3625,96 @@
      ]
     ]
    },
-   "ir": "Go to the course (in Spanish)",
+   "ir": "Access the course (in Spanish)",
    "nota": "Translated from Spanish with AI assistance.",
    "bl": [
     [
-     "With what support",
-     "The author used generative artificial intelligence resources. Her digital avatar appears in the videos."
+     "Production resources",
+     "The author was supported by generative artificial intelligence tools in producing content and audiovisual resources. The videos feature her digital avatar."
     ],
     [
-     "Where the data come from",
-     "Erasmus+ Programme Guide and documents from the European agency EACEA. The case studies are fictional."
+     "Documentary sources",
+     "Erasmus+ Programme Guide and official documentation from the European Education and Culture Executive Agency (EACEA). The case studies are fictional and serve educational purposes."
     ]
    ],
    "g": [
-    "To take the course",
-    "To reuse it"
+    "Format and access",
+    "Terms of use and reuse"
    ],
    "autora": {
-    "h": "Who made it",
-    "p": "<strong>Suany Rosario</strong>, lecturer and researcher at Universidad Autónoma de Santo Domingo, directed, managed and developed the course.",
+    "h": "Authorship and academic responsibility",
+    "p": "<strong>Suany Rosario</strong>, lecturer and researcher at Universidad Autónoma de Santo Domingo, is responsible for the academic direction, management, development and editorial coordination of the course.",
     "li": [
-     "She gathered and selected the data and sources.",
-     "She defined the topics, the approach and the order of the modules.",
-     "She was responsible for editorial coordination, academic design and curation.",
-     "She reviewed and approved every version."
+     "Collection, selection and review of data and documentary sources.",
+     "Definition of the content and learning sequence.",
+     "Academic design and curation of the educational resources.",
+     "Review and approval of the course versions."
     ],
-    "z": "The course starts from her experience in international cooperation and from <a href=\"https://riudicc.github.io/\" target=\"_blank\" rel=\"noopener\">RIUDICC</a>, Erasmus+ project 101178033, co-funded by the European Union."
+    "z": "The course is grounded in her experience in international cooperation and her participation in <a href=\"https://riudicc.github.io/\" target=\"_blank\" rel=\"noopener\">RIUDICC</a>, Erasmus+ project No. 101178033, co-funded by the European Union."
    },
    "coh": {
     "h": [
-     "Module and outcome",
-     "What you do",
-     "How you check it"
+     "Module and learning outcome",
+     "Activity",
+     "Evidence of learning"
     ],
     "f": [
      [
-      "Compare the three strands and solve the case",
-      "Workbook page 1 and self-assessment"
+      "Comparison of strands and case study",
+      "Workbook and self-assessment"
      ],
      [
-      "Build a consortium and complete your institutional profile",
-      "Profile (PIF) and self-assessment"
+      "Preliminary design of a consortium",
+      "Institutional profile and self-assessment"
      ],
      [
-      "Go through the registrations and roles",
+      "Review of registrations and responsibilities",
       "Checklist and self-assessment"
      ],
      [
-      "Link the chain, from need to results",
-      "Matrix and self-assessment"
+      "Construction of the proposal’s logical chain",
+      "Coherence matrix and self-assessment"
      ],
      [
-      "Write your note and compare it with the example",
-      "Rubric with four criteria and self-assessment"
+      "Writing and self-review of the note",
+      "Concept note and rubric"
      ]
     ]
    }
   },
   "it": {
    "arch": "informazioni.html",
-   "mi": "Informazioni sul corso",
+   "mi": "Informazioni accademiche",
    "titulo": "Come partecipare ai progetti Erasmus+ CBHE",
-   "ent": "Un corso pilota in spagnolo, aperto e gratuito, sull’azione Erasmus+ Capacity Building in Higher Education (CBHE).",
-   "act": "Un’edizione per ogni bando",
+   "ent": "Corso in spagnolo, aperto, gratuito e in autoapprendimento, sull’azione Erasmus+ Capacity Building in Higher Education (CBHE). Informazioni accademiche.",
+   "act": "Aggiornamento e validità",
    "act_p": [
-    "Il corso viene rivisto ogni anno, quando la Commissione europea pubblica la Guida del programma, di solito a novembre. Questa è l’<strong>edizione 2027</strong>."
+    "I contenuti vengono rivisti ogni anno, dopo la pubblicazione della Guida del programma Erasmus+. Questa edizione fa riferimento al <strong>bando 2027</strong>."
    ],
-   "cambia": "Che cosa si aggiorna ogni anno",
+   "cambia": "Contenuti soggetti ad aggiornamento",
    "cambia_l": [
     "Date e calendario.",
     "Bilancio e numero di progetti per regione.",
     "Paesi ammissibili.",
     "Priorità, criteri e condizioni."
    ],
-   "dura": "Che cosa resta utile",
+   "dura": "Principi di applicazione permanente",
    "dura_l": [
-    "Partire da un bisogno e non da un bando.",
-    "Cercare partner che si completino a vicenda.",
-    "Preparare le registrazioni e le firme della propria università.",
+    "Partire da un bisogno istituzionale.",
+    "Cercare partner con capacità complementari.",
+    "Preparare le registrazioni e le firme dell’istituzione.",
     "Collegare bisogno, obiettivo, attività e risultati."
    ],
-   "act_f": "Il bando 2027 è l’ultimo del programma attuale, che va dal 2021 al 2027. Nel prossimo possono cambiare gli Strand, gli importi e i requisiti.",
-   "res": "Risultati di apprendimento",
+   "act_f": "Il bando 2027 è l’ultimo del programma 2021-2027. Gli Strand, gli importi e i requisiti possono cambiare nel programma successivo.",
+   "res": "Risultati di apprendimento per modulo",
    "res_i": "Al termine saprai:",
    "mod": "Moduli",
    "res_l": [
-    "Scegliere lo Strand di CBHE che risponde a un bisogno della tua università e motivarlo.",
-    "Valutare possibili partner e preparare un primo contatto.",
-    "Verificare le registrazioni e le firme necessarie alla tua istituzione.",
-    "Riconoscere le parti di una proposta e verificare che siano coerenti.",
-    "Scrivere una nota concettuale e rivederla con una rubrica."
+    "Selezionare e motivare uno Strand CBHE in base a un bisogno istituzionale.",
+    "Individuare potenziali partner e preparare un profilo istituzionale.",
+    "Individuare i requisiti istituzionali di partecipazione.",
+    "Collegare bisogni, obiettivi, attività e risultati.",
+    "Elaborare e rivedere una nota concettuale preliminare."
    ],
    "mod_l": [
     "Comprendere CBHE e individuare opportunità",
@@ -3731,31 +3731,31 @@
      ],
      [
       "Requisiti",
-      "Nessuno. Non serve esperienza precedente"
+      "Non è richiesta esperienza precedente"
      ],
      [
-      "Formato",
-      "Cinque moduli con video, guida in PDF, attività e autovalutazione, al proprio ritmo"
+      "Modalità",
+      "Online e in autoapprendimento: cinque moduli con video, guida in PDF, attività e autovalutazione"
      ],
      [
-      "Durata",
-      "Circa 3 ore"
+      "Impegno stimato",
+      "3 ore"
      ],
      [
       "Lingua",
       "Spagnolo"
      ],
      [
-      "Prezzo",
+      "Accesso",
       "Gratuito, senza registrazione"
      ],
      [
-      "Certificato",
-      "Non rilascia certificati né crediti"
+      "Valutazione",
+      "Formativa, mediante autovalutazione"
      ],
      [
-      "Valutazione",
-      "Autovalutazione, senza voto"
+      "Certificazione",
+      "Non rilascia certificati né crediti"
      ]
     ],
     "b": [
@@ -3764,12 +3764,12 @@
       "<a href=\"https://creativecommons.org/licenses/by/4.0/deed.it\" target=\"_blank\" rel=\"license noopener\">CC BY 4.0</a>. Non comprende i loghi, l’emblema dell’Unione europea, i documenti collegati né l’uso dell’immagine e della voce dell’autrice per creare nuovi contenuti"
      ],
      [
-      "Come citare",
+      "Citazione consigliata",
       "Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+ CBHE</cite> (versión 1.1) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/"
      ],
      [
       "Versione",
-      "1.1, edizione 2027, dicembre 2026"
+      "1.1 (pilota), edizione 2027, dicembre 2026"
      ],
      [
       "Contatti",
@@ -3777,59 +3777,59 @@
      ]
     ]
    },
-   "ir": "Vai al corso (in spagnolo)",
+   "ir": "Accedere al corso (in spagnolo)",
    "nota": "Tradotto dallo spagnolo con l’aiuto dell’IA.",
    "bl": [
     [
-     "Con quale supporto",
-     "L’autrice si è avvalsa di risorse di intelligenza artificiale generativa. Nei video compare il suo avatar digitale."
+     "Risorse di produzione",
+     "L’autrice si è avvalsa di strumenti di intelligenza artificiale generativa per produrre contenuti e risorse audiovisive. I video presentano il suo avatar digitale."
     ],
     [
-     "Da dove vengono i dati",
-     "Guida del programma Erasmus+ e documenti dell’agenzia europea EACEA. I casi sono inventati."
+     "Fonti documentali",
+     "Guida del programma Erasmus+ e documentazione ufficiale dell’Agenzia esecutiva europea per l’istruzione e la cultura (EACEA). I casi di studio sono fittizi e hanno finalità didattiche."
     ]
    ],
    "g": [
-    "Per seguire il corso",
-    "Per riutilizzarlo"
+    "Modalità e accesso",
+    "Condizioni d’uso e riutilizzo"
    ],
    "autora": {
-    "h": "Chi lo ha realizzato",
-    "p": "<strong>Suany Rosario</strong>, docente e ricercatrice della Universidad Autónoma de Santo Domingo, ha diretto, gestito e sviluppato il corso.",
+    "h": "Autrice e responsabilità accademica",
+    "p": "<strong>Suany Rosario</strong>, docente e ricercatrice della Universidad Autónoma de Santo Domingo, è responsabile della direzione accademica, della gestione, dello sviluppo e del coordinamento editoriale del corso.",
     "li": [
-     "Ha raccolto e selezionato i dati e le fonti.",
-     "Ha definito i temi, l’impostazione e l’ordine dei moduli.",
-     "Ha curato il coordinamento editoriale, la progettazione didattica e la selezione dei contenuti.",
-     "Ha rivisto e approvato ogni versione."
+     "Raccolta, selezione e revisione dei dati e delle fonti documentali.",
+     "Definizione dei contenuti e della sequenza di apprendimento.",
+     "Progettazione accademica e cura delle risorse didattiche.",
+     "Revisione e approvazione delle versioni del corso."
     ],
-    "z": "Il corso parte dalla sua esperienza nella cooperazione internazionale e da <a href=\"https://riudicc.github.io/\" target=\"_blank\" rel=\"noopener\">RIUDICC</a>, progetto Erasmus+ 101178033, cofinanziato dall’Unione europea."
+    "z": "Il corso si fonda sulla sua esperienza nella cooperazione internazionale e sulla sua partecipazione a <a href=\"https://riudicc.github.io/\" target=\"_blank\" rel=\"noopener\">RIUDICC</a>, progetto Erasmus+ n. 101178033, cofinanziato dall’Unione europea."
    },
    "coh": {
     "h": [
-     "Modulo e risultato",
-     "Che cosa fai",
-     "Come lo verifichi"
+     "Modulo e risultato di apprendimento",
+     "Attività",
+     "Evidenza di apprendimento"
     ],
     "f": [
      [
-      "Confronta i tre Strand e risolvi il caso",
-      "Pagina 1 del quaderno e autovalutazione"
+      "Confronto degli Strand e risoluzione di un caso",
+      "Diario di lavoro e autovalutazione"
      ],
      [
-      "Costruisci un consorzio e completa il profilo istituzionale",
-      "Profilo (PIF) e autovalutazione"
+      "Progettazione preliminare di un consorzio",
+      "Profilo istituzionale e autovalutazione"
      ],
      [
-      "Percorri le registrazioni e i ruoli",
+      "Revisione delle registrazioni e delle responsabilità",
       "Lista di controllo e autovalutazione"
      ],
      [
-      "Unisci la catena, dal bisogno ai risultati",
-      "Matrice e autovalutazione"
+      "Costruzione della catena logica della proposta",
+      "Matrice di coerenza e autovalutazione"
      ],
      [
-      "Scrivi la tua nota e confrontala con l’esempio",
-      "Rubrica con quattro criteri e autovalutazione"
+      "Redazione e revisione della nota",
+      "Nota concettuale e rubrica"
      ]
     ]
    }
