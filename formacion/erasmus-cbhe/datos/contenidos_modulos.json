@@ -2290,22 +2290,46 @@
     {
      "n": "Pertinencia",
      "p": "La necesidad tiene evidencia, y la línea y la prioridad están justificadas.",
-     "m": 1
+     "m": 1,
+     "w": 30,
+     "niv": [
+      "Se afirma un problema sin datos, o la línea se elige por el importe.",
+      "Hay un dato, pero falta la fuente o no se une bien con la línea y la prioridad.",
+      "La necesidad tiene dato, fuente y destinatarios, y se explica por qué esa línea y esa prioridad."
+     ]
     },
     {
      "n": "Diseño y ejecución",
      "p": "Objetivo, actividades, productos, indicador y recursos encajan entre sí.",
-     "m": 4
+     "m": 4,
+     "w": 30,
+     "niv": [
+      "Hay actividades sin un objetivo claro, o el objetivo no se puede medir.",
+      "El objetivo es claro, pero alguna actividad, producto, indicador o recurso queda suelto.",
+      "Cada actividad lleva a un producto, la meta tiene número y plazo, y los recursos se explican."
+     ]
     },
     {
      "n": "Asociación y cooperación",
      "p": "Los aportes se complementan y se dice qué falta por confirmar.",
-     "m": 2
+     "m": 2,
+     "w": 20,
+     "niv": [
+      "Se nombran socios sin decir qué aportan, o se dan por confirmados sin estarlo.",
+      "Cada socio aporta algo, pero quedan contactos, capacidades o condiciones por resolver.",
+      "Los aportes se complementan, los socios han mostrado interés y la composición está comprobada."
+     ]
     },
     {
      "n": "Impacto y sostenibilidad",
      "p": "Se sabe quién se beneficia, cómo se medirá y quién dará continuidad.",
-     "m": 4
+     "m": 4,
+     "w": 20,
+     "niv": [
+      "No se dice quién se beneficia, o todo termina cuando acaba el dinero.",
+      "Se sabe quién se beneficia, pero la continuidad no tiene responsable o no está acordada.",
+      "Se sabe quién se beneficia, quién usará los resultados y quién aceptó mantenerlos."
+     ]
     }
    ],
    "quiz": [
@@ -2563,6 +2587,189 @@
       "x": "Una o dos páginas y un siguiente paso.",
       "alto": 3
      }
+    ]
+   },
+   "ejemplo": {
+    "pdf": "materiales/modulo-5-ejemplo-nota-comentada.pdf",
+    "titulo": "Recursos digitales para todos",
+    "fecha": "Diciembre de 2026",
+    "campos": [
+     {
+      "n": "Necesidad y evidencia",
+      "t": [
+       "Muchos recursos digitales de nuestras universidades no se pueden usar con un lector de pantalla o no tienen subtítulos. En octubre de 2026 revisamos 40 recursos de los cursos con más matrícula de la Universidad Horizonte del Caribe, con una lista de 12 puntos. En 31 encontramos al menos una barrera grave.",
+       "Afecta sobre todo a estudiantes con discapacidad visual o auditiva. Fuente: informe interno de la unidad de docencia. Falta saber si ocurre lo mismo en las otras tres universidades del Caribe."
+      ],
+      "c": "Un dato, una fecha, una fuente y lo que falta por saber. No hace falta más para empezar."
+     },
+     {
+      "n": "Acción, línea y prioridad",
+      "t": [
+       "CBHE, Strand 2, porque queremos cambiar la forma en que las universidades crean sus recursos. Prioridad: transformación digital. Tema consultado en diciembre de 2026: ERASMUS-EDU-2027-CBHE-REGION-11.",
+       "En 2027, el presupuesto de la Región 11 está previsto en Strand 1. Estudiaremos si conviene sumar dos universidades de México y presentar un proyecto interregional."
+      ],
+      "c": "La línea se elige por el cambio que se busca, no por el importe. El riesgo del presupuesto se dice, no se esconde."
+     },
+     {
+      "n": "Objetivo y cambio esperado",
+      "t": [
+       "Mejorar la accesibilidad de los recursos más usados en cuatro universidades del Caribe, con una metodología común y formación para sus docentes.",
+       "Indicador: recursos del piloto que cumplen la lista. Línea de base: se medirá en el mes 3. Meta: al menos 20 de 25 en el mes 18. Duración: 24 meses."
+      ],
+      "c": "El objetivo dice qué cambia. La meta tiene número y plazo, y la línea de base tiene fecha aunque todavía no se conozca."
+     },
+     {
+      "n": "Posibles socios y aportes",
+      "socios": [
+       [
+        "Universidad Horizonte del Caribe",
+        "República Dominicana",
+        "Coordina y conoce a sus estudiantes",
+        "Proponente"
+       ],
+       [
+        "Universidad Bahía Nueva",
+        "República Dominicana",
+        "Formación docente",
+        "En conversación"
+       ],
+       [
+        "Blue Hill College",
+        "Jamaica",
+        "Recursos para comunidades rurales",
+        "Por contactar"
+       ],
+       [
+        "Harbour Point College",
+        "Jamaica",
+        "Experiencia de los estudiantes",
+        "Por contactar"
+       ],
+       [
+        "Universidad de la Ría",
+        "España",
+        "Accesibilidad digital",
+        "En conversación"
+       ],
+       [
+        "Universidad Costa Alta",
+        "Portugal",
+        "Evaluación de recursos",
+        "Por contactar"
+       ],
+       [
+        "Red Acceso para Todos",
+        "República Dominicana",
+        "Socio asociado: prueba los recursos, sin fondos",
+        "En conversación"
+       ]
+      ],
+      "c": "Cada socio aporta algo distinto y se dice en qué punto está la conversación. Nadie figura como confirmado sin estarlo."
+     },
+     {
+      "n": "Valor añadido de la cooperación",
+      "t": [
+       "Ninguna de las cuatro universidades del Caribe tiene especialistas en accesibilidad digital. Juntas pueden compartir una sola metodología, en lugar de crear cuatro."
+      ],
+      "c": "Explica qué no se podría hacer sin los demás. «Intercambiar experiencias» no basta."
+     },
+     {
+      "n": "Impacto, difusión y continuidad",
+      "t": [
+       "Se beneficiarán unos 1,200 estudiantes de los cursos del piloto y 60 docentes. La metodología y los recursos se publicarán con licencia abierta. Al terminar, la unidad de docencia de cada universidad revisará los recursos nuevos con la misma lista. Falta que cada universidad lo apruebe."
+      ],
+      "c": "Se sabe quién se beneficia y quién seguirá con el trabajo cuando acabe el proyecto."
+     },
+     {
+      "n": "Plan de trabajo y recursos",
+      "plan": [
+       [
+        "WP1",
+        "Coordinación y calidad",
+        "Horizonte del Caribe",
+        "Plan de gestión y una revisión cada seis meses",
+        80000
+       ],
+       [
+        "WP2",
+        "Diagnóstico y diseño",
+        "De la Ría",
+        "Línea de base (mes 3) y metodología (mes 6)",
+        90000
+       ],
+       [
+        "WP3",
+        "Formación y desarrollo",
+        "Bahía Nueva",
+        "60 docentes formados (mes 12)",
+        150000
+       ],
+       [
+        "WP4",
+        "Pilotos y evaluación",
+        "Costa Alta",
+        "20 de 25 recursos cumplen la lista (mes 18)",
+        130000
+       ],
+       [
+        "WP5",
+        "Difusión y sostenibilidad",
+        "Blue Hill",
+        "Plan de uso en cuatro universidades (mes 24)",
+        50000
+       ]
+      ],
+      "t": [
+       "Con una tasa del 90 %, la subvención sería de hasta 450,000 €."
+      ],
+      "c": "Cada paquete tiene responsable, producto y coste. La subvención cabe en el rango de Strand 2, de 400,000 a 800,000 €."
+     },
+     {
+      "n": "Comprobaciones",
+      "t": [
+       "Composición: dos países de la Unión Europea con una universidad cada uno, y dos países del Caribe con dos cada uno. Falta comprobar el PIC de cada institución y la Carta Erasmus (ECHE) de las dos europeas.",
+       "Registro y firmas: preguntar a la oficina internacional y a la oficina jurídica quién es el LEAR y quién firma.",
+       "Fuentes y uso de IA: Guía del programa 2027, capítulo CBHE, consultada en diciembre de 2026. Un asistente de IA ayudó a revisar la redacción; las cifras se comprobaron a mano."
+      ],
+      "c": "Separa lo comprobado de lo que falta, y declara cómo se usó la IA."
+     },
+     {
+      "n": "Próximo paso",
+      "t": [
+       "Antes del 15 de enero de 2027, la coordinadora hablará con las otras cinco universidades y decidirá con ellas si presentan la propuesta en febrero o preparan la convocatoria siguiente."
+      ],
+      "c": "Un solo paso, con responsable y fecha. Decidir esperar también es un buen resultado."
+     }
+    ],
+    "antes": "Nuestras universidades necesitan modernizarse. Hoy la tecnología es muy importante y hay que estar a la altura. Por eso queremos una plataforma innovadora y de calidad que beneficie a toda la comunidad.",
+    "falla": [
+     "Empieza por la solución: «queremos una plataforma».",
+     "No da ningún dato ni dice de dónde sale.",
+     "No se sabe a quién afecta el problema."
+    ],
+    "despues": "En una revisión de 40 recursos digitales, 31 tenían barreras graves para estudiantes con discapacidad visual o auditiva (informe interno, octubre de 2026). Los docentes no tienen una guía para evitarlas. Falta comprobar si ocurre lo mismo en las otras tres universidades.",
+    "cambia": [
+     "Dice qué ocurre, a quién le ocurre y cómo se sabe.",
+     "La plataforma desaparece: lo que falta es una guía común.",
+     "Reconoce lo que todavía no se ha comprobado."
+    ],
+    "valora": [
+     [
+      2,
+      "Hay dato, fuente y destinatarios, y se explica por qué Strand 2 y por qué la prioridad digital."
+     ],
+     [
+      2,
+      "Cada actividad lleva a un producto, la meta es medible y los recursos se reparten por tareas."
+     ],
+     [
+      1,
+      "Los aportes se complementan, pero varios socios están por contactar y faltan comprobaciones."
+     ],
+     [
+      1,
+      "Se sabe quién continuará, pero las universidades todavía no lo han aprobado."
+     ]
     ]
    }
   }

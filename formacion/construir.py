@@ -180,7 +180,18 @@ def cadena4(d):
         s+=f'<li data-i="{i}"><fieldset><legend>{E(p["n"])}</legend><div class="ops">'+''.join(f'<label><input type="radio" id="cad-{i}-{j}" name="cad-{i}" value="{j}"><span>{E(o[0])}</span></label>' for j,o in enumerate(p['o']))+'</div></fieldset><p class="resp" role="status" aria-live="polite"></p></li>'
     return f'''<h3>Une la cadena</h3><p>Parte de la necesidad y elige en cada eslabón lo que mejor responde al anterior. Si no encaja, la cadena se abre.</p><div class="comp" data-w="cadena"><p class="nec"><strong>Necesidad</strong>{E(c["nec"])}</p><ol class="cadena">{s}</ol><p class="veredicto" role="status" aria-live="polite"></p></div>'''
 
-def explora_5(d): return partes5(d)+calc()
+def ejemplo5(d):
+    x=d['ejemplo']; s=''
+    for c in x['campos']:
+        q=''
+        if 'socios' in c: q='<ul class="soc">'+''.join(f'<li><strong>{E(a)}</strong> <span>{E(b)}</span> {E(e)}. <em>{E(z)}</em></li>' for a,b,e,z in c['socios'])+'</ul>'
+        if 'plan' in c: q='<ul class="soc">'+''.join(f'<li><strong>{a}. {E(b)}</strong> <span>{E(r)}</span> {E(e)}. <em>{n:,} €</em></li>' for a,b,r,e,n in c['plan'])+f'<li><strong>Total estimado: {sum(z[4] for z in c["plan"]):,} €</strong></li></ul>'
+        s+=f'<section><h5>{E(c["n"])}</h5>{q}{"".join(f"<p>{E(t)}</p>" for t in c.get("t",[]))}<p class="com"><b>Por qué funciona</b> {E(c["c"])}</p></section>'
+    li=lambda k:'<ul>'+''.join(f'<li>{E(t)}</li>' for t in x[k])+'</ul>'
+    return f'''<details class="mas ej"><summary>Leer la nota completa, con comentarios</summary><div class="hoja"><h4>{E(x['titulo'])}</h4><p class="nota">Universidad Horizonte del Caribe. {E(x['fecha'])}. Las instituciones y los datos son ficticios.</p>{s}</div></details>
+<p><a href="{x['pdf']}" target="_blank" rel="noopener">Abrir la nota comentada en PDF ({peso(x['pdf'])})</a></p>
+<h3>El mismo párrafo, antes y después</h3><div class="ad"><div class="an"><h4>Antes</h4><blockquote>{E(x['antes'])}</blockquote><b>Qué falla</b>{li('falla')}</div><div class="de"><h4>Después</h4><blockquote>{E(x['despues'])}</blockquote><b>Qué cambió</b>{li('cambia')}</div></div>'''
+def explora_5(d): return partes5(d)+ejemplo5(d)+calc()
 def partes5(d):
     s=''.join(f'<li><details{" open" if i==0 else ""}><summary>{E(p["n"])}</summary><p class="preg-n">{E(p["q"])}</p><p><b>Ejemplo ficticio</b> {E(p["e"])}</p><p><b>Error frecuente</b> {E(p["w"])}</p></details></li>' for i,p in enumerate(d['partes']))
     return f'<h3>Una nota conceptual por dentro</h3><p>Abre cada parte de esta nota y mira qué pregunta responde. El ejemplo es de la Universidad Horizonte del Caribe, que no existe.</p><div class="comp"><div class="hoja"><h4>Recursos digitales para todos</h4><ol>{s}</ol></div></div>'
@@ -266,11 +277,11 @@ def bitacora(m,campos):
 def nota5(m,d):
     s=''.join(f'<div class="cam"><label for="b5-{k}">{E(t)}</label><textarea id="b5-{k}" data-b="{k}" data-de="{" ".join(de)}" rows="{r}"></textarea></div>' for k,t,r,de in d['nota'])
     ni=['Por desarrollar','En revisión','Listo para conversar']
-    ru=''.join(f'<fieldset data-m="{c["m"]}"><legend>{E(c["n"])}</legend><p class="ayu">{E(c["p"])}</p><div class="ops">'+''.join(f'<label><input type="radio" id="ru-{i}-{j}" name="ru-{i}" value="{j}"><span>{x}</span></label>' for j,x in enumerate(ni))+'</div></fieldset>' for i,c in enumerate(d['rubrica']))
+    ru=''.join(f'<fieldset data-m="{c["m"]}"><legend>{E(c["n"])}</legend><p class="ayu">Pesa {c["w"]} de 100 puntos en la evaluación de CBHE.</p><div class="ops">'+''.join(f'<label><input type="radio" id="ru-{i}-{j}" name="ru-{i}" value="{j}"><span><strong>{x}</strong> {E(c["niv"][j])}</span></label>' for j,x in enumerate(ni))+'</div></fieldset>' for i,c in enumerate(d['rubrica']))
     return f'''<p>Aquí se juntan tus páginas. Trae lo que guardaste, corrígelo y completa lo que falte. Si no guardaste nada, escribe directamente o usa la plantilla.</p>
 <section class="bit" data-w="bitacora" data-m="{m['slug']}" aria-labelledby="hBit5"><div class="bit-t"><h3 id="hBit5">Tu nota conceptual, página 5 de 5</h3><p>Una idea preliminar para conversar. No es una solicitud ni la valida nadie.</p></div>
 <form><div class="pie-q"><button type="button" class="b2" data-a="traer">Traer mis respuestas</button></div><p class="est traido" role="status" aria-live="polite"></p>{s}{guardar('g5')}{botones('Copiar mi nota')}</form></section>
-<h3>Revísala antes de compartirla</h3><p>Los cuatro criterios de evaluación de CBHE, en forma de autorrevisión. Es una herramienta del curso, no la escala oficial.</p><form class="rub" data-w="rubrica">{ru}<p class="veredicto" role="status" aria-live="polite"></p></form>'''
+<h3>Revísala antes de compartirla</h3><p>Los cuatro criterios de evaluación de CBHE, en forma de autorrevisión. Elige en cada uno la frase que mejor describe tu nota. Es una herramienta del curso, no la escala oficial.</p><details class="mas"><summary>Ver cómo quedaría la nota de ejemplo</summary><ul class="val">{''.join(f'<li><strong>{E(c["n"])}: {ni[v].lower()}.</strong> {E(t)}</li>' for c,(v,t) in zip(d['rubrica'],d['ejemplo']['valora']))}</ul></details><form class="rub" data-w="rubrica">{ru}<p class="veredicto" role="status" aria-live="polite"></p></form>'''
 
 def modulo(m):
     d=D['detalle'][m['slug']]; k=f"m{m['n']}"; caso=d.get('caso')
@@ -306,7 +317,7 @@ def cierre():
     bib=''
     for m in MODS:
         d=D['detalle'][m['slug']]; g=d['guia'][0]
-        li=f'<li><a href="{g}" target="_blank" rel="noopener">Guía del Módulo {m["n"]}</a> PDF, {peso(g)}</li>'+''.join(f'<li>{E(t)}: <a href="{a}" target="_blank" rel="noopener" aria-label="{E(t)}, PDF">PDF</a> y <a href="{b}" download aria-label="{E(t)}, Word">Word</a></li>' for t,_,a,b in d.get('plantillas',[]))+''.join(f'<li><a href="{E(u)}" target="_blank" rel="noopener">{E(t)}</a></li>' for t,_,u in d['enlaces'])
+        li=f'<li><a href="{g}" target="_blank" rel="noopener">Guía del Módulo {m["n"]}</a> PDF, {peso(g)}</li>'+''.join(f'<li>{E(t)}: <a href="{a}" target="_blank" rel="noopener" aria-label="{E(t)}, PDF">PDF</a> y <a href="{b}" download aria-label="{E(t)}, Word">Word</a></li>' for t,_,a,b in d.get('plantillas',[]))+(f'<li><a href="{d["ejemplo"]["pdf"]}" target="_blank" rel="noopener">Nota conceptual de ejemplo, comentada</a> PDF, {peso(d["ejemplo"]["pdf"])}</li>' if 'ejemplo' in d else '')+''.join(f'<li><a href="{E(u)}" target="_blank" rel="noopener">{E(t)}</a></li>' for t,_,u in d['enlaces'])
         bib+=f'<details class="mas"><summary>Módulo {m["n"]}. {E(m["titulo"])}</summary><ul class="bib">{li}</ul></details>'
     c=f'''<div class="aula">{lateral('cierre')}
 <main id="contenido" class="mod" style="--c:#6CC5EE">

@@ -356,3 +356,12 @@
 /* Aviso destacado: condiciones que cambian la decisión */
 .ojo{background:var(--pi);border-radius:12px;padding:18px 22px;display:grid;gap:10px;margin:18px 0}.fa .ojo h4{font:700 18px/1.3 var(--f-display);color:var(--m);margin:0}
 .vig{border-left:4px solid #F5C549;padding:2px 0 2px 14px;font-size:16px;color:var(--t2)}.vig.pasada{border-color:#E7625F;color:var(--t)}
+
+/* Módulo 5: nota de ejemplo comentada, antes y después, y niveles de la rúbrica */
+.ej .hoja{max-width:720px;margin-top:14px}.fa .hoja h5{font:700 17px/1.35 var(--f-display);color:var(--m);margin:0}
+.hoja section{border-top:1px solid var(--g);padding-top:14px;display:grid;gap:8px;font-size:16px}
+.hoja .soc{list-style:disc;padding-left:20px;display:grid;gap:6px}.hoja .soc li{border:0}.soc span{color:var(--t2)}.soc span::after{content:"."}.soc em{font-weight:600}
+.com{background:var(--pi);border-radius:8px;padding:10px 14px}
+.ad{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}.ad>div{background:var(--s);border-radius:12px;padding:20px 22px;display:grid;gap:12px;align-content:start;border-top:6px solid #E7625F}.ad>.de{border-color:#9EC438}
+.fa .ad h4{font:700 18px/1.3 var(--f-display);color:var(--m);margin:0}.ad blockquote{margin:0;background:var(--w);border-radius:8px;padding:14px 16px}.ad ul,.val{margin:0;padding-left:20px;display:grid;gap:6px;font-size:16px}
+.rub .ops label{align-items:flex-start}.rub .ops strong{display:block;color:var(--m)}
