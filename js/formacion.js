@@ -146,6 +146,9 @@
   const pl=$$('.pleg',R), mq=matchMedia('(max-width:600px)');
   if(pl.length){const aj=()=>pl.forEach(d=>{d.open=!mq.matches}); aj(); mq.addEventListener('change',aj)}
 
+  // Aviso de vigencia de los datos anuales
+  $$('.vig',R).forEach(p=>{if(new Date()>new Date(p.dataset.cierre)){const [a,b]=p.children;a.hidden=true;b.hidden=false;p.classList.add('pasada')}});
+
   // Menú del curso en el móvil
   const lat=$('.lat',R); if(lat){const b=$('.abre',lat); b.addEventListener('click',()=>b.setAttribute('aria-expanded',lat.classList.toggle('ab')))}
 

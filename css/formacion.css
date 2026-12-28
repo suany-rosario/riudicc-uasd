@@ -355,3 +355,4 @@
 
 /* Aviso destacado: condiciones que cambian la decisión */
 .ojo{background:var(--pi);border-radius:12px;padding:18px 22px;display:grid;gap:10px;margin:18px 0}.fa .ojo h4{font:700 18px/1.3 var(--f-display);color:var(--m);margin:0}
+.vig{border-left:4px solid #F5C549;padding:2px 0 2px 14px;font-size:16px;color:var(--t2)}.vig.pasada{border-color:#E7625F;color:var(--t)}

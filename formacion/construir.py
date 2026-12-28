@@ -184,6 +184,9 @@ def partes5(d):
     s=''.join(f'<li><details{" open" if i==0 else ""}><summary>{E(p["n"])}</summary><p class="preg-n">{E(p["q"])}</p><p><b>Ejemplo ficticio</b> {E(p["e"])}</p><p><b>Error frecuente</b> {E(p["w"])}</p></details></li>' for i,p in enumerate(d['partes']))
     return f'<h3>Una nota conceptual por dentro</h3><p>Abre cada parte de esta nota y mira qué pregunta responde. El ejemplo es de la Universidad Horizonte del Caribe, que no existe.</p><div class="comp"><div class="hoja"><h4>Recursos digitales para todos</h4><ol>{s}</ol></div></div>'
 A=D['anual']
+def vigencia():
+    # Pasado el cierre, js/formacion.js muestra el segundo texto
+    return f'<p class="vig" data-cierre="{A["cierre"]}"><span>Datos de la convocatoria {A["ano"]}, consultados en {A["visto"]}. Antes de usarlos en una propuesta, comprueba la versión vigente.</span><span hidden>Estos datos son de la convocatoria {A["ano"]}, que ya cerró. Sirven para practicar. Para una propuesta, consulta la <a href="https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/calls-for-proposals" target="_blank" rel="noopener">convocatoria vigente</a>.</span></p>'
 def fuente(f): return f'<p class="aviso">Fuente: <a href="{E(f[1])}" target="_blank" rel="noopener">{E(f[0])}</a>. Consultada en {A["visto"]}. Comprueba siempre la versión vigente.</p>'
 
 def mapa():
@@ -291,7 +294,7 @@ def modulo(m):
 <a class="guia" href="{d['guia'][0]}" target="_blank" rel="noopener"><img src="img/portada-{m['n']}.webp" alt="" width="240" height="311"><span><strong>Guía de autoaprendizaje del Módulo {m['n']}</strong><span>PDF, {d['guia'][1]} ({peso(d['guia'][0])})</span><em>Abrir la guía</em></span></a>{pla}
 <h3>En la Comisión Europea</h3><ul class="enl">{enl}</ul></section>
 {resumen(m,d)}
-<section id="explora" class="etapa"><h2>Explora</h2><h3>¿Te quedaste con lo principal?</h3>{preguntas(d['breves'],k+'v')}{EXPLORA[m['slug']](d)}</section>
+<section id="explora" class="etapa"><h2>Explora</h2>{vigencia() if m["n"]!=3 else ""}<h3>¿Te quedaste con lo principal?</h3>{preguntas(d['breves'],k+'v')}{EXPLORA[m['slug']](d)}</section>
 <section id="aplica" class="etapa"><h2>Aplica</h2>{apl}</section>
 <section id="comprueba" class="etapa"><h2>Comprueba</h2><p>{cu} para poner a prueba tu criterio. Sin tiempo ni nota: puedes repetirlas cuantas veces quieras.</p>{preguntas(d['quiz'],k+'a')}</section>
 <section class="fin"><h2>Lo que te llevas</h2><ul>{''.join(f'<li>{E(x)}</li>' for x in d['cierre'])}</ul><div class="pie-q"><button type="button" class="b1 hecho" data-m="{m['slug']}" aria-pressed="false">Marcar el módulo como terminado</button><a class="b2" href="{sig['slug'] if sig else 'cierre'}.html">{f'Ir al Módulo {sig["n"]}' if sig else 'Ir al cierre'}</a></div><p>Después: <strong>{E(sig['titulo']) if sig else 'cierre y recursos del curso'}</strong></p></section>
