@@ -161,7 +161,7 @@ def explora_2(d):
         s+=f'<fieldset><legend>{t}</legend>'+''.join(f'<label class="uni"><input type="checkbox" id="uni-{x["id"]}" value="{x["id"]}"{" checked disabled" if x.get("fijo") else ""}><span><strong>{E(x["n"])}</strong><small>{E(x["p"])}{" · asociación, no es IES" if x.get("aso") else ""}{" · tu punto de partida" if x.get("fijo") else ""}</small>{E(x["a"])}</span></label>' for x in for_)+'</fieldset>'
     return f'''<h3>Arma un consorcio</h3><p>La Universidad Horizonte del Caribe quiere que sus recursos digitales sean accesibles. Le faltan tres capacidades: accesibilidad digital, formación docente y evaluación. Elige con quién se aliaría y mira qué condiciones se cumplen.</p>
 <div class="comp" data-w="socios"><div class="unis">{s}</div>{cielo2(d)}<div class="tablero" aria-live="polite"><h4>Tu consorcio</h4><ul class="reglas"></ul><p class="veredicto"></p></div></div>
-<p class="aviso">Las instituciones son ficticias. Las condiciones siguen el mínimo ordinario de la Guía 2027 para proyectos multinacionales en América Latina y el Caribe. Compruébalas en la Guía vigente, que también recoge excepciones.</p>'''
+<p class="aviso">Las instituciones son ficticias. Las condiciones siguen el mínimo ordinario de la Guía 2027 para proyectos multinacionales en América Latina y el Caribe. Compruébalas en la Guía vigente, que también recoge excepciones.</p>{caribe(2)}'''
 
 def explora_3(d): return roles3(d)+momentos(d)
 def roles3(d):
@@ -202,7 +202,9 @@ def mapa():
 <div class="comp" data-w="mapa"><div class="cam"><label for="pais">Buscar un país</label><select id="pais"><option value="">Elige un país</option>{ops}</select></div>
 <svg class="mapa" viewBox="30 0 630 441" role="img" aria-label="Mapa de América y Europa con los países de la Unión Europea, los asociados, América Latina y el Caribe"><path class="otros" d="{fondo}"/><g>{act}</g></svg>
 <ul class="ley" aria-label="Resaltar un grupo">{ley}</ul><div class="ficha-s una" aria-live="polite"></div></div>
-{fuente(A['fuente_paises'])}'''
+{caribe(1)}{fuente(A['fuente_paises'])}'''
+
+def caribe(n): c=A['caribe']; return f'<div class="ojo"><h4>{E(c["titulo"])}</h4>{c[str(n)]}</div>'
 
 def momentos(d):
     b=''.join(f'<button type="button" data-i="{i}" aria-pressed="false"><b>{i+1}</b>{E(x["n"])}</button>' for i,x in enumerate(d['momentos']))
@@ -216,7 +218,7 @@ def anual4():
     pre=''.join(f'<li><strong>{E(x["n"])}</strong><div class="bar"><i style="width:{max(x["e"]/mx*100,1.5):.1f}%"></i></div><span>{f(x["e"])} €, para unos {sum(x["p"])} proyectos ({", ".join(f"{n} de Strand {k+1}" for k,n in enumerate(x["p"]) if n)})</span></li>'.replace('para unos 1 proyectos','para un proyecto').replace('(1 de Strand 1)','(Strand 1)') for x in A['presupuesto'])
     return f'''<h3>La convocatoria {A['ano']}, de principio a fin</h3><div class="comp" data-w="calendario" data-cierre="{A['cierre']}"><p class="faltan" role="status"></p><ol class="cal">{cal}</ol></div>
 <h3>Dónde están los 100 puntos</h3><p>El ancho de cada bloque equivale a sus puntos. Toca uno.</p><div class="comp" data-w="criterios"><div class="cri" role="group" aria-label="Criterios de evaluación">{cri}</div><div class="ficha-s una" aria-live="polite"></div><p>Hacen falta al menos <strong>60 puntos</strong> en total y la mitad en cada criterio.</p></div>
-<h3>Cuánto dinero hay para nuestra región</h3><div class="comp"><ul class="pre">{pre}</ul><p>Es un presupuesto indicativo y puede ampliarse. Los proyectos que unen varias regiones se presentan en un tema aparte.</p></div>{fuente(A['fuente_eacea'])}'''
+<h3>Cuánto dinero hay para nuestra región</h3><div class="comp"><ul class="pre">{pre}</ul><p>Es un presupuesto indicativo y puede ampliarse. Los proyectos que unen varias regiones se presentan en un tema aparte.</p></div>{caribe(4)}{fuente(A['fuente_eacea'])}'''
 
 def calc():
     st=''.join(f'<option value="{x["n"]}">Strand {x["n"]}: de {x["a"]:,} a {x["b"]:,} €</option>' for x in A['strands'])

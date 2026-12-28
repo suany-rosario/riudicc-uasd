@@ -3078,7 +3078,13 @@
     "b": 1000000
    }
   ],
-  "tasa": 90
+  "tasa": 90,
+  "caribe": {
+   "titulo": "Si tu universidad está en el Caribe",
+   "1": "<p>Puedes presentar propuestas a los <strong>tres strands</strong>. Lo que cambia cada año es el presupuesto previsto y con quién compites. En 2027, los fondos de la Región 11 están previstos para un proyecto de Strand 1, aunque pueden trasladarse a otro strand. Con socios de América Latina, el proyecto es interregional y compite por otro presupuesto. Las cifras están en el <a href=\"modulo-4.html#explora\">Módulo 4</a>.</p>",
+   "2": "<p>Con quién te unes decide con quién compites.</p><p><strong>Con socios no europeos solo del Caribe,</strong> compites en la Región 11, que en 2027 tiene presupuesto para un proyecto.</p><p><strong>Si sumas socios de América Latina,</strong> el proyecto es interregional y compite por otro presupuesto. Las cifras están en el <a href=\"modulo-4.html#explora\">Módulo 4</a>.</p>",
+   "4": "<p>Puedes presentar propuestas a los tres strands. Lo que cambia cada año es el presupuesto previsto y con quién compites.</p><p><strong>Con socios no europeos solo del Caribe,</strong> compites en la Región 11. En 2027 hay 668,866 € para un proyecto, previsto en Strand 1. EACEA puede trasladar fondos entre strands, así que también se aceptan propuestas de Strand 2 y 3, con menos certeza.</p><p><strong>Si sumas socios de América Latina,</strong> el proyecto es interregional y compite por otro presupuesto, con fondos previstos en los tres strands: 10,405,000 € para unos 15 proyectos de todo el mundo.</p><p>Son cifras indicativas y pueden cambiar en marzo de 2027.</p>"
+  }
  },
  "galaxia": [
   {

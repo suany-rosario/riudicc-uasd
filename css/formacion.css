@@ -352,3 +352,6 @@
 .sec:has(>.pleg){padding-block:12px}.sec:has(>.pleg)+.franja{margin-top:28px}
 .banda{scroll-margin-top:0}
 }
+
+/* Aviso destacado: condiciones que cambian la decisión */
+.ojo{background:var(--pi);border-radius:12px;padding:18px 22px;display:grid;gap:10px;margin:18px 0}.fa .ojo h4{font:700 18px/1.3 var(--f-display);color:var(--m);margin:0}
