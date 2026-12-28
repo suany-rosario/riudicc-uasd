@@ -332,12 +332,14 @@ def metadatos(l,arch):
 def acerca(l):
     x=D['acerca'][l]; li=lambda z:''.join(f'<li>{E(t)}</li>' for t in z)
     idi=''.join(f'<li><a href="{v["arch"]}" lang="{k}" hreflang="{k}"{" aria-current=page" if k==l else ""}>{n}</a></li>' for (k,v),n in zip(D['acerca'].items(),('Español','English','Italiano')))
+    fic=lambda n:f'<section><h2>{x["g"][n]}</h2><dl class="fic">'+''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in x['f']['ab'[n]])+'</dl></section>'
     c=f'''<main id="contenido" class="acerca lim sec"><ul class="idi">{idi}</ul><h1>{E(x['titulo'])}</h1><p class="ent">{E(x['ent'])}</p><p class="acc"><a class="b1" href="index.html">{x['ir']}</a></p>
-<section class="aut"><h2>{x['autora']['h']}</h2><p>{x['autora']['p']}</p><ul>{li(x['autora']['li'])}</ul><p>{x['autora']['z']}</p></section>
-<div class="det">{''.join(f'<section><h2>{a}</h2><p>{b}</p></section>' for a,b in x['bl'])}</div>
+{fic(0)}
+<section><h2>{x['bl'][1][0]}</h2><p>{x['bl'][1][1]}</p></section>
 <section><h2>{x['act']}</h2>{''.join(f'<p>{t}</p>' for t in x['act_p'])}<div class="dosl"><div><h3>{x['cambia']}</h3><ul>{li(x['cambia_l'])}</ul></div><div><h3>{x['dura']}</h3><ul>{li(x['dura_l'])}</ul></div></div><p class="ojo">{E(x['act_f'])}</p></section>
 <section><h2 id="hCoh">{x['res']}</h2><table class="coh" aria-labelledby="hCoh"><thead><tr>{''.join(f'<th scope="col">{t}</th>' for t in x['coh']['h'])}</tr></thead><tbody>{''.join(f'<tr><th scope="row"><b>{n}. {E(m)}</b>{E(r)}</th><td data-t="{x["coh"]["h"][1]}">{E(a)}</td><td data-t="{x["coh"]["h"][2]}">{E(b)}</td></tr>' for n,(m,r,(a,b)) in enumerate(zip(x['mod_l'],x['res_l'],x['coh']['f']),1))}</tbody></table></section>
-{''.join(f'<section><h2>{t}</h2><dl class="fic">'+''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in x['f'][k])+'</dl></section>' for t,k in zip(x['g'],'ab'))}{f'<p class="nota">{x["nota"]}</p>' if x['nota'] else ''}</main>'''
+{fic(1)}
+<section class="aut"><h2>{x['autora']['h']}</h2><p>{x['autora']['p']}</p><ul>{li(x['autora']['li'])}</ul><p>{x['autora']['z']}</p><p>{x['bl'][0][1]}</p></section>{f'<p class="nota">{x["nota"]}</p>' if x['nota'] else ''}</main>'''
     return pagina((C['titulo']+' | '+x['titulo'] if l=='es' else x['titulo']+' | RIUDICC-UASD'),x['ent'],c,'../../',False,None,(FA,CU,(x['mi'],None)),l,metadatos(l,x['arch']))
 
 def catalogo():
