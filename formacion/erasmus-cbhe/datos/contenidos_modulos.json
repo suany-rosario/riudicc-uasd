@@ -1,6 +1,6 @@
 {
  "curso": {
-  "titulo": "Cómo participar en proyectos Erasmus+",
+  "titulo": "Cómo participar en proyectos Erasmus+ CBHE",
   "bienvenida": {
    "dur": "1:17",
    "mp4": "videos/bienvenida.mp4"
@@ -19,7 +19,7 @@
    "n": 1,
    "slug": "modulo-1",
    "corto": "Qué es CBHE",
-   "titulo": "¿Qué es CBHE y dónde encaja tu universidad?",
+   "titulo": "Comprender CBHE e identificar oportunidades",
    "min": 20,
    "llevas": "Una necesidad de tu universidad y la línea que mejor le corresponde",
    "color": "#9EC438",
@@ -29,7 +29,7 @@
    "n": 2,
    "slug": "modulo-2",
    "corto": "Socios",
-   "titulo": "Consorcios y búsqueda de socios internacionales",
+   "titulo": "Identificar socios y construir un consorcio",
    "min": 25,
    "llevas": "El perfil de tu institución en español e inglés",
    "color": "#6EAEAA",
@@ -39,7 +39,7 @@
    "n": 3,
    "slug": "modulo-3",
    "corto": "Tu institución",
-   "titulo": "Preparación institucional para participar en Erasmus+",
+   "titulo": "Preparar tu universidad para participar",
    "min": 30,
    "llevas": "Una lista de verificación para hablar con tu administración",
    "color": "#E7625F",
@@ -49,7 +49,7 @@
    "n": 4,
    "slug": "modulo-4",
    "corto": "La propuesta",
-   "titulo": "Anatomía de una propuesta y dónde descargar las plantillas",
+   "titulo": "Estructurar una propuesta CBHE",
    "min": 35,
    "llevas": "Una matriz que une necesidad, actividades y resultados",
    "color": "#F5C549",
@@ -59,7 +59,7 @@
    "n": 5,
    "slug": "modulo-5",
    "corto": "Nota conceptual",
-   "titulo": "Tu primer paso: de la idea a la nota conceptual",
+   "titulo": "Elaborar tu primera nota conceptual",
    "min": 60,
    "llevas": "Una nota conceptual de una o dos páginas",
    "color": "#6CC5EE",
@@ -3434,6 +3434,10 @@
      [
       "Certificado",
       "No otorga certificado ni créditos"
+     ],
+     [
+      "Evaluación",
+      "Autoevaluación, sin nota"
      ]
     ],
     "b": [
@@ -3443,7 +3447,7 @@
      ],
      [
       "Cómo citar",
-      "Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+</cite> (versión 1.1) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/"
+      "Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+ CBHE</cite> (versión 1.1) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/"
      ],
      [
       "Versión",
@@ -3465,11 +3469,11 @@
     "Redactar una nota conceptual y revisarla con una rúbrica."
    ],
    "mod_l": [
-    "¿Qué es CBHE y dónde encaja tu universidad?",
-    "Consorcios y búsqueda de socios internacionales",
-    "Preparación institucional para participar en Erasmus+",
-    "Anatomía de una propuesta y dónde descargar las plantillas",
-    "Tu primer paso: de la idea a la nota conceptual"
+    "Comprender CBHE e identificar oportunidades",
+    "Identificar socios y construir un consorcio",
+    "Preparar tu universidad para participar",
+    "Estructurar una propuesta CBHE",
+    "Elaborar tu primera nota conceptual"
    ],
    "bl": [
     [
@@ -3495,12 +3499,41 @@
      "Revisó y aprobó cada versión."
     ],
     "z": "Parte de su experiencia en cooperación internacional y de <a href=\"https://riudicc.github.io/\" target=\"_blank\" rel=\"noopener\">RIUDICC</a>, proyecto Erasmus+ 101178033, cofinanciado por la Unión Europea."
+   },
+   "coh": {
+    "h": [
+     "Módulo y resultado",
+     "Qué haces",
+     "Cómo lo compruebas"
+    ],
+    "f": [
+     [
+      "Compara las tres líneas y resuelve el caso",
+      "Página 1 de la bitácora y autoevaluación"
+     ],
+     [
+      "Arma un consorcio y completa tu perfil institucional",
+      "Perfil (PIF) y autoevaluación"
+     ],
+     [
+      "Recorre los registros y los papeles",
+      "Lista de verificación y autoevaluación"
+     ],
+     [
+      "Une la cadena, de la necesidad a los resultados",
+      "Matriz y autoevaluación"
+     ],
+     [
+      "Escribe tu nota y compárala con el ejemplo",
+      "Rúbrica de cuatro criterios y autoevaluación"
+     ]
+    ]
    }
   },
   "en": {
    "arch": "about.html",
    "mi": "About the course",
-   "titulo": "How to take part in Erasmus+ projects",
+   "titulo": "How to take part in Erasmus+ CBHE projects",
    "ent": "A free, open pilot course in Spanish on Erasmus+ Capacity Building in Higher Education (CBHE).",
    "act": "One edition per call",
    "act_p": [
@@ -3532,11 +3565,11 @@
     "Write a concept note and review it with a rubric."
    ],
    "mod_l": [
-    "What CBHE is and where your university fits in",
-    "Consortia and the search for international partners",
-    "Getting your institution ready for Erasmus+",
-    "Anatomy of a proposal and where to find the templates",
-    "Your first step: from idea to concept note"
+    "Understanding CBHE and identifying opportunities",
+    "Identifying partners and building a consortium",
+    "Preparing your university to take part",
+    "Structuring a CBHE proposal",
+    "Writing your first concept note"
    ],
    "f": {
     "a": [
@@ -3567,6 +3600,10 @@
      [
       "Certificate",
       "No certificate or credits are awarded"
+     ],
+     [
+      "Assessment",
+      "Self-assessment, not graded"
      ]
     ],
     "b": [
@@ -3576,7 +3613,7 @@
      ],
      [
       "How to cite",
-      "Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+</cite> (versión 1.1) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/"
+      "Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+ CBHE</cite> (versión 1.1) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/"
      ],
      [
       "Version",
@@ -3614,12 +3651,41 @@
      "She reviewed and approved every version."
     ],
     "z": "The course starts from her experience in international cooperation and from <a href=\"https://riudicc.github.io/\" target=\"_blank\" rel=\"noopener\">RIUDICC</a>, Erasmus+ project 101178033, co-funded by the European Union."
+   },
+   "coh": {
+    "h": [
+     "Module and outcome",
+     "What you do",
+     "How you check it"
+    ],
+    "f": [
+     [
+      "Compare the three strands and solve the case",
+      "Workbook page 1 and self-assessment"
+     ],
+     [
+      "Build a consortium and complete your institutional profile",
+      "Profile (PIF) and self-assessment"
+     ],
+     [
+      "Go through the registrations and roles",
+      "Checklist and self-assessment"
+     ],
+     [
+      "Link the chain, from need to results",
+      "Matrix and self-assessment"
+     ],
+     [
+      "Write your note and compare it with the example",
+      "Rubric with four criteria and self-assessment"
+     ]
+    ]
    }
   },
   "it": {
    "arch": "informazioni.html",
    "mi": "Informazioni sul corso",
-   "titulo": "Come partecipare ai progetti Erasmus+",
+   "titulo": "Come partecipare ai progetti Erasmus+ CBHE",
    "ent": "Un corso pilota in spagnolo, aperto e gratuito, sull’azione Erasmus+ Capacity Building in Higher Education (CBHE).",
    "act": "Un’edizione per ogni bando",
    "act_p": [
@@ -3651,11 +3717,11 @@
     "Scrivere una nota concettuale e rivederla con una rubrica."
    ],
    "mod_l": [
-    "Che cos’è CBHE e quale ruolo può avere la tua università",
-    "Consorzi e ricerca di partner internazionali",
-    "Preparazione istituzionale per partecipare a Erasmus+",
-    "Anatomia di una proposta e dove scaricare i modelli",
-    "Il primo passo: dall’idea alla nota concettuale"
+    "Comprendere CBHE e individuare opportunità",
+    "Individuare i partner e costruire un consorzio",
+    "Preparare la tua università a partecipare",
+    "Strutturare una proposta CBHE",
+    "Scrivere la tua prima nota concettuale"
    ],
    "f": {
     "a": [
@@ -3686,6 +3752,10 @@
      [
       "Certificato",
       "Non rilascia certificati né crediti"
+     ],
+     [
+      "Valutazione",
+      "Autovalutazione, senza voto"
      ]
     ],
     "b": [
@@ -3695,7 +3765,7 @@
      ],
      [
       "Come citare",
-      "Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+</cite> (versión 1.1) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/"
+      "Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+ CBHE</cite> (versión 1.1) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/"
      ],
      [
       "Versione",
@@ -3733,6 +3803,35 @@
      "Ha rivisto e approvato ogni versione."
     ],
     "z": "Il corso parte dalla sua esperienza nella cooperazione internazionale e da <a href=\"https://riudicc.github.io/\" target=\"_blank\" rel=\"noopener\">RIUDICC</a>, progetto Erasmus+ 101178033, cofinanziato dall’Unione europea."
+   },
+   "coh": {
+    "h": [
+     "Modulo e risultato",
+     "Che cosa fai",
+     "Come lo verifichi"
+    ],
+    "f": [
+     [
+      "Confronta i tre Strand e risolvi il caso",
+      "Pagina 1 del quaderno e autovalutazione"
+     ],
+     [
+      "Costruisci un consorzio e completa il profilo istituzionale",
+      "Profilo (PIF) e autovalutazione"
+     ],
+     [
+      "Percorri le registrazioni e i ruoli",
+      "Lista di controllo e autovalutazione"
+     ],
+     [
+      "Unisci la catena, dal bisogno ai risultati",
+      "Matrice e autovalutazione"
+     ],
+     [
+      "Scrivi la tua nota e confrontala con l’esempio",
+      "Rubrica con quattro criteri e autovalutazione"
+     ]
+    ]
    }
   }
  }

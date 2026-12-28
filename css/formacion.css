@@ -230,12 +230,11 @@
 .ley button:hover{border-color:var(--a)}.ley [aria-pressed=true]{border-color:var(--m)}
 .ley i{width:16px;height:16px;border-radius:50%}
 .gal{background:#1D1846;border-radius:18px;overflow:hidden;color:#fff}
-.cielo{position:relative;aspect-ratio:1000/420}
-.cielo svg{position:absolute;inset:0;width:100%;height:100%}
-.lz path{stroke-width:2;opacity:.55}.cielo .num{font:800 20px var(--f-display);text-anchor:middle;fill:var(--p)}
-.est button{position:absolute;transform:translate(-50%,-12px);display:grid;justify-items:center;gap:1px;min-width:48px;min-height:44px;font:600 14.5px/1.2 var(--f-body);color:#fff;background:none;border:0;padding:4px 6px;cursor:pointer;border-radius:8px}
+.cielo{padding:24px clamp(14px,3vw,32px);background:radial-gradient(#fff8 1px,transparent 1.6px) 0 0/47px 61px,radial-gradient(#fff5 1.4px,transparent 2px) 21px 33px/83px 71px}
+.gal .est{display:flex;flex-wrap:wrap;gap:10px}
+.est button{display:flex;align-items:center;gap:9px;min-height:44px;font:600 16px/1.2 var(--f-body);color:#fff;background:#342F59;border:0;padding:9px 14px;cursor:pointer;border-radius:8px}
 .est i{width:14px;height:14px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px rgba(255,255,255,.16);transition:transform .25s}
-.est button:hover i,.est [aria-pressed=true] i{transform:scale(1.6)}.est [aria-pressed=true]{background:rgba(255,255,255,.14)}
+.est button:hover i,.est [aria-pressed=true] i{transform:scale(1.6)}.est [aria-pressed=true]{background:#59557A}
 .gal :focus-visible{outline-color:#fff}
 .def{background:var(--p);padding:20px clamp(18px,3vw,32px);display:grid;gap:4px;min-height:132px;align-content:start}
 .def strong{font:700 21px/1.3 var(--f-display)}.fa main .def a{color:#CFE9F7;font-weight:700}
@@ -296,9 +295,6 @@
  .aros text{font-size:20px}
  .dosc{grid-template-columns:minmax(0,1fr)}
  .cri{flex-wrap:wrap}.cri button{flex:1 1 40%!important;min-height:108px}
- .cielo{aspect-ratio:auto;padding:18px 14px;background:radial-gradient(#fff8 1px,transparent 1.6px) 0 0/47px 61px,radial-gradient(#fff5 1.4px,transparent 2px) 21px 33px/83px 71px}.cielo svg{display:none}
- .est{display:flex;flex-wrap:wrap;gap:8px}
- .est button{position:static;transform:none;display:flex;align-items:center;gap:9px;padding:9px 14px;background:rgba(255,255,255,.1);font-size:16px}
  .cielo2 text{font-size:0}.cielo2 [data-id] circle{r:20px}
  .guia{padding:14px;gap:14px}.guia img{width:84px}
 }
@@ -331,7 +327,6 @@
 #comprende{border-bottom:0;padding-bottom:0}
 .aglo a{font-weight:700}
 #glosario{scroll-margin-top:0}
-@media(min-width:601px){.est .arr{transform:translate(-50%,calc(-100% + 12px));align-content:end}.est .arr i{order:1}}
 
 /* Portada: ruta rápida y secciones plegables en el teléfono */
 #diagnostico+.dos{padding-bottom:clamp(28px,4vw,44px)}
@@ -380,3 +375,6 @@
 .acerca .det{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}.acerca .det section{align-content:start;padding:20px 22px;border:1px solid var(--g);border-top:4px solid var(--m);border-radius:10px}.fa .acerca .det h2{font-size:19px}
 .acerca .aut{padding:22px 24px;border-radius:10px;background:var(--f2,transparent);border:1px solid var(--g);border-left:6px solid var(--m)}
 .acerca .det{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}
+.coh{width:100%;border-collapse:collapse;font-size:16px;line-height:1.5}.coh th,.coh td{text-align:left;vertical-align:top;padding:12px 16px 12px 0;border-top:1px solid var(--g);font-weight:400}.coh thead th{font-weight:700;color:var(--m);border-top:0}.coh tbody th{width:46%}.coh b{display:block;color:var(--m)}
+@media(max-width:600px){.coh thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}.coh tr,.coh tbody th,.coh td{display:block;width:auto}.coh tr{border-top:1px solid var(--g);padding:10px 0}.coh tbody th,.coh td{border:0;padding:4px 0}.coh td::before{content:attr(data-t)": ";font-weight:700;color:var(--m)}}
+.fa .coh th{text-transform:none;letter-spacing:0;font-size:16px;line-height:1.5;color:var(--t);background:none}.fa .coh thead th{color:var(--m);font-weight:700}

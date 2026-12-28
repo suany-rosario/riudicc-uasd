@@ -73,7 +73,7 @@ def peso(ruta):
 def ruta():
     s=''
     for m in MODS:
-        dentro=f'''<img src="img/tramo-{m['n']}.webp" alt="" width="816" height="690"><span class="tx"><small>Módulo {m['n']} · {m['min']} min</small><strong>{E(m['titulo'])}</strong><span>Te llevas: {E(m['llevas'][0].lower()+m['llevas'][1:])}.</span></span>'''
+        dentro=f'''<img src="img/tramo-{m['n']}.webp" alt="" width="816" height="690"><span class="tx"><small>Módulo {m['n']} · {m['min']} min</small><strong>{E(m['titulo'])}</strong><span>Al finalizar tendrás: {E(m['llevas'][0].lower()+m['llevas'][1:])}.</span></span>'''
         s+='<li>'+(f'<a href="{m["slug"]}.html">{dentro}</a>' if m['listo'] else f'<div class="montaje">{dentro}</div>')+'</li>'
     return f'<ol class="ruta">{s}</ol>'
 
@@ -83,13 +83,13 @@ def resumen(m,d):
     via=f'M{pts[0][0]:.0f} {pts[0][1]}'+''.join(f'C{(a[0]+b[0])/2:.0f} {a[1]} {(a[0]+b[0])/2:.0f} {b[1]} {b[0]:.0f} {b[1]}' for a,b in zip(pts,pts[1:]))
     li=''.join(f'<li class="k{i+1}" style="--y:{x["alto"]}"><svg aria-hidden="true" viewBox="0 0 91.5 106"><use href="#gl"/></svg><div><strong>{E(x["t"])}</strong><span>{E(x["x"])}</span></div></li>' for i,x in enumerate(r['globos']))
     return f'''<section class="banda" id="resumen" aria-labelledby="res" style="--n:{n}">{GLOBO}<h2 id="res"><small>En resumen</small> {E(r['titulo'])}</h2><div class="escena"><svg class="cerros" aria-hidden="true" viewBox="0 0 1000 200" preserveAspectRatio="none"><path fill="#4F97C8" d="M0 110C120 40 210 60 330 105S560 60 700 90S900 20 1000 70V200H0z"/><path fill="#0B4A86" d="M0 140C160 90 260 130 420 135S720 95 1000 125V200H0z"/><path fill="#9EC438" d="M0 158C200 140 330 165 520 158S820 140 1000 160V200H0z"/><path fill="#29235B" d="M0 182C220 168 420 190 600 182S880 172 1000 184V201H0z"/></svg><svg class="via-r" aria-hidden="true" viewBox="0 0 1000 196" preserveAspectRatio="none"><path d="{via}"/></svg><ol>{li}</ol></div></section>'''
-PASOS=[('mira','Mira','Un video de unos tres minutos, con su transcripción.'),('comprende','Comprende','Una explicación breve, la guía en PDF, enlaces de la Comisión Europea y un resumen gráfico.'),('explora','Explora','Tres preguntas rápidas y una infografía que cambia con lo que eliges.'),('aplica','Aplica','Un caso o una revisión, y una página de tu bitácora.'),('comprueba','Comprueba','Una autoevaluación con explicación en cada respuesta.')]
+PASOS=[('mira','Mira','Observa el video, de unos tres minutos, o lee su transcripción.'),('comprende','Comprende','Lee la explicación y consulta la guía y los recursos oficiales.'),('explora','Explora','Responde tres preguntas y explora la infografía interactiva.'),('aplica','Aplica','Resuelve el caso y registra tus avances en la bitácora.'),('comprueba','Comprueba','Completa la autoevaluación y lee la explicación de cada respuesta.')]
 
 def cred(largo=False):
     bio='''<h2>Sobre la autora</h2><p><strong>Suany Rosario</strong> es docente investigadora de la Universidad Autónoma de Santo Domingo y tiene experiencia en proyectos de cooperación internacional. Participa en RIUDICC, donde impulsa este portal y su formación abierta.</p>''' if largo else ''
     return f'''<section class="cred" id="creditos">{bio}<h2>Créditos</h2><p><a href="acerca.html">Detrás del curso</a> · <a href="about.html" lang="en" hreflang="en">About this course</a> · <a href="informazioni.html" lang="it" hreflang="it">Informazioni sul corso</a></p><p>Autora: <strong>Suany Rosario</strong>, RIUDICC-UASD. Versión 1.1, diciembre de 2026.</p>
 <p>Dirección, recopilación de datos, coordinación editorial, diseño académico, desarrollo y presentación: Suany Rosario. Presenta el curso con un avatar digital de su imagen y su voz, creado en HeyGen. La autora contó con el apoyo de recursos de inteligencia artificial generativa.</p>
-<p><strong>Cómo citar:</strong> Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+</cite> (versión 1.1) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/</p>
+<p><strong>Cómo citar:</strong> Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+ CBHE</cite> (versión 1.1) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/</p>
 <h2 id="licencia">Licencia</h2><p>Los textos, guías, plantillas y actividades originales de este curso se publican con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="license noopener">Creative Commons Atribución 4.0 Internacional (CC BY 4.0)</a>. Puedes copiarlos, compartirlos, traducirlos y adaptarlos si citas a la autora, enlazas la licencia e indicas los cambios, sin dar a entender que la autora o RIUDICC avalan tu versión.</p><p>Quedan fuera los logos institucionales, el emblema de la Unión Europea y los documentos enlazados de otras entidades. La licencia no autoriza a usar la imagen ni la voz de la autora para crear contenido nuevo. La versión oficial es la publicada en este portal.</p>
 <p>Es una propuesta de formación abierta de RIUDICC-UASD, basada en fuentes oficiales de acceso público y con casos ficticios. No otorga certificado ni garantiza financiación. Para participar en una convocatoria rigen la Guía del programa y los documentos oficiales vigentes.</p>
 <details class="mas"><summary>Privacidad</summary><p>El curso no pide registro. Lo que escribes en la bitácora se queda en tu navegador y solo se guarda si lo marcas. También se guardan ahí los módulos que marcas como terminados y el modo claro u oscuro que elijas.</p><p>La encuesta final es voluntaria y no pide tu nombre. Las respuestas se guardan en Tally, un servicio externo, y se usan para mejorar el curso.</p></details>
@@ -98,7 +98,7 @@ def cred(largo=False):
 def rapida():
     d=[(m,D['detalle'][m['slug']]['video']['dur']) for m in MODS]; t=round(sum(int(a)*60+int(b) for _,x in d for a,b in [x.split(':')])/60)
     li=''.join(f'<li style="--c:{m["color"]}"><strong>{m["n"]}. {E(m["corto"])}</strong><span><a href="{m["slug"]}.html#mira" aria-label="Video, {x} min, Módulo {m["n"]}">Video, {x} min</a><a href="{m["slug"]}.html#resumen" aria-label="Resumen, Módulo {m["n"]}">Resumen</a></span></li>' for m,x in d)
-    return f'''<section class="lim" id="ruta-rapida"><details class="mas rap"><summary>¿Tienes poco tiempo? Ruta rápida: {t} minutos de video y cinco resúmenes</summary><p>Para conocer lo fundamental. Las actividades y las guías te esperan en cada módulo.</p><ol>{li}</ol></details></section>'''
+    return f'''<section class="lim" id="ruta-rapida"><details class="mas rap"><summary>Ruta breve: {t} minutos de video y cinco resúmenes</summary><p>Para conocer lo fundamental. Las actividades y las guías te esperan en cada módulo.</p><ol>{li}</ol></details></section>'''
 
 def inicio():
     pri=next(m for m in MODS if m['listo'])
@@ -106,18 +106,18 @@ def inicio():
     glo=''.join(f'<div><dt>{E(a)}</dt><dd>{E(b)}</dd></div>' for a,b in D['glosario'])
     c=f'''<main id="contenido" class="inicio">
 <section class="hero-c"><div class="lim"><div><h1>{E(C['titulo'])}</h1>
-<p class="ent">Aprende a encontrar socios, preparar a tu universidad y escribir tu primera nota conceptual para CBHE, la acción de Erasmus+ que fortalece universidades.</p>
+<p class="ent">Aprende a identificar oportunidades, buscar socios, preparar a tu universidad y elaborar tu primera nota conceptual para CBHE, la acción de Erasmus+ que desarrolla capacidades en la educación superior.</p>
 <p class="datos">Curso en español · cinco módulos · cada uno de {min(m['min'] for m in MODS)} a {max(m['min'] for m in MODS)} minutos · gratis, sin registro y a tu ritmo</p>
 <p class="datos">Edición {A['ano']}. Se actualiza cada año, con la nueva convocatoria. <a href="acerca.html">Detrás del curso</a></p>
-<p class="acc"><a class="b1" href="{pri['slug']}.html">Empieza aquí: Módulo {pri['n']}, {pri['min']} minutos</a></p><p><a href="#diagnostico">Ver qué sabes ya</a></p></div>
+<p class="acc"><a class="b1" href="{pri['slug']}.html">Comenzar el Módulo {pri['n']} · {pri['min']} minutos</a></p><p><a href="#diagnostico">Hacer el diagnóstico inicial</a></p></div>
 <div>{video(C['bienvenida'],'Bienvenida al curso','img/cartel-0.webp')}<details class="mas"><summary>Leer la transcripción</summary>{''.join(f'<p>{E(x)}</p>' for x in C['guion'])}</details></div></div></section>
-<section class="tramo" aria-labelledby="hRuta"><h2 id="hRuta" class="sr-only">Los cinco módulos</h2>{ruta()}</section>
+<section class="tramo" aria-labelledby="hRuta"><h2 id="hRuta" class="sr-only">Ruta de aprendizaje</h2>{ruta()}</section>
 {rapida()}
 <section class="lim" id="resultados"><details class="mas rap"><summary>Qué sabrás hacer al terminar y cuánto tiempo lleva</summary><ul class="res">{''.join(f'<li>{E(x)}</li>' for x in D['curso_resultados'])}</ul><p>El curso completo lleva unas {round(sum(m['min'] for m in MODS)/60)} horas. Redactar tu nota con calma puede llevarte más tiempo.</p></details></section>
 <section class="lim sec" id="glosario"><h2>Glosario</h2><p class="ent2">PIC, LEAR, PIF, EU Login… Toca una sigla o un término para saber qué significa y en qué módulo aparece.</p>{galaxia()}<details class="mas"><summary>Ver todos los términos en una lista</summary><dl class="glo">{glo}</dl></details></section>
-<section class="lim sec"><details class="pleg" open><summary><h2>Cada módulo sigue el mismo camino</h2></summary><ol class="pasos">{pasos}</ol><p class="nota">Puedes saltarte pasos, repetirlos o usar solo la guía. Nada se califica.</p></details></section>
-<section class="franja" id="diagnostico"><div class="lim sec"><h2>Antes de empezar: ¿qué sabes ya?</h2><p class="ent2">Cinco preguntas voluntarias, una por módulo. Te dicen por dónde empezar y, al final del curso, te servirán para comparar.</p><details class="mas"><summary>Responder las cinco preguntas</summary>{preguntas(D['diagnostico'],'dx')}</details></div></section>
-<section class="lim sec dos"><div><h2>Para quién es</h2><p>Docentes, investigadores y personal de gestión de universidades de América Latina y el Caribe que quieren participar en un proyecto Erasmus+ y no saben por dónde empezar. No hace falta experiencia previa.</p></div><div><h2>Qué necesitas</h2><p>Un navegador y una idea, aunque sea pequeña. Si aún no la tienes, puedes trabajar con el caso ficticio de la Universidad Horizonte del Caribe. No escribas datos personales, bancarios ni confidenciales.</p></div></section>
+<section class="lim sec"><details class="pleg" open><summary><h2>Cómo trabajar en cada módulo</h2></summary><ol class="pasos">{pasos}</ol><p class="nota">Puedes saltarte pasos, repetirlos o usar solo la guía. Las actividades son de autoevaluación y no llevan nota.</p></details></section>
+<section class="franja" id="diagnostico"><div class="lim sec"><h2>Diagnóstico inicial</h2><p class="ent2">Cinco preguntas voluntarias, una por módulo. Te dicen por dónde empezar y, al final del curso, te servirán para comparar.</p><details class="mas"><summary>Responder las cinco preguntas</summary>{preguntas(D['diagnostico'],'dx')}</details></div></section>
+<section class="lim sec dos"><div><h2>¿A quién se dirige?</h2><p>Docentes, investigadores y personal de gestión de universidades de América Latina y el Caribe que quieren participar en un proyecto Erasmus+ y no saben por dónde empezar. No hace falta experiencia previa.</p></div><div><h2>¿Qué necesitas para comenzar?</h2><p>Un navegador y una idea, aunque sea pequeña. Si aún no la tienes, puedes trabajar con el caso ficticio de la Universidad Horizonte del Caribe. No escribas datos personales, bancarios ni confidenciales.</p></div></section>
 <div class="lim">{cred(True)}</div>
 </main>'''
     return pagina(C['titulo']+' | RIUDICC-UASD','Curso abierto y gratuito de autoaprendizaje sobre proyectos Erasmus+ CBHE: cinco módulos con video, guía, actividades y autoevaluación.',c,'../../',True,dict(q=dict(dx=D['diagnostico']),glosario=dict((a,b) for a,b in D['glosario'])),(FA,('Curso Erasmus+',None)),'es',metadatos('es','index.html'))
@@ -244,19 +244,9 @@ def calc():
 <div class="reparto" aria-hidden="true"><i></i><u></u></div><div class="ficha-s" aria-live="polite"></div></div><p class="aviso">Cálculo orientativo de {A['ano']}. La autoridad que concede la subvención fija el importe final.</p>{fuente(A['fuente_eacea'])}'''
 
 def galaxia():
-    import math
-    g=dict((a,b) for a,b in D['glosario']); est=''; lin=''; nom=''; pos={1:(150,150),2:(390,105),3:(640,150),4:(860,120),5:(790,330)}; alt={1:(130,330)}
-    P=[(150,140),(345,300),(530,140),(735,300),(905,140)]
-    polvo=''.join(f'<circle cx="{(i*193)%1000}" cy="{(i*89+17)%420}" r="{.8+(i%4)*.5}"/>' for i in range(110))
-    for (cx,cy),k in zip(P,D['galaxia']):
-        n=len(k['e']); pts=[]
-        for i,e in enumerate(k['e']):
-            a=-math.pi/2+i*2*math.pi/n+(.35 if k['n']%2 else -.2); r=78 if n>2 else 66
-            pts.append((cx+r*math.cos(a)*1.12,cy+r*.86*math.sin(a),e,' class="arr"' if math.sin(a)<-.6 else ''))
-        lin+=f'<g stroke="{k["c"]}">'+''.join(f'<path d="M{cx} {cy}L{x:.0f} {y:.0f}"/>' for x,y,*_ in pts)+'</g>'
-        nom+=f'<circle cx="{cx}" cy="{cy}" r="21" fill="{k["c"]}"/><text x="{cx}" y="{cy+7}" class="num">{k["n"]}</text>'
-        est+=''.join(f'<button type="button"{u} data-t="{E(e)}" data-m="{k["n"]}" aria-pressed="false" style="left:{x/10:.1f}%;top:{y/4.2:.1f}%;--c:{k["c"]}"><i></i>{E(e)}</button>' for x,y,e,u in pts)
-    return f'''<div class="gal" data-w="galaxia"><div class="cielo"><svg viewBox="0 0 1000 420" aria-hidden="true"><g fill="#fff" opacity=".55">{polvo}</g><g class="lz">{lin}</g>{nom}</svg><div class="est" role="group" aria-label="Términos del curso">{est}</div></div><div class="def" aria-live="polite"></div></div>'''
+    # Los términos salen en el orden de los módulos; el color indica el módulo
+    est=''.join(f'<button type="button" data-t="{E(e)}" data-m="{k["n"]}" aria-pressed="false" style="--c:{k["c"]}"><i></i>{E(e)}</button>' for k in D['galaxia'] for e in k['e'])
+    return f'''<div class="gal" data-w="galaxia"><div class="cielo"><div class="est" role="group" aria-label="Términos del curso">{est}</div></div><div class="def" aria-live="polite"></div></div>'''
 
 EXPLORA={'modulo-1':explora_1,'modulo-2':explora_2,'modulo-3':explora_3,'modulo-4':explora_4,'modulo-5':explora_5}
 
@@ -346,8 +336,7 @@ def acerca(l):
 <section class="aut"><h2>{x['autora']['h']}</h2><p>{x['autora']['p']}</p><ul>{li(x['autora']['li'])}</ul><p>{x['autora']['z']}</p></section>
 <div class="det">{''.join(f'<section><h2>{a}</h2><p>{b}</p></section>' for a,b in x['bl'])}</div>
 <section><h2>{x['act']}</h2>{''.join(f'<p>{t}</p>' for t in x['act_p'])}<div class="dosl"><div><h3>{x['cambia']}</h3><ul>{li(x['cambia_l'])}</ul></div><div><h3>{x['dura']}</h3><ul>{li(x['dura_l'])}</ul></div></div><p class="ojo">{E(x['act_f'])}</p></section>
-<section><h2>{x['res']}</h2><p>{x['res_i']}</p><ul>{li(x['res_l'])}</ul></section>
-<section><h2>{x['mod']}</h2><ol>{li(x['mod_l'])}</ol></section>
+<section><h2 id="hCoh">{x['res']}</h2><table class="coh" aria-labelledby="hCoh"><thead><tr>{''.join(f'<th scope="col">{t}</th>' for t in x['coh']['h'])}</tr></thead><tbody>{''.join(f'<tr><th scope="row"><b>{n}. {E(m)}</b>{E(r)}</th><td data-t="{x["coh"]["h"][1]}">{E(a)}</td><td data-t="{x["coh"]["h"][2]}">{E(b)}</td></tr>' for n,(m,r,(a,b)) in enumerate(zip(x['mod_l'],x['res_l'],x['coh']['f']),1))}</tbody></table></section>
 {''.join(f'<section><h2>{t}</h2><dl class="fic">'+''.join(f'<div><dt>{a}</dt><dd>{b}</dd></div>' for a,b in x['f'][k])+'</dl></section>' for t,k in zip(x['g'],'ab'))}{f'<p class="nota">{x["nota"]}</p>' if x['nota'] else ''}</main>'''
     return pagina((C['titulo']+' | '+x['titulo'] if l=='es' else x['titulo']+' | RIUDICC-UASD'),x['ent'],c,'../../',False,None,(FA,CU,(x['mi'],None)),l,metadatos(l,x['arch']))
 

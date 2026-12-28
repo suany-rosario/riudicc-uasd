@@ -12,7 +12,7 @@
  const imprime=t=>{const d=nuevo('div','imp'),[h,s,...r]=t.split('\n');d.append(nuevo('h1','',h),nuevo('p','',s),nuevo('pre','',r.join('\n').trim()));document.body.append(d);document.body.classList.add('imprime');
   const fin=()=>{d.remove();document.body.classList.remove('imprime');removeEventListener('afterprint',fin)};addEventListener('afterprint',fin);print()};
  const baja=(t,n,dice)=>{const a=nuevo('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/plain;charset=utf-8'}));a.download=n;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),2000);dice('Descarga iniciada.')};
- const CURSO='Cómo participar en proyectos Erasmus+ (RIUDICC-UASD)';
+ const CURSO='Cómo participar en proyectos Erasmus+ CBHE (RIUDICC-UASD)';
 
  const W={
  // Inicio: glosario interactivo
@@ -143,7 +143,7 @@
   });
   $$('form',R).forEach(f=>{if(!f.classList.contains('preg'))f.addEventListener('submit',e=>e.preventDefault())});
 
-  // «Ver qué sabes ya» abre el diagnóstico
+  // «Hacer el diagnóstico inicial» abre el diagnóstico
   const dg=$('#diagnostico details',R); if(dg)$$('a[href="#diagnostico"]',R).forEach(a=>a.addEventListener('click',()=>{dg.open=true}));
 
   // Los cinco pasos de la portada: abiertos en pantallas grandes, plegados en el teléfono
