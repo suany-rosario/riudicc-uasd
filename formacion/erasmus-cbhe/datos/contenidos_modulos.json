@@ -3372,7 +3372,7 @@
  ],
  "curso_resultados": [
   "Elegir la línea de CBHE que responde a una necesidad de tu universidad y justificarla.",
-  "Valorar posibles socios y preparar un primer contacto.",
+  "Valorar posibles socios y preparar el perfil de tu institución para un primer contacto.",
   "Comprobar los registros y las firmas que necesita tu institución.",
   "Reconocer las partes de una propuesta y comprobar que encajan.",
   "Redactar una nota conceptual y revisarla con una rúbrica."
@@ -3408,11 +3408,11 @@
    "ir": "Acceder al curso",
    "nota": "",
    "res_l": [
-    "Seleccionar y justificar una línea CBHE según una necesidad institucional.",
-    "Identificar socios potenciales y preparar un perfil institucional.",
-    "Identificar los requisitos institucionales de participación.",
-    "Relacionar necesidades, objetivos, actividades y resultados.",
-    "Elaborar y revisar una nota conceptual preliminar."
+    "Elegir la línea de CBHE que responde a una necesidad de tu universidad y justificarla.",
+    "Valorar posibles socios y preparar el perfil de tu institución para un primer contacto.",
+    "Comprobar los registros y las firmas que necesita tu institución.",
+    "Reconocer las partes de una propuesta y comprobar que encajan.",
+    "Redactar una nota conceptual y revisarla con una rúbrica."
    ],
    "mod_l": [
     "Comprender CBHE e identificar oportunidades",
@@ -3483,7 +3483,7 @@
     ],
     [
      "Dedicación",
-     "3 horas, cinco módulos"
+     "Unas 3 horas, cinco módulos"
     ],
     [
      "Acceso",
@@ -3602,11 +3602,11 @@
    "res_i": "By the end you will be able to:",
    "mod": "Modules",
    "res_l": [
-    "Select and justify a CBHE strand according to an institutional need.",
-    "Identify potential partners and prepare an institutional profile.",
-    "Identify the institutional requirements for participation.",
-    "Relate needs, objectives, activities and results.",
-    "Write and review a preliminary concept note."
+    "Choose the CBHE strand that meets a need at your university and justify it.",
+    "Assess possible partners and prepare your institution’s profile for a first contact.",
+    "Check the registrations and signatures your institution needs.",
+    "Recognise the parts of a proposal and check that they fit together.",
+    "Write a concept note and review it with a rubric."
    ],
    "mod_l": [
     "Understanding CBHE and identifying opportunities",
@@ -3679,7 +3679,7 @@
     ],
     [
      "Workload",
-     "3 hours, five modules"
+     "About 3 hours, five modules"
     ],
     [
      "Access",
@@ -3798,11 +3798,11 @@
    "res_i": "Al termine saprai:",
    "mod": "Moduli",
    "res_l": [
-    "Selezionare e motivare uno Strand CBHE in base a un bisogno istituzionale.",
-    "Individuare potenziali partner e preparare un profilo istituzionale.",
-    "Individuare i requisiti istituzionali di partecipazione.",
-    "Collegare bisogni, obiettivi, attività e risultati.",
-    "Elaborare e rivedere una nota concettuale preliminare."
+    "Scegliere lo Strand CBHE che risponde a un bisogno della tua università e motivarne la scelta.",
+    "Valutare possibili partner e preparare il profilo della tua istituzione per un primo contatto.",
+    "Verificare le registrazioni e le firme di cui ha bisogno la tua istituzione.",
+    "Riconoscere le parti di una proposta e verificare che siano coerenti tra loro.",
+    "Redigere una nota concettuale e rivederla con una rubrica."
    ],
    "mod_l": [
     "Comprendere CBHE e individuare opportunità",
@@ -3875,7 +3875,7 @@
     ],
     [
      "Impegno",
-     "3 ore, cinque moduli"
+     "Circa 3 ore, cinque moduli"
     ],
     [
      "Accesso",

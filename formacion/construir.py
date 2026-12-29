@@ -4,11 +4,36 @@ Uso, desde la raíz del repositorio:  python3 formacion/construir.py
 La cabecera y el pie se toman de index.html para que siempre coincidan con el portal."""
 import json,re,sys,html
 from pathlib import Path
+sys.dont_write_bytecode=True
+import traducir
 RAIZ=Path(__file__).resolve().parent.parent; CURSO=RAIZ/'formacion'/'erasmus-cbhe'
 D=json.loads((CURSO/'datos'/'contenidos_modulos.json').read_text(encoding='utf-8'))
 E=html.escape
 PORTAL=(RAIZ/'index.html').read_text(encoding='utf-8')
 MODS=D['modulos']; C=D['curso']
+# Idiomas del curso completo: el español y los que tengan traducción publicada (carpeta en/, it/…)
+IDIOMAS={'es':''}   # al publicar el inglés: 'en':'en/'
+NOMBRE=dict(es='Español',en='English',it='Italiano')
+if 'en' in IDIOMAS:
+    # Mientras no haya versión en inglés, estos textos dicen solo «en español»
+    for l,r in dict(es=[('Curso abierto y gratuito en español','Curso abierto y gratuito en español e inglés'),('"Idioma", "Español"','"Idioma", "Español e inglés"')],
+        en=[('taught in Spanish,','available in Spanish and English,'),('free, open online course in Spanish','free, open online course in Spanish and English'),('"Language", "Spanish"','"Language", "Spanish and English; videos and guides in Spanish"'),('Access the course (in Spanish)','Access the course')],
+        it=[('Corso aperto di RIUDICC-UASD, in spagnolo,','Corso aperto di RIUDICC-UASD, in spagnolo e inglese,'),('del corso online in spagnolo,','del corso online in spagnolo e inglese,'),('"Lingua", "Spagnolo"','"Lingua", "Spagnolo e inglese"'),('Accedere al corso (in spagnolo)','Accedere al corso (in spagnolo e inglese)')]).items():
+        t=json.dumps(D['acerca'][l],ensure_ascii=False)
+        for a,b in r:
+            if a not in t: sys.exit(f'No encuentro «{a}» en acerca/{l}')
+            t=t.replace(a,b)
+        D['acerca'][l]=json.loads(t)
+EN_ES='en español'+(' e inglés' if 'en' in IDIOMAS else '')
+def boton(arch,lang):
+    # arch: nombre de la página del curso, o {idioma: página} si cada idioma tiene su archivo
+    v=arch if isinstance(arch,dict) else {l:r+arch for l,r in IDIOMAS.items()}
+    if len(v)<2: return ''
+    o=''.join(f'<option value="{u}" lang="{l}"{" selected" if l==lang else ""}>{l.upper()}</option>' for l,u in v.items())
+    return re.search(r'<div class="idioma" id="idiomas">.*?</svg>',PORTAL,re.S)[0].replace(' id="idiomas"','')+f'<select aria-label="Idioma de esta página" autocomplete="off" onchange="location.href=this.value+location.hash">{o}</select></div>'
+def alternas(arch):
+    limpia=lambda u:u.removesuffix('.html').removesuffix('index')
+    return '' if len(IDIOMAS)<2 else ''.join(f'<link rel="alternate" hreflang="{l}" href="{URL}{limpia(r+arch)}">\n' for l,r in IDIOMAS.items())
 
 def partes(pre):
     def rutas(s): return re.sub(r'(src|href)="(?!https?:|mailto:|#|/|\.\.)([^"]+)"',lambda m:f'{m[1]}="{pre}{m[2]}"',s)
@@ -25,8 +50,12 @@ def partes(pre):
 FA=('Formación abierta','../index.html'); CU=('Curso Erasmus+','index.html')
 def migas(*x): return '<div class="bajo"><nav class="migas" aria-label="Ruta de navegación"><ol>'+''.join(f'<li><a href="{h}">{E(t)}</a></li>' if h else f'<li aria-current="page">{E(t)}</li>' for t,h in x)+'</ol></nav></div>'
 
-def pagina(titulo,desc,cuerpo,pre,js=True,datos=None,ruta_m=(),lang='es',cabeza=''):
+def pagina(titulo,desc,cuerpo,pre,js=True,datos=None,ruta_m=(),lang='es',cabeza='',arch=None):
     f,m,p=partes(pre)
+    if arch: m=m.replace('<div class="ajustes">','<div class="ajustes">'+boton(arch,lang),1)
+    if isinstance(arch,str):
+        if 'rel="canonical"' not in cabeza: cabeza+=f'<link rel="canonical" href="{URL}{arch.removesuffix(".html")}">\n'
+        cabeza+=alternas(arch)
     dj=f'<script type="application/json" class="datos">{json.dumps(datos,ensure_ascii=False).replace("<","\\u003c")}</script>' if datos else ''
     return f'''<!doctype html>
 <html lang="{lang}">
@@ -87,7 +116,7 @@ PASOS=[('mira','Mira','Observa el video, de unos tres minutos, o lee su transcri
 
 def cred(largo=False):
     bio='''<h2>Sobre la autora</h2><p><strong>Suany Rosario</strong> es docente investigadora de la Universidad Autónoma de Santo Domingo y tiene experiencia en proyectos de cooperación internacional. Participa en RIUDICC, donde impulsa este portal y su formación abierta.</p>''' if largo else ''
-    return f'''<section class="cred" id="creditos">{bio}<h2>Créditos</h2><p><a href="acerca.html">Información académica</a> · <a href="about.html" lang="en" hreflang="en">Academic information</a> · <a href="informazioni.html" lang="it" hreflang="it">Informazioni accademiche</a></p><p>Autora: <strong>Suany Rosario</strong>, RIUDICC-UASD. Versión 1.1, diciembre de 2026.</p>
+    return f'''<section class="cred" id="creditos">{bio}<h2>Créditos</h2><p><a href="acerca.html">Información académica</a> · <a href="about.html" lang="en" hreflang="en">Academic information</a> · <a href="informazioni.html" lang="it" hreflang="it">Informazioni accademiche</a></p><p>Autora: <strong>Suany Rosario</strong>, RIUDICC-UASD. Versión 1.1 (piloto), diciembre de 2026.</p>
 <p>Dirección, recopilación de datos, coordinación editorial, diseño académico, desarrollo y presentación: Suany Rosario. Presenta el curso con un avatar digital de su imagen y su voz, creado en HeyGen. La autora contó con el apoyo de recursos de inteligencia artificial generativa.</p>
 <p><strong>Cómo citar:</strong> Rosario, S. (2026). <cite>Cómo participar en proyectos Erasmus+ CBHE</cite> (versión 1.1) [Curso en línea]. RIUDICC-UASD. https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/</p>
 <h2 id="licencia">Licencia</h2><p>Los textos, guías, plantillas y actividades originales de este curso se publican con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" target="_blank" rel="license noopener">Creative Commons Atribución 4.0 Internacional (CC BY 4.0)</a>. Puedes copiarlos, compartirlos, traducirlos y adaptarlos si citas a la autora, enlazas la licencia e indicas los cambios, sin dar a entender que la autora o RIUDICC avalan tu versión.</p><p>Quedan fuera los logos institucionales, el emblema de la Unión Europea y los documentos enlazados de otras entidades. La licencia no autoriza a usar la imagen ni la voz de la autora para crear contenido nuevo. La versión oficial es la publicada en este portal.</p>
@@ -107,7 +136,7 @@ def inicio():
     c=f'''<main id="contenido" class="inicio">
 <section class="hero-c"><div class="lim"><div><h1>{E(C['titulo'])}</h1>
 <p class="ent">Aprende a identificar oportunidades, buscar socios, preparar a tu universidad y elaborar tu primera nota conceptual para CBHE, la acción de Erasmus+ que desarrolla capacidades en la educación superior.</p>
-<p class="datos">Curso en español · cinco módulos · cada uno de {min(m['min'] for m in MODS)} a {max(m['min'] for m in MODS)} minutos · gratis, sin registro y a tu ritmo</p>
+<p class="datos">Curso {EN_ES} · cinco módulos · cada uno de {min(m['min'] for m in MODS)} a {max(m['min'] for m in MODS)} minutos · gratis, sin registro y a tu ritmo</p>
 <p class="datos">Edición {A['ano']}. Se actualiza cada año, con la nueva convocatoria. <a href="acerca.html">Información académica</a></p>
 <p class="acc"><a class="b1" href="{pri['slug']}.html">Comenzar el Módulo {pri['n']} · {pri['min']} minutos</a></p><p><a href="#diagnostico">Hacer el diagnóstico inicial</a></p></div>
 <div>{video(C['bienvenida'],'Bienvenida al curso','img/cartel-0.webp')}<details class="mas"><summary>Leer la transcripción</summary>{''.join(f'<p>{E(x)}</p>' for x in C['guion'])}</details></div></div></section>
@@ -120,7 +149,7 @@ def inicio():
 <section class="lim sec dos"><div><h2>¿A quién se dirige?</h2><p>Docentes, investigadores y personal de gestión de universidades de América Latina y el Caribe que quieren participar en un proyecto Erasmus+ y no saben por dónde empezar. No hace falta experiencia previa.</p></div><div><h2>¿Qué necesitas?</h2><p>Un navegador y una idea, aunque sea pequeña. Si aún no la tienes, puedes trabajar con el caso ficticio de la Universidad Horizonte del Caribe. No escribas datos personales, bancarios ni confidenciales.</p></div></section>
 <div class="lim">{cred(True)}</div>
 </main>'''
-    return pagina(C['titulo']+' | RIUDICC-UASD',DESC,c,'../../',True,dict(q=dict(dx=D['diagnostico']),glosario=dict((a,b) for a,b in D['glosario'])),(FA,('Curso Erasmus+',None)),'es',metadatos('es','index.html'))
+    return pagina(C['titulo']+' | RIUDICC-UASD',DESC,c,'../../',True,dict(q=dict(dx=D['diagnostico']),glosario=dict((a,b) for a,b in D['glosario'])),(FA,('Curso Erasmus+',None)),'es',metadatos('es','index.html'),'index.html')
 
 def lateral(act):
     li=''.join(f'<li class="{"act" if m["slug"]==act else ""}" data-mod="{m["slug"]}" style="--c:{m["color"]}">'+(f'<a href="{m["slug"]}.html"{" aria-current=page" if m["slug"]==act else ""}>' if m['listo'] else '<span class="montaje">')+f'<i>{m["n"]}</i><span>{E(m["corto"])}<small>{m["min"]} min</small></span>'+('</a>' if m['listo'] else '</span>')+'</li>' for m in MODS)
@@ -303,7 +332,7 @@ def modulo(m):
 <section id="comprueba" class="etapa"><h2>Comprueba</h2><p>{cu} para poner a prueba tu criterio. Sin tiempo ni nota: puedes repetirlas cuantas veces quieras.</p>{preguntas(d['quiz'],k+'a')}</section>
 <section class="fin"><h2>Lo que te llevas</h2><ul>{''.join(f'<li>{E(x)}</li>' for x in d['cierre'])}</ul><div class="pie-q"><button type="button" class="b1 hecho" data-m="{m['slug']}" aria-pressed="false">Marcar el módulo como terminado</button><a class="b2" href="{sig['slug'] if sig else 'cierre'}.html">{f'Ir al Módulo {sig["n"]}' if sig else 'Ir al cierre'}</a></div><p>Después: <strong>{E(sig['titulo']) if sig else 'cierre y recursos del curso'}</strong></p></section>
 {cred()}</main></div>'''
-    return pagina(f'Módulo {m["n"]}: {m["titulo"]} | Curso Erasmus+ CBHE',d['objetivo'],c,'../../',True,dict(q=q,**{x:d[x] for x in('strands','socios','roles','cadena') if x in d},**({'mapa':dict(grupos=[dict(x,p=dict((c,n) for c,n in x['p'])) for x in A['grupos']],nota=A['nota'])} if m['n']==1 else {}),**({'criterios':A['criterios']} if m['n']==4 else {}),**({'limites':A['strands'],'tasa':A['tasa']} if m['n']==5 else {})),(FA,CU,(f'Módulo {m["n"]}',None)))
+    return pagina(f'Módulo {m["n"]}: {m["titulo"]} | Curso Erasmus+ CBHE',d['objetivo'],c,'../../',True,dict(q=q,**{x:d[x] for x in('strands','socios','roles','cadena') if x in d},**({'mapa':dict(grupos=[dict(x,p=dict((c,n) for c,n in x['p'])) for x in A['grupos']],nota=A['nota'])} if m['n']==1 else {}),**({'criterios':A['criterios']} if m['n']==4 else {}),**({'limites':A['strands'],'tasa':A['tasa']} if m['n']==5 else {})),(FA,CU,(f'Módulo {m["n"]}',None)),arch=m['slug']+'.html')
 
 def cierre():
     bib=''
@@ -319,14 +348,14 @@ def cierre():
 <section class="etapa" id="encuesta"><h2>¿Cómo te fue?</h2><p>Cuéntanos qué te pareció el curso. Son cinco valoraciones del 1 al 5 y dos preguntas opcionales. No te pedimos el nombre, y tus respuestas se usarán para mejorar el curso.</p><iframe class="tally" data-w="encuesta" data-tally-src="https://tally.so/embed/{D['encuesta']}?alignLeft=1&amp;hideTitle=1&amp;transparentBackground=1&amp;dynamicHeight=1" height="1180" title="Encuesta del curso" loading="lazy"></iframe><p class="nota">¿No se ve la encuesta? <a href="https://tally.so/r/{D['encuesta']}" target="_blank" rel="noopener">Ábrela en otra pestaña</a>.</p></section>
 <section class="etapa" id="recursos"><h2>Todos los recursos</h2><p>Guías, plantillas y páginas oficiales del curso.</p>{bib}</section>
 {cred(True)}</main></div>'''
-    return pagina('Cierre y recursos | Curso Erasmus+ CBHE','Diagnóstico de salida, bitácora, encuesta y recursos del curso Erasmus+ CBHE.',c,'../../',True,dict(q=dict(sal=D['salida']),bit=[dict(m=m['slug'],t=f'Página {m["n"]}. {m["titulo"]}',c=[[k,p] for k,p,*_ in (D['detalle'][m['slug']].get('bitacora') or D['detalle'][m['slug']]['nota'])]) for m in MODS]),(FA,CU,('Cierre',None)))
+    return pagina('Cierre y recursos | Curso Erasmus+ CBHE','Diagnóstico de salida, bitácora, encuesta y recursos del curso Erasmus+ CBHE.',c,'../../',True,dict(q=dict(sal=D['salida']),bit=[dict(m=m['slug'],t=f'Página {m["n"]}. {m["titulo"]}',c=[[k,p] for k,p,*_ in (D['detalle'][m['slug']].get('bitacora') or D['detalle'][m['slug']]['nota'])]) for m in MODS]),(FA,CU,('Cierre',None)),arch='cierre.html')
 
 URL='https://riudicc-uasd.pages.dev/formacion/erasmus-cbhe/'
 DESC='Curso abierto y gratuito de autoaprendizaje sobre proyectos Erasmus+ CBHE: cinco módulos con video, guía, actividades y autoevaluación.'
 def metadatos(l,arch):
     # Descripción para buscadores y catálogos de recursos educativos (schema.org)
     x=D['acerca'][l]; ini=arch=='index.html'; T=C['titulo'] if ini else x['meta']['t'].split(' | RIUDICC')[0]; de=DESC if ini else x['meta']['d']; sin=lambda a:a.removesuffix('.html')
-    j={'@context':'https://schema.org','@type':['Course','LearningResource'],'name':C['titulo'],'alternateName':D['acerca']['en']['titulo'],'description':DESC if l=='es' else x['meta']['d'],'url':URL,'inLanguage':'es','version':'1.1','datePublished':'2026-12-27','dateModified':'2026-12-28','license':'https://creativecommons.org/licenses/by/4.0/','isAccessibleForFree':True,'learningResourceType':'Online course','educationalLevel':'Higher education','timeRequired':'PT3H','teaches':x['res_l'],'keywords':['Erasmus+','CBHE','Capacity Building in Higher Education','América Latina y el Caribe'],'author':{'@type':'Person','name':'Suany Rosario','affiliation':{'@type':'CollegeOrUniversity','name':'Universidad Autónoma de Santo Domingo'}},'provider':{'@type':'Organization','name':'RIUDICC-UASD','url':'https://riudicc-uasd.pages.dev/'},'funder':{'@type':'Organization','name':'European Union'},'hasCourseInstance':{'@type':'CourseInstance','courseMode':'online','courseWorkload':'PT3H'}}
+    j={'@context':'https://schema.org','@type':['Course','LearningResource'],'name':C['titulo'],'alternateName':D['acerca']['en']['titulo'],'description':DESC if l=='es' else x['meta']['d'],'url':URL,'inLanguage':list(IDIOMAS) if len(IDIOMAS)>1 else 'es','version':'1.1','datePublished':'2026-12-27','dateModified':'2026-12-28','license':'https://creativecommons.org/licenses/by/4.0/','isAccessibleForFree':True,'learningResourceType':'Online course','educationalLevel':'Higher education','timeRequired':'PT3H','teaches':x['res_l'],'keywords':['Erasmus+','CBHE','Capacity Building in Higher Education','América Latina y el Caribe'],'author':{'@type':'Person','name':'Suany Rosario','affiliation':{'@type':'CollegeOrUniversity','name':'Universidad Autónoma de Santo Domingo'}},'provider':{'@type':'Organization','name':'RIUDICC-UASD','url':'https://riudicc-uasd.pages.dev/'},'funder':{'@type':'Organization','name':'European Union'},'hasCourseInstance':{'@type':'CourseInstance','courseMode':'online','courseWorkload':'PT3H'}}
     alt='' if arch=='index.html' else ''.join(f'<link rel="alternate" hreflang="{k}" href="{URL}{sin(v["arch"])}">\n' for k,v in D['acerca'].items())
     return f'<link rel="canonical" href="{URL}{"" if ini else sin(arch)}">\n{alt}<meta property="og:title" content="{E(T)}">\n<meta property="og:description" content="{E(de)}">\n<meta property="og:image" content="{URL}img/cartel-0.webp">\n<meta property="og:locale" content="{dict(es="es_ES",en="en_GB",it="it_IT")[l]}">\n<script type="application/ld+json">{json.dumps(j,ensure_ascii=False)}</script>\n'
 
@@ -350,11 +379,11 @@ def acerca(l):
 <div class="caja"><h3>{x['cit']}</h3><p class="cita">{CITA}</p><p class="acc"><button type="button" class="b2" data-cop="{x['copd']}">{x['cop']}</button><span class="est" role="status" aria-live="polite"></span></p></div></section>
 <section class="tar"><h2>{x['autora']['h']}</h2><p>{x['autora']['p']}</p>{li(x['autora']['li'])}<p>{x['autora']['z']}</p><p>{x['bl'][0][1]}</p></section>{f'<p class="nota">{x["nota"]}</p>' if x['nota'] else ''}</div>
 <script>(function(m){{m.querySelector('[data-imp]').onclick=function(){{print()}};var b=m.querySelector('[data-cop]');b.onclick=function(){{var c=m.querySelector('.cita'),e=m.querySelector('.est'),ok=function(){{e.textContent=b.dataset.cop}},s=function(){{var r=document.createRange();r.selectNodeContents(c);getSelection().removeAllRanges();getSelection().addRange(r);try{{if(document.execCommand('copy'))ok()}}catch(x){{}}}};navigator.clipboard?navigator.clipboard.writeText(c.textContent).then(ok,s):s()}}}})(document.currentScript.parentNode)</script></main>'''
-    return pagina(x['meta']['t'],x['meta']['d'],c,'../../',False,None,(FA,CU,(x['mi'],None)),l,metadatos(l,x['arch']))
+    return pagina(x['meta']['t'],x['meta']['d'],c,'../../',False,None,(FA,CU,(x['mi'],None)),l,metadatos(l,x['arch']),{k:v['arch'] for k,v in D['acerca'].items()})
 
 def catalogo():
     c=f'''<main id="contenido" class="inicio"><section class="lim sec"><h1>Formación abierta</h1><p class="ent">Cursos gratuitos de RIUDICC-UASD para aprender a tu ritmo, sin registro.</p>
-<a class="curso" href="erasmus-cbhe/index.html"><img src="erasmus-cbhe/img/cartel-0.webp" alt="" width="1280" height="720"><span><strong>{E(C['titulo'])}</strong><span>Curso en español. Cinco módulos para pasar de una idea a una nota conceptual CBHE.</span><em>Ver el curso</em></span></a></section></main>'''
+<a class="curso" href="erasmus-cbhe/index.html"><img src="erasmus-cbhe/img/cartel-0.webp" alt="" width="1280" height="720"><span><strong>{E(C['titulo'])}</strong><span>Curso {EN_ES}. Cinco módulos para pasar de una idea a una nota conceptual CBHE.</span><em>Ver el curso</em></span></a></section></main>'''
     return pagina('Formación abierta | RIUDICC-UASD','Cursos abiertos y gratuitos de RIUDICC-UASD.',c,'../',False,None,(('Formación abierta',None),))
 
 if __name__=='__main__':
@@ -363,5 +392,7 @@ if __name__=='__main__':
     for m in MODS:
         if m['listo']: (CURSO/f'{m["slug"]}.html').write_text(modulo(m),encoding='utf-8')
     (CURSO/'cierre.html').write_text(cierre(),encoding='utf-8')
-    for l,x in D['acerca'].items(): (CURSO/x['arch']).write_text(acerca(l),encoding='utf-8')
+    for l,x in D['acerca'].items(): (CURSO/x['arch']).write_text(acerca(l) if l=='es' else traducir.marco(acerca(l),l,IDIOMAS),encoding='utf-8')
+    for l in IDIOMAS:
+        if l!='es': traducir.escribe(l)
     print('Páginas generadas:',6+sum(m['listo'] for m in MODS))
