@@ -12,7 +12,7 @@ E=html.escape
 PORTAL=(RAIZ/'index.html').read_text(encoding='utf-8')
 MODS=D['modulos']; C=D['curso']
 # Idiomas del curso completo: el español y los que tengan traducción publicada (carpeta en/, it/…)
-IDIOMAS={'es':''}   # al publicar el inglés: 'en':'en/'
+IDIOMAS={'es':'','en':'en/'}
 NOMBRE=dict(es='Español',en='English',it='Italiano')
 if 'en' in IDIOMAS:
     # Mientras no haya versión en inglés, estos textos dicen solo «en español»

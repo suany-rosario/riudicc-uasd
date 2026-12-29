@@ -5,7 +5,7 @@
   const L=["es","en","it","fr"], K="riudicc.idioma", A=["aria-label","placeholder","alt","title"], barra=document.getElementById("idiomas");
   if(!barra) return;
   const sel=barra.querySelector("select"); sel.value="es";
-  const NOTA={en:"AI translation, pending review. The other pages and the course are in Spanish.",it:"Traduzione fatta con l'IA, da revisionare. Le altre pagine e il corso sono in spagnolo.",fr:"Traduction réalisée avec l'IA, en attente de révision. Les autres pages et le cours sont en espagnol."};
+  const NOTA={en:"AI translation, pending review. The course is also available in English; the other pages are in Spanish.",it:"Traduzione fatta con l'IA, da revisionare. Le altre pagine e il corso sono in spagnolo.",fr:"Traduction réalisée avec l'IA, en attente de révision. Les autres pages et le cours sont en espagnol."};
   const MES={en:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],it:["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"],fr:["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."]};
   const ES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
   let idioma="es", pat=null;
