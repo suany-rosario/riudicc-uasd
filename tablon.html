@@ -35,7 +35,7 @@
       <a href="index.html#contacto">Contacto</a>
       <a href="index.html#observatorio" class="cta">Observatorio</a>
     </nav>
-    <div class="ajustes"><button type="button" class="tema" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="luna" fill="currentColor" d="M20.7 14.6A8.6 8.6 0 0 1 9.4 3.3a.6.6 0 0 0-.8-.7 9.9 9.9 0 1 0 12.8 12.8.6.6 0 0 0-.7-.8z"/><g class="sol" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button></div>
+    <div class="ajustes"><div class="idioma" id="idiomas"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></g></svg><select aria-label="Idioma de esta página"><option value="es">ES</option><option value="en">EN</option><option value="it">IT</option><option value="fr">FR</option></select></div><button type="button" class="tema" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="luna" fill="currentColor" d="M20.7 14.6A8.6 8.6 0 0 1 9.4 3.3a.6.6 0 0 0-.8-.7 9.9 9.9 0 1 0 12.8 12.8.6.6 0 0 0-.7-.8z"/><g class="sol" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button></div>
   </div>
 </header>
 <div class="bajo"><nav class="migas" aria-label="Ruta de navegación"><ol><li><a href="index.html">Inicio</a></li><li aria-current="page">Convocatorias</li></ol></nav></div>
@@ -53,6 +53,7 @@
   </section>
 
   <div class="fwrap tw tbody">
+    <p id="idiomaNota" data-n="ofertas" hidden></p>
     <div class="t-filtros" aria-label="Filtros">
       <input type="search" id="tBuscar" placeholder="Buscar por título, universidad, país o área" aria-label="Buscar">
       <select id="tTipo" aria-label="Tipo"><option value="">Todos los tipos</option></select>
@@ -91,6 +92,7 @@
 </footer>
 
 
+<script src="js/idioma.js" data-mas="idiomas-paginas.js"></script>
 <script src="data/contenido.js"></script>
 <script src="data/ofertas.js"></script>
 <script src="js/tablon.js"></script>

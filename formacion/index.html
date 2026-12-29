@@ -33,12 +33,13 @@
       <a href="../index.html#contacto">Contacto</a>
       <a href="../index.html#observatorio" class="cta">Observatorio</a>
     </nav>
-    <div class="ajustes"><button type="button" class="tema" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="luna" fill="currentColor" d="M20.7 14.6A8.6 8.6 0 0 1 9.4 3.3a.6.6 0 0 0-.8-.7 9.9 9.9 0 1 0 12.8 12.8.6.6 0 0 0-.7-.8z"/><g class="sol" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button></div>
+    <div class="ajustes"><div class="idioma" id="idiomas"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 3.9 5.6 3.9 9s-1.3 6.4-3.9 9c-2.6-2.6-3.9-5.6-3.9-9S9.4 5.6 12 3z"/></g></svg><select aria-label="Idioma de esta página"><option value="es">ES</option><option value="en">EN</option><option value="it">IT</option><option value="fr">FR</option></select></div><button type="button" class="tema" hidden><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path class="luna" fill="currentColor" d="M20.7 14.6A8.6 8.6 0 0 1 9.4 3.3a.6.6 0 0 0-.8-.7 9.9 9.9 0 1 0 12.8 12.8.6.6 0 0 0-.7-.8z"/><g class="sol" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></g></svg></button></div>
   </div>
 </header>
 <div class="bajo"><nav class="migas" aria-label="Ruta de navegación"><ol><li><a href="../index.html">Inicio</a></li><li aria-current="page">Formación abierta</li></ol></nav></div>
 <main id="contenido" class="inicio"><section class="lim sec"><h1>Formación abierta</h1><p class="ent">Cursos gratuitos de RIUDICC-UASD para aprender a tu ritmo, sin registro.</p>
-<a class="curso" href="erasmus-cbhe/index.html"><img src="erasmus-cbhe/img/cartel-0.webp" alt="" width="1280" height="720"><span><strong>Cómo participar en proyectos Erasmus+ CBHE</strong><span>Curso en español e inglés. Cinco módulos para pasar de una idea a una nota conceptual CBHE.</span><em>Ver el curso</em></span></a></section></main>
+<a class="curso" href="erasmus-cbhe/index.html"><img src="erasmus-cbhe/img/cartel-0.webp" alt="" width="1280" height="720"><span><strong>Cómo participar en proyectos Erasmus+ CBHE</strong><span>Curso en español, inglés e italiano. Cinco módulos para pasar de una idea a una nota conceptual CBHE.</span><em>Ver el curso</em></span></a><p id="idiomaNota" hidden></p></section></main>
+<script>document.addEventListener('idioma',function(){var l=document.documentElement.lang,a=document.querySelector('a.curso');a.href='erasmus-cbhe/'+(({en:'en/',it:'it/'})[l]||'')+'index.html'})</script>
 <footer class="site">
   <div class="logos" aria-label="Instituciones">
     <img src="../img/ue-cofinanciado-es.png" alt="Cofinanciado por la Unión Europea" width="350" height="85">
@@ -60,5 +61,6 @@
   <p class="autoria">Desarrollado por <strong>Suany Rosario</strong>, RIUDICC-UASD.<br>Contacto: <a href="mailto:srosario64@uasd.edu.do" data-correo>srosario64@uasd.edu.do</a></p>
 </footer>
 
+<script src="../js/idioma.js" data-mas="idiomas-paginas.js"></script>
 </body>
 </html>

@@ -4,8 +4,15 @@
   "use strict";
   const L=["es","en","it","fr"], K="riudicc.idioma", A=["aria-label","placeholder","alt","title"], barra=document.getElementById("idiomas");
   if(!barra) return;
+  const yo=document.currentScript, DATOS=yo.src.replace(/js\/idioma\.js.*$/,"data/"), MAS=yo.dataset.mas;  // data-mas: segundo diccionario de esa página
   const sel=barra.querySelector("select"); sel.value="es";
-  const NOTA={en:"AI translation, pending review. The course is also available in English; the other pages are in Spanish.",it:"Traduzione fatta con l'IA, da revisionare. Le altre pagine e il corso sono in spagnolo.",fr:"Traduction réalisée avec l'IA, en attente de révision. Les autres pages et le cours sont en espagnol."};
+  const PIE={en:"AI translation, pending review.",it:"Traduzione fatta con l'IA, da revisionare.",fr:"Traduction réalisée avec l'IA, en attente de révision."};
+  const NOTAS={
+    ofertas:{en:" The details of each scholarship are in Spanish.",it:" I dettagli di ogni borsa sono in spagnolo.",fr:" Les détails de chaque bourse sont en espagnol."},
+    formulario:{en:" The names of campuses and countries are in Spanish.",it:" I nomi delle sedi e dei Paesi sono in spagnolo.",fr:" Les noms des campus et des pays sont en espagnol."}
+  };
+  const NOTA=l=>PIE[l]?PIE[l]+((NOTAS[document.getElementById("idiomaNota").dataset.n]||{})[l]||""):"";
+  const titulo=document.title;
   const MES={en:["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],it:["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"],fr:["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."]};
   const ES=["ene","feb","mar","abr","may","jun","jul","ago","sep","oct","nov","dic"];
   let idioma="es", pat=null;
@@ -43,7 +50,7 @@
     rama(document.body);
     document.querySelectorAll(".tm-frase,.tm-mas p,.conv-t,.conv-m,.dest h3,.dest p,#organismos a").forEach(e=>{ if(idioma==="es"||(txt.get(e.firstChild)||{}).es!==(e.firstChild||{}).data) e.removeAttribute("lang"); else e.lang="es"; });
     sel.value=idioma;
-    const N=document.getElementById("idiomaNota"); N.hidden=idioma==="es"; N.textContent=NOTA[idioma]||"";
+    const N=document.getElementById("idiomaNota"); N.hidden=idioma==="es"; N.textContent=NOTA(idioma); document.title=en(titulo,idioma);
     if(!mira){ mira=true; mo.observe(document.body,{childList:true,characterData:true,subtree:true,attributes:true,attributeFilter:A}); }
     document.dispatchEvent(new Event("idioma"));
   }
@@ -52,7 +59,8 @@
     const ya=()=>{ idioma=l; aplica(); };
     if(l==="es"){ if(idioma!=="es") ya(); return; }
     if(window.TEXTOS) return ya();
-    const s=document.createElement("script"); s.src="data/idiomas.js"; s.onload=ya; document.body.append(s);
+    const trae=(f,luego)=>{ const s=document.createElement("script"); s.src=DATOS+f; s.onload=luego; document.body.append(s); };
+    trae("idiomas.js",MAS?()=>trae(MAS,ya):ya);
   }
   sel.addEventListener("change",()=>elige(sel.value,true));
   const q=new URLSearchParams(location.search).get("lang");

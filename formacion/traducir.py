@@ -46,7 +46,7 @@ def datos(x,T,p,k=''):
 MIN=[(r'Módulo (\d) · (\d+) minutos',r'Module \1 · \2 minutes'),(r'Módulo (\d) · (\d+) min',r'Module \1 · \2 min'),(r'Video, ([\d:]+) min, Módulo (\d)',r'Video, \1 min, Module \2'),(r'Resumen, Módulo (\d)',r'Summary, Module \1'),(r'Módulo (\d)',r'Module \1'),(r'Video, ([\d:]+) min',r'Video, \1 min'),(r'([\d:]+) min',r'\1 min')]
 def carga(l):
     d=json.loads((CURSO/'datos'/f'{l}.json').read_text(encoding='utf-8')); T=Dic(d)
-    if l=='en': T.reglas=MIN
+    T.reglas=MIN if l=='en' else [(a,b.replace('Module','Modulo').replace('Summary','Riassunto').replace('minutes','minuti')) for a,b in MIN]
     return T
 
 def atributos(b,T,n):
@@ -87,8 +87,8 @@ def pagina(n,T,l):
     if j: j.string=json.dumps(datos(json.loads(j.string),T,n),ensure_ascii=False).replace('<','\\u003c')
     return s
 
-AVISO=dict(en='Video narrated in Spanish. The transcript is in English.')
-NOTA=dict(en='Translated from Spanish with AI assistance.')
+AVISO=dict(en='Video narrated in Spanish. The transcript is in English.',it='Video narrato in spagnolo. La trascrizione è in italiano.')
+NOTA=dict(en='Translated from Spanish with AI assistance.',it='Tradotto dallo spagnolo con l’aiuto dell’IA.')
 FICHA=dict(en='about.html',it='informazioni.html')
 def escribe(l):
     """Crea <idioma>/index.html, modulo-1.html… con las rutas y los metadatos de cada idioma."""

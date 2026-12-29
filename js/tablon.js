@@ -52,13 +52,13 @@
     const plazo=el("div","t-plazo");
     if(o.fecha_limite){ const d=dias(o.fecha_limite); plazo.append(el("b",null,fecha(o.fecha_limite))); plazo.append(el("span",null, vencida?"Cerrada":(d===0?"Cierra hoy":(d===1?"Cierra mañana":`Cierra en ${d} días`)))); if(!vencida&&d<=7) plazo.classList.add("pronto"); }
     else plazo.append(el("span",null,"Plazo variable"));
-    const h=el("h3",null,o.titulo);
-    const meta=el("p","t-meta",[o.entidad,o.pais,o.nivel,o.modalidad].filter(Boolean).join(" · "));
+    const es=e=>{ e.lang="es"; return e; }, h=es(el("h3",null,o.titulo));
+    const meta=es(el("p","t-meta",[o.entidad,o.pais,o.nivel,o.modalidad].filter(Boolean).join(" · ")));
     c.append(top,plazo,h,meta);
-    if(o.nota) c.append(el("p","nota-parcial",o.nota));
-    if(o.cubre){ const p=el("p","t-cubre"); p.append(el("b",null,"Cubre: "),o.cubre); c.append(p); }
-    if(o.plazas){ const p=el("p","t-cubre"); p.append(el("b",null,"Becas disponibles: "),o.plazas); c.append(p); }
-    if(o.descripcion){ const d=el("details","t-desc"); d.append(el("summary",null,"Requisitos y detalles"), el("p",null,o.descripcion)); if(o.area) d.append(el("p","t-meta","Área: "+o.area)); if(o.contacto) d.append(el("p","t-meta","Contacto: "+o.contacto)); c.append(d); }
+    if(o.nota) c.append(es(el("p","nota-parcial",o.nota)));
+    if(o.cubre){ const p=el("p","t-cubre"); p.append(el("b",null,"Cubre: "),es(el("span",null,o.cubre))); c.append(p); }
+    if(o.plazas){ const p=el("p","t-cubre"); p.append(el("b",null,"Becas disponibles: "),es(el("span",null,o.plazas))); c.append(p); }
+    if(o.descripcion){ const d=el("details","t-desc"); d.append(el("summary",null,"Requisitos y detalles"), es(el("p",null,o.descripcion))); if(o.area) d.append((()=>{ const x=el("p","t-meta"); x.append(el("span",null,"Área:")," ",es(el("span",null,o.area))); return x; })()); if(o.contacto) d.append(el("p","t-meta","Contacto: "+o.contacto)); c.append(d); }
     const acts=el("div","t-acts2");
     if(/^https?:\/\//.test(o.enlace||"")){ const a=el("a","btn primary","Ver convocatoria oficial ↗"); a.href=o.enlace; a.target="_blank"; a.rel="noopener noreferrer"; acts.append(a); }
     c.append(acts);

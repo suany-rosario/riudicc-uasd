@@ -49,3 +49,5 @@ html{scroll-padding-top:calc(var(--tb) + 12px)}
 /* Pantallas muy estrechas */
 @media (max-width:360px){.uasd-band .in{gap:6px}.uasd-band .lg-uasd img{height:26px}.uasd-band .lg-riu img{height:15px}.uasd-band .ue-flag{width:36px;height:24px}.uasd-band .lg-ue{font-size:10px}.topbar .nav a{font-size:11px;padding:6px 3px}}
 @media (max-width:600px){html:not([lang=es]) .hero h1{font-size:min(32px,8.1vw)}}
+
+.fwrap #idiomaNota{padding:0;margin:0 0 18px;font-size:15px}

@@ -39,7 +39,7 @@
  criterios(w,D){const b=$$('.cri button',w), f=$('.ficha-s',w), ir=i=>{const c=D.criterios[i],d=nuevo('div');b.forEach((x,j)=>x.setAttribute('aria-pressed',j===i));d.append(nuevo('b','',_('{0}: hasta {1} puntos, mínimo {2}',c.n,c.m,c.m/2)),c.t);f.replaceChildren(d)};b.forEach((x,i)=>x.addEventListener('click',()=>ir(i)));ir(0)},
 
  // Módulo 5: contribución estimada
- calc(w,D){const s=$('select',w), t=$('input',w), f=$('.ficha-s',w), e=n=>_('{0} €',Math.round(n).toLocaleString('en-US'));
+ calc(w,D){const s=$('select',w), t=$('input',w), f=$('.ficha-s',w), e=n=>_('{0} €',Math.round(n).toLocaleString(X.num||'en-US'));
   const va=()=>{const L=D.limites.find(x=>x.n===+s.value), n=+t.value, d=(a,x)=>{const y=nuevo('div');y.append(nuevo('b','',a),x);return y};
    if(!(n>0)){f.replaceChildren(d(_('Falta el coste'),_('Escribe un número mayor que cero.')));return}
    const p=n*D.tasa/100, c=Math.min(p,L.b); $('.reparto i',w).style.width=c/n*100+'%';

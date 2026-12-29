@@ -489,3 +489,4 @@ footer.site .foot-links a{text-decoration:none}
 footer.site .foot-links a:hover{text-decoration:underline}
 footer.site .foot-links span{margin-left:auto}
 @media (max-width:700px){footer.site .foot-links{flex-direction:column}footer.site .foot-links span{margin-left:0}}
+@media (max-width:480px){.demo{flex-wrap:wrap}.demo>span{min-width:0;overflow-wrap:anywhere}}

@@ -29,13 +29,13 @@
     else if(e<99){ st.textContent="Suele abrir en "+LARGO[proximo(p)-1]; }
     else st.textContent="Fechas variables";
     top.append(st);
-    const h=el("h3",null,p.titulo);
-    const meta=el("p","t-meta",[p.entidad,p.nivel].filter(Boolean).join(" · "));
+    const es=e=>{ e.lang="es"; return e; }, h=es(el("h3",null,p.titulo));
+    const meta=es(el("p","t-meta",[p.entidad,p.nivel].filter(Boolean).join(" · ")));
     const meses=(p.meses||[]).length ? el("p","sr","Suele estar abierta en: "+p.meses.map(m=>LARGO[m-1]).join(", ")+".") : null;
     c.append(top,h,meta,barra(p)); if(meses) c.append(meses);
-    if(p.nota) c.append(el("p","nota-parcial",p.nota));
-    const cu=el("p","t-cubre"); cu.append(el("b",null,"Último ciclo: "),p.cuando); c.append(cu);
-    if(p.preparar){ const d=el("details","t-desc"); d.append(el("summary",null,"Qué preparar con tiempo"), el("p",null,p.preparar)); c.append(d); }
+    if(p.nota) c.append(es(el("p","nota-parcial",p.nota)));
+    const cu=el("p","t-cubre"); cu.append(el("b",null,"Último ciclo: "),es(el("span",null,p.cuando))); c.append(cu);
+    if(p.preparar){ const d=el("details","t-desc"); d.append(el("summary",null,"Qué preparar con tiempo"), es(el("p",null,p.preparar))); c.append(d); }
     const acts=el("div","t-acts2"); const a=el("a","btn primary","Página oficial ↗"); a.href=p.enlace; a.target="_blank"; a.rel="noopener noreferrer"; acts.append(a); c.append(acts);
     return c;
   }
