@@ -2,5 +2,6 @@ User-agent: *
 Disallow: /interno/
 Disallow: /redes/
 Disallow: /formulario.html
+Disallow: /img/testimonios/
 
 Sitemap: https://riudicc-uasd.pages.dev/sitemap.xml

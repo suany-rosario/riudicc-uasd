@@ -81,6 +81,8 @@ footer.site{background:var(--navy)!important;border-top:4px solid #17499E;border
 .tm-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;align-items:start}
 .tm{background:var(--bg);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:grid}
 .tm-foto{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:var(--sunk)}
+/* Fotos cedidas solo para publicarse con cada testimonio: sin menú «Guardar imagen», sin arrastrar ni mantener pulsado */
+.tm-foto{pointer-events:none;-webkit-user-drag:none;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 .tm-body{padding:16px 18px 18px;display:grid;gap:8px}
 .tm-body h3{font:700 19px/1.2 var(--f-display);margin:0}
 .tm-mov{margin:0;font-size:14px;color:var(--muted)}

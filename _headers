@@ -1,0 +1,5 @@
+# Fotos de testimonios: cedidas solo para publicarse con cada testimonio.
+# Que no aparezcan en buscadores de imágenes ni se ofrezcan como descarga.
+/img/testimonios/*
+  X-Robots-Tag: noindex, noimageindex
+  Content-Disposition: inline

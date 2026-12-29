@@ -8,7 +8,7 @@
   const el=(tag,cls,txt)=>{const e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e;};
   T.forEach(t=>{
     const c=el("article","tm");
-    if(t.foto){ const f=el("img","tm-foto"); f.src=t.foto; f.alt=t.foto_alt||t.nombre; f.loading="lazy"; f.decoding="async"; if(t.foto_posicion) f.style.objectPosition=t.foto_posicion; c.append(f); }
+    if(t.foto){ const f=el("img","tm-foto"); f.src=t.foto; f.alt=t.foto_alt||t.nombre; f.loading="lazy"; f.draggable=false; f.decoding="async"; if(t.foto_posicion) f.style.objectPosition=t.foto_posicion; c.append(f); }
     const b=el("div","tm-body");
     b.append(el("span","eyebrow",t.carrera?`${t.carrera} · UASD`:"UASD"), el("h3",null,t.nombre));
     if(t.movilidad) b.append(el("p","tm-mov",t.movilidad));

@@ -3,6 +3,7 @@
    hay que cambiar también su clave aquí; si no, ese texto se verá en español.
    Traducción hecha con IA, pendiente de revisión humana. */
 window.TEXTOS={
+"Las fotos las cedió cada estudiante solo para su testimonio: no se permite descargarlas ni reutilizarlas.":["The photos were provided by each student for their testimonial only: they may not be downloaded or reused.","Le foto sono state cedute da ciascuno studente solo per la sua testimonianza: non è consentito scaricarle né riutilizzarle.","Les photos ont été confiées par chaque étudiant uniquement pour son témoignage : il est interdit de les télécharger ou de les réutiliser."],
 "Privacidad y aviso legal":["Privacy and legal notice", "Privacy e note legali", "Confidentialité et mentions légales"],
 "Licencia CC BY 4.0":["CC BY 4.0 licence", "Licenza CC BY 4.0", "Licence CC BY 4.0"],
 "RIUDICC-UASD · Movilidad académica y becas en la UASD":["RIUDICC-UASD · Academic mobility and scholarships at UASD", "RIUDICC-UASD · Mobilità accademica e borse all'UASD", "RIUDICC-UASD · Mobilité académique et bourses à l'UASD"],
