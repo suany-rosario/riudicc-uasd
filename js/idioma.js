@@ -1,8 +1,9 @@
 /* Idiomas de la página principal. Abre en español; data/idiomas.js se carga solo si se elige otro idioma.
-   También funciona con un enlace directo: index.html?lang=en, it o fr. */
+   También funciona con un enlace directo: index.html?lang=en o it.
+   El francés se retiró el 28 dic 2026; sus textos siguen en los diccionarios por si se retoma. */
 (function(){
   "use strict";
-  const L=["es","en","it","fr"], K="riudicc.idioma", A=["aria-label","placeholder","alt","title"], barra=document.getElementById("idiomas");
+  const L=["es","en","it"], K="riudicc.idioma", A=["aria-label","placeholder","alt","title"], barra=document.getElementById("idiomas");
   if(!barra) return;
   const yo=document.currentScript, DATOS=yo.src.replace(/js\/idioma\.js.*$/,"data/"), MAS=yo.dataset.mas;  // data-mas: segundo diccionario de esa página
   const sel=barra.querySelector("select"); sel.value="es";
