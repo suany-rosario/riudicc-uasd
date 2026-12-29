@@ -16,9 +16,9 @@ IDIOMAS={'es':'','en':'en/','it':'it/'}
 NOMBRE=dict(es='Español',en='English',it='Italiano')
 if 'it' in IDIOMAS:
     # Mientras no haya versiones en inglés e italiano, estos textos dicen solo «en español»
-    for l,r in dict(es=[('Curso abierto y gratuito en español','Curso abierto y gratuito en español, inglés e italiano'),('"Idioma", "Español"','"Idioma", "Español, inglés e italiano; videos y guías en español"')],
-        en=[('taught in Spanish,','available in Spanish, English and Italian,'),('free, open online course in Spanish','free, open online course in Spanish, English and Italian'),('"Language", "Spanish"','"Language", "Spanish, English and Italian; videos and guides in Spanish"'),('Access the course (in Spanish)','Access the course')],
-        it=[('Corso aperto di RIUDICC-UASD, in spagnolo,','Corso aperto di RIUDICC-UASD, in spagnolo, inglese e italiano,'),('del corso online in spagnolo,','del corso online in spagnolo, inglese e italiano,'),('"Lingua", "Spagnolo"','"Lingua", "Spagnolo, inglese e italiano; video e guide in spagnolo"'),('Accedere al corso (in spagnolo)','Accedere al corso')]).items():
+    for l,r in dict(es=[('Curso abierto y gratuito en español','Curso abierto y gratuito en español, inglés e italiano'),('"Idioma", "Español"','"Idioma", "Español, inglés e italiano. Voz de los videos y guías en español"')],
+        en=[('taught in Spanish,','available in Spanish, English and Italian,'),('free, open online course in Spanish','free, open online course in Spanish, English and Italian'),('"Language", "Spanish"','"Language", "Spanish, English and Italian. Video narration and guides in Spanish"'),('Access the course (in Spanish)','Access the course')],
+        it=[('Corso aperto di RIUDICC-UASD, in spagnolo,','Corso aperto di RIUDICC-UASD, in spagnolo, inglese e italiano,'),('del corso online in spagnolo,','del corso online in spagnolo, inglese e italiano,'),('"Lingua", "Spagnolo"','"Lingua", "Spagnolo, inglese e italiano. Voce dei video e guide in spagnolo"'),('Accedere al corso (in spagnolo)','Accedere al corso')]).items():
         t=json.dumps(D['acerca'][l],ensure_ascii=False)
         for a,b in r:
             if a not in t: sys.exit(f'No encuentro «{a}» en acerca/{l}')
@@ -83,11 +83,19 @@ def pagina(titulo,desc,cuerpo,pre,js=True,datos=None,ruta_m=(),lang='es',cabeza=
 </html>
 '''
 
+def pistas(mp4):
+    # Subtítulos en videos/subtitulos/<video>.<idioma>.vtt; se activan en el idioma de la página
+    b=mp4.replace('videos/','videos/subtitulos/').removesuffix('.mp4'); t=''
+    for l,n in NOMBRE.items():
+        if not (CURSO/f'{b}.{l}.vtt').exists(): sys.exit(f'Faltan los subtítulos {b}.{l}.vtt')
+        t+=f'<track kind="{"captions" if l=="es" else "subtitles"}" src="{b}.{l}.vtt" srclang="{l}" label="{n}"{" default" if l=="es" else ""}>'
+    return t
+
 def video(v,titulo,cartel):
     # Los videos se sirven desde el portal, con 25 MB como máximo por archivo (Cloudflare Pages).
     f=CURSO/v['mp4']
     if not f.exists() or f.stat().st_size>25*1048576: sys.exit(f"Falta {v['mp4']} o pasa de 25 MB.")
-    return f'''<div class="video"><video src="{v['mp4']}" poster="{cartel}" controls controlslist="nodownload" playsinline preload="none" aria-label="Video: {E(titulo)}"></video><button type="button" class="play" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg><span>Reproducir video <small>{v['dur']} min</small></span></button></div>'''
+    return f'''<div class="video"><video src="{v['mp4']}" poster="{cartel}" controls controlslist="nodownload" playsinline preload="none" aria-label="Video: {E(titulo)}">{pistas(v['mp4'])}</video><button type="button" class="play" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5z" fill="currentColor"/></svg><span>Reproducir video <small>{v['dur']} min</small></span></button></div>'''
 
 def preguntas(qs,clave,linea=False):
     s=''
@@ -140,7 +148,7 @@ def inicio():
 <p class="datos">Edición {A['ano']}. Se actualiza cada año, con la nueva convocatoria. <a href="acerca.html">Información académica</a></p>
 <p class="acc"><a class="b1" href="{pri['slug']}.html">Comenzar el Módulo {pri['n']} · {pri['min']} minutos</a></p><p><a href="#diagnostico">Hacer el diagnóstico inicial</a></p></div>
 <div>{video(C['bienvenida'],'Bienvenida al curso','img/cartel-0.webp')}<details class="mas"><summary>Leer la transcripción</summary>{''.join(f'<p>{E(x)}</p>' for x in C['guion'])}</details></div></div></section>
-<section class="tramo" aria-labelledby="hRuta"><h2 id="hRuta" class="sr-only">Ruta de aprendizaje</h2>{ruta()}</section>
+<section class="tramo lim" aria-labelledby="hRuta"><h2 id="hRuta" class="sr-only">Ruta de aprendizaje</h2>{ruta()}</section>
 {rapida()}
 <section class="lim" id="resultados"><details class="mas rap"><summary>Qué sabrás hacer al terminar y cuánto tiempo lleva</summary><ul class="res">{''.join(f'<li>{E(x)}</li>' for x in D['curso_resultados'])}</ul><p>El curso completo lleva unas {round(sum(m['min'] for m in MODS)/60)} horas. Redactar tu nota con calma puede llevarte más tiempo.</p></details></section>
 <section class="lim sec" id="glosario"><h2>Glosario</h2><p class="ent2">PIC, LEAR, PIF, EU Login… Toca una sigla o un término para saber qué significa y en qué módulo aparece.</p>{galaxia()}<details class="mas"><summary>Ver todos los términos en una lista</summary><dl class="glo">{glo}</dl></details></section>

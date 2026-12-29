@@ -87,7 +87,7 @@ def pagina(n,T,l):
     if j: j.string=json.dumps(datos(json.loads(j.string),T,n),ensure_ascii=False).replace('<','\\u003c')
     return s
 
-AVISO=dict(en='Video narrated in Spanish. The transcript is in English.',it='Video narrato in spagnolo. La trascrizione è in italiano.')
+AVISO=dict(en='Video narrated in Spanish, with English subtitles.',it='Video narrato in spagnolo, con sottotitoli in italiano.')
 NOTA=dict(en='Translated from Spanish with AI assistance.',it='Tradotto dallo spagnolo con l’aiuto dell’IA.')
 FICHA=dict(en='about.html',it='informazioni.html')
 def escribe(l):
@@ -103,6 +103,9 @@ def escribe(l):
                 if v.split('#')[0] in suyas and e.name=='a' : continue
                 e[k]='../'+v
         portada(s,l,'../../../')
+        for t in s.select('video track'):   # subtítulos activos en el idioma de la página
+            t.attrs.pop('default',None)
+            if t['srclang']==l: t['default']=''
         for o in s.select('.idioma option'):
             v=o['value']
             if o['lang']==l: o['selected']=''; o['value']=f'{n}.html'

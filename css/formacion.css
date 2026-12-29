@@ -393,3 +393,12 @@
 
 @media (max-width:359px){.fa .etapas a:nth-child(n){padding:0 1px;font-size:14px}}
 @media (max-width:359px){.fa .guia strong{overflow-wrap:anywhere;hyphens:auto}}
+
+/* Subtítulos legibles también en el teléfono */
+.video video::cue{background:rgba(0,0,0,.78);color:#fff;font-family:"Open Sans",Arial,sans-serif;line-height:1.35}
+@media (max-width:600px){.video video::cue{font-size:14px}}
+
+/* La ruta de aprendizaje va en la misma caja que el resto de la página; en el teléfono ocupa todo el ancho */
+@media (min-width:861px){.tramo .ruta{border-radius:16px;overflow:hidden;background:linear-gradient(#E6F4FB 60px,var(--p) 60px)}.tramo .tx{padding:14px 16px 28px}.tramo .ruta strong{font-size:17px}}
+@media (max-width:860px){.tramo.lim{max-width:none;padding-inline:0}}
+#resultados{margin-top:12px}
