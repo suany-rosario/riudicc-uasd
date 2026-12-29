@@ -3468,15 +3468,11 @@
    },
    "meta": {
     "t": "Información académica | Cómo participar en proyectos Erasmus+ CBHE",
-    "d": "Curso abierto y gratuito en español sobre proyectos Erasmus+ CBHE: modalidad, resultados de aprendizaje, fuentes, licencia y autoría. Proyecto RIUDICC (101178033), UASD."
+    "d": "Curso abierto y gratuito sobre proyectos Erasmus+ CBHE: modalidad, resultados de aprendizaje, fuentes, licencia y autoría. Proyecto RIUDICC (101178033), UASD."
    },
    "ceja": "Recurso educativo abierto · Proyecto Erasmus+ 101178033",
    "imp": "Imprimir o guardar en PDF",
    "dat": [
-    [
-     "Idioma",
-     "Español"
-    ],
     [
      "Modalidad",
      "En línea y autoguiada"
@@ -3578,7 +3574,7 @@
    "arch": "about.html",
    "mi": "Academic information",
    "titulo": "How to take part in Erasmus+ CBHE projects",
-   "ent": "Open course by RIUDICC-UASD, taught in Spanish, for teaching, research and administrative staff at universities in Latin America and the Caribbean who are new to Capacity Building in Higher Education (CBHE).",
+   "ent": "Open course by RIUDICC-UASD, for teaching, research and administrative staff at universities in Latin America and the Caribbean who are new to Capacity Building in Higher Education (CBHE).",
    "act": "Updates and validity",
    "act_p": [
     "The content is reviewed every year, after the publication of the Erasmus+ Programme Guide. This edition refers to the <strong>2027 call</strong>."
@@ -3615,7 +3611,7 @@
     "Structuring a CBHE proposal",
     "Writing your first concept note"
    ],
-   "ir": "Access the course (in Spanish)",
+   "ir": "Access the course",
    "nota": "Translated from Spanish with AI assistance.",
    "bl": [
     [
@@ -3664,15 +3660,11 @@
    },
    "meta": {
     "t": "How to take part in Erasmus+ CBHE projects: course overview | RIUDICC-UASD",
-    "d": "Overview in English of the free, open online course in Spanish on Erasmus+ CBHE, developed within the RIUDICC project (101178033) at UASD."
+    "d": "Overview in English of the free, open online course on Erasmus+ CBHE, developed within the RIUDICC project (101178033) at UASD."
    },
    "ceja": "Open educational resource · Erasmus+ project 101178033",
    "imp": "Print or save as PDF",
    "dat": [
-    [
-     "Language",
-     "Spanish"
-    ],
     [
      "Format",
      "Online and self-paced"
@@ -3746,10 +3738,10 @@
      ]
     ],
     [
-     "Downloadable materials (in Spanish)",
+     "Downloadable materials",
      [
       "Five self-study guides in PDF.",
-      "Four templates in PDF and Word: institutional profile (PIF, Spanish and English), checklist, call sheet and concept note.",
+      "Four templates in PDF and Word: institutional profile (PIF), checklist, call sheet and concept note.",
       "Sample concept note with comments.",
       "Workbook that can be saved as PDF."
      ]
@@ -3774,7 +3766,7 @@
    "arch": "informazioni.html",
    "mi": "Informazioni accademiche",
    "titulo": "Come partecipare ai progetti Erasmus+ CBHE",
-   "ent": "Corso aperto di RIUDICC-UASD, in spagnolo, per docenti, ricercatori e personale amministrativo delle università dell’America Latina e dei Caraibi che si avvicinano per la prima volta a Capacity Building in Higher Education (CBHE).",
+   "ent": "Corso aperto di RIUDICC-UASD per docenti, ricercatori e personale amministrativo delle università dell’America Latina e dei Caraibi che si avvicinano per la prima volta a Capacity Building in Higher Education (CBHE).",
    "act": "Aggiornamento e validità",
    "act_p": [
     "I contenuti vengono rivisti ogni anno, dopo la pubblicazione della Guida del programma Erasmus+. Questa edizione fa riferimento al <strong>bando 2027</strong>."
@@ -3811,7 +3803,7 @@
     "Strutturare una proposta CBHE",
     "Scrivere la tua prima nota concettuale"
    ],
-   "ir": "Accedere al corso (in spagnolo)",
+   "ir": "Accedere al corso",
    "nota": "Tradotto dallo spagnolo con l’aiuto dell’IA.",
    "bl": [
     [
@@ -3860,15 +3852,11 @@
    },
    "meta": {
     "t": "Come partecipare ai progetti Erasmus+ CBHE: scheda del corso | RIUDICC-UASD",
-    "d": "Scheda in italiano del corso online in spagnolo, aperto e gratuito, su Erasmus+ CBHE, sviluppato nel progetto RIUDICC (101178033) presso la UASD."
+    "d": "Scheda in italiano del corso online aperto e gratuito, su Erasmus+ CBHE, sviluppato nel progetto RIUDICC (101178033) presso la UASD."
    },
    "ceja": "Risorsa educativa aperta · Progetto Erasmus+ 101178033",
    "imp": "Stampare o salvare in PDF",
    "dat": [
-    [
-     "Lingua",
-     "Spagnolo"
-    ],
     [
      "Modalità",
      "Online e in autoapprendimento"
@@ -3942,10 +3930,10 @@
      ]
     ],
     [
-     "Materiali scaricabili (in spagnolo)",
+     "Materiali scaricabili",
      [
       "Cinque guide di autoapprendimento in PDF.",
-      "Quattro modelli in PDF e Word: profilo istituzionale (PIF, spagnolo e inglese), lista di controllo, scheda del bando e nota concettuale.",
+      "Quattro modelli in PDF e Word: profilo istituzionale (PIF), lista di controllo, scheda del bando e nota concettuale.",
       "Nota concettuale di esempio, con commenti.",
       "Diario di lavoro che si può salvare in PDF."
      ]

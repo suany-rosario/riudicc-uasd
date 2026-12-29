@@ -14,17 +14,6 @@ MODS=D['modulos']; C=D['curso']
 # Idiomas del curso completo: el español y los que tengan traducción publicada (carpeta en/, it/…)
 IDIOMAS={'es':'','en':'en/','it':'it/'}
 NOMBRE=dict(es='Español',en='English',it='Italiano')
-if 'it' in IDIOMAS:
-    # Mientras no haya versiones en inglés e italiano, estos textos dicen solo «en español»
-    for l,r in dict(es=[('Curso abierto y gratuito en español','Curso abierto y gratuito en español, inglés e italiano'),('"Idioma", "Español"','"Idioma", "Español, inglés e italiano. Voz de los videos y guías en español"')],
-        en=[('taught in Spanish,','available in Spanish, English and Italian,'),('free, open online course in Spanish','free, open online course in Spanish, English and Italian'),('"Language", "Spanish"','"Language", "Spanish, English and Italian. Video narration and guides in Spanish"'),('Access the course (in Spanish)','Access the course')],
-        it=[('Corso aperto di RIUDICC-UASD, in spagnolo,','Corso aperto di RIUDICC-UASD, in spagnolo, inglese e italiano,'),('del corso online in spagnolo,','del corso online in spagnolo, inglese e italiano,'),('"Lingua", "Spagnolo"','"Lingua", "Spagnolo, inglese e italiano. Voce dei video e guide in spagnolo"'),('Accedere al corso (in spagnolo)','Accedere al corso')]).items():
-        t=json.dumps(D['acerca'][l],ensure_ascii=False)
-        for a,b in r:
-            if a not in t: sys.exit(f'No encuentro «{a}» en acerca/{l}')
-            t=t.replace(a,b)
-        D['acerca'][l]=json.loads(t)
-EN_ES='en español'+(', inglés e italiano' if 'it' in IDIOMAS else ' e inglés')
 def boton(arch,lang):
     # arch: nombre de la página del curso, o {idioma: página} si cada idioma tiene su archivo
     v=arch if isinstance(arch,dict) else {l:r+arch for l,r in IDIOMAS.items()}
@@ -144,7 +133,7 @@ def inicio():
     c=f'''<main id="contenido" class="inicio">
 <section class="hero-c"><div class="lim"><div><h1>{E(C['titulo'])}</h1>
 <p class="ent">Aprende a identificar oportunidades, buscar socios, preparar a tu universidad y elaborar tu primera nota conceptual para CBHE, la acción de Erasmus+ que desarrolla capacidades en la educación superior.</p>
-<p class="datos">Curso {EN_ES} · cinco módulos · cada uno de {min(m['min'] for m in MODS)} a {max(m['min'] for m in MODS)} minutos · gratis, sin registro y a tu ritmo</p>
+<p class="datos">Cinco módulos · cada uno de {min(m['min'] for m in MODS)} a {max(m['min'] for m in MODS)} minutos · gratis, sin registro y a tu ritmo · videos con subtítulos</p>
 <p class="datos">Edición {A['ano']}. Se actualiza cada año, con la nueva convocatoria. <a href="acerca.html">Información académica</a></p>
 <p class="acc"><a class="b1" href="{pri['slug']}.html">Comenzar el Módulo {pri['n']} · {pri['min']} minutos</a></p><p><a href="#diagnostico">Hacer el diagnóstico inicial</a></p></div>
 <div>{video(C['bienvenida'],'Bienvenida al curso','img/cartel-0.webp')}<details class="mas"><summary>Leer la transcripción</summary>{''.join(f'<p>{E(x)}</p>' for x in C['guion'])}</details></div></div></section>
@@ -391,7 +380,7 @@ def acerca(l):
 
 def catalogo():
     c=f'''<main id="contenido" class="inicio"><section class="lim sec"><h1>Formación abierta</h1><p class="ent">Cursos gratuitos de RIUDICC-UASD para aprender a tu ritmo, sin registro.</p>
-<a class="curso" href="erasmus-cbhe/index.html"><img src="erasmus-cbhe/img/cartel-0.webp" alt="" width="1280" height="720"><span><strong>{E(C['titulo'])}</strong><span>Curso {EN_ES}. Cinco módulos para pasar de una idea a una nota conceptual CBHE.</span><em>Ver el curso</em></span></a><p id="idiomaNota" hidden></p></section></main>
+<a class="curso" href="erasmus-cbhe/index.html"><img src="erasmus-cbhe/img/cartel-0.webp" alt="" width="1280" height="720"><span><strong>{E(C['titulo'])}</strong><span>Cinco módulos para pasar de una idea a una nota conceptual CBHE.</span><em>Ver el curso</em></span></a><p id="idiomaNota" hidden></p></section></main>
 <script>document.addEventListener('idioma',function(){{var l=document.documentElement.lang,a=document.querySelector('a.curso');a.href='erasmus-cbhe/'+(({{en:'en/',it:'it/'}})[l]||'')+'index.html'}})</script>'''
     return pagina('Formación abierta | RIUDICC-UASD','Cursos abiertos y gratuitos de RIUDICC-UASD.',c,'../',False,None,(('Formación abierta',None),)).replace('<div class="ajustes">','<div class="ajustes">'+re.search(r'<div class="idioma" id="idiomas">.*?</select></div>',PORTAL,re.S)[0],1).replace('</body>','<script src="../js/idioma.js" data-mas="idiomas-paginas.js"></script>\n</body>')
 

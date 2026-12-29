@@ -74,6 +74,8 @@ def marco(h,l,idiomas=()):
 def pagina(n,T,l):
     s=BeautifulSoup((CURSO/f'{n}.html').read_text(encoding='utf-8'),'html.parser')
     s.html['lang']=l
+    for x in s.select('[data-solo]'):
+        if x['data-solo']!=l: x.decompose()
     s.title.string=T(s.title.string,n)
     for m in s.select('meta[name=description],meta[property="og:title"],meta[property="og:description"]'): m['content']=T(m['content'],n)
     segmento(s.body,T,n)
@@ -102,6 +104,13 @@ def escribe(l):
                 if not v or re.match(r'https?:|mailto:|#|/|data:',v): continue
                 if v.split('#')[0] in suyas and e.name=='a' : continue
                 e[k]='../'+v
+        # Guías y plantillas: las páginas en otros idiomas usan la versión en inglés (el PIF ya es bilingüe)
+        for a in s.select('a[href^="../materiales/"]'):
+            v=a['href'].split('/')[-1]; f=CURSO/'materiales'/'en'/v
+            if f.exists():
+                a['href']='../materiales/en/'+v; b=f.stat().st_size; q=f'{b/1048576:.1f} MB' if b>1e6 else f'{b/1024:.0f} KB'
+                x=[y for y in a.find_all(string=re.compile(r'\d (KB|MB)'))] or ([a.next_sibling] if isinstance(a.next_sibling,NavigableString) and re.search(r'\d (KB|MB)',a.next_sibling) else [])
+                for y in x: y.replace_with(NavigableString(re.sub(r'[\d.]+ (KB|MB)',q,str(y))))
         portada(s,l,'../../../')
         for t in s.select('video track'):   # subtítulos activos en el idioma de la página
             t.attrs.pop('default',None)

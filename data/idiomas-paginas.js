@@ -86,7 +86,7 @@ Object.assign(window.TEXTOS,{
 "Formación abierta | RIUDICC-UASD":["Open courses | RIUDICC-UASD","Corsi aperti | RIUDICC-UASD","Formation ouverte | RIUDICC-UASD"],
 "Cursos gratuitos de RIUDICC-UASD para aprender a tu ritmo, sin registro.":["Free courses by RIUDICC-UASD to learn at your own pace, without registration.","Corsi gratuiti di RIUDICC-UASD per imparare al tuo ritmo, senza registrazione.","Cours gratuits de RIUDICC-UASD pour apprendre à votre rythme, sans inscription."],
 "Cómo participar en proyectos Erasmus+ CBHE":["How to take part in Erasmus+ CBHE projects","Come partecipare ai progetti Erasmus+ CBHE","Comment participer aux projets Erasmus+ CBHE"],
-"Curso en español, inglés e italiano. Cinco módulos para pasar de una idea a una nota conceptual CBHE.":["Course in Spanish, English and Italian. Five modules to go from an idea to a CBHE concept note.","Corso in spagnolo, inglese e italiano. Cinque moduli per passare da un'idea a una nota concettuale CBHE.","Cours en espagnol, anglais et italien. Cinq modules pour passer d'une idée à une note conceptuelle CBHE."],
+"Cinco módulos para pasar de una idea a una nota conceptual CBHE.":["Five modules to go from an idea to a CBHE concept note.","Cinque moduli per passare da un'idea a una nota concettuale CBHE.","Cinq modules pour passer d'une idée à une note conceptuelle CBHE."],
 "Ver el curso":["See the course","Vedi il corso","Voir le cours"],
 /* Registro de movilidad */
 "Registra tu movilidad":["Register your mobility","Registra la tua mobilità","Enregistrez votre mobilité"],
