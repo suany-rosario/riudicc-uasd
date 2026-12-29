@@ -2,6 +2,9 @@
    Se suman a data/idiomas.js. Cada línea: "texto en español": [inglés, italiano, francés].
    Traducción hecha con IA, pendiente de revisión humana. */
 Object.assign(window.TEXTOS,{
+"Becas y convocatorias para estudiantes de RD · RIUDICC-UASD":["Scholarships and calls for students from the DR · RIUDICC-UASD", "Borse e bandi per studenti della RD · RIUDICC-UASD", "Bourses et appels pour étudiants de la RD · RIUDICC-UASD"],
+"Calendario de becas anuales para RD · RIUDICC-UASD":["Annual scholarship calendar for the DR · RIUDICC-UASD", "Calendario delle borse annuali per la RD · RIUDICC-UASD", "Calendrier des bourses annuelles pour la RD · RIUDICC-UASD"],
+"Formación abierta: cursos gratuitos · RIUDICC-UASD":["Open learning: free courses · RIUDICC-UASD", "Formazione aperta: corsi gratuiti · RIUDICC-UASD", "Formation ouverte : cours gratuits · RIUDICC-UASD"],
 "Inicio":["Home","Home","Accueil"],
 "Ruta de navegación":["Breadcrumb","Percorso di navigazione","Fil d'Ariane"],
 "Idioma de esta página":["Language of this page","Lingua di questa pagina","Langue de cette page"],

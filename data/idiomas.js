@@ -3,6 +3,9 @@
    hay que cambiar también su clave aquí; si no, ese texto se verá en español.
    Traducción hecha con IA, pendiente de revisión humana. */
 window.TEXTOS={
+"Privacidad y aviso legal":["Privacy and legal notice", "Privacy e note legali", "Confidentialité et mentions légales"],
+"Licencia CC BY 4.0":["CC BY 4.0 licence", "Licenza CC BY 4.0", "Licence CC BY 4.0"],
+"RIUDICC-UASD · Movilidad académica y becas en la UASD":["RIUDICC-UASD · Academic mobility and scholarships at UASD", "RIUDICC-UASD · Mobilità accademica e borse all'UASD", "RIUDICC-UASD · Mobilité académique et bourses à l'UASD"],
 "Cofinanciado por":["Co-funded by", "Cofinanziato", "Cofinancé par"],
 "la Unión Europea":["the European Union", "dall'Unione europea", "l'Union européenne"],
 "Qué es RIUDICC":["About RIUDICC", "Che cos'è RIUDICC", "Le réseau RIUDICC"],
