@@ -21,7 +21,7 @@
     return b;
   }
   function tarjeta(p){
-    const c=el("article","t-card cal-card"); const e=espera(p);
+    const c=el("article","t-card cal-card"); c.lang="es"; const e=espera(p);
     const top=el("div","t-top"); top.append(el("span","t-tipo",p.destino));
     const st=el("span","cal-estado");
     if(e===0){ st.textContent="Suele estar abierta ahora"; st.classList.add("ahora"); }

@@ -9,7 +9,7 @@
   const sel=barra.querySelector("select"); sel.value="es";
   const PIE={en:"AI translation, pending review.",it:"Traduzione fatta con l'IA, da revisionare.",fr:"Traduction réalisée avec l'IA, en attente de révision."};
   const NOTAS={
-    ofertas:{en:" The details of each scholarship are in Spanish.",it:" I dettagli di ogni borsa sono in spagnolo.",fr:" Les détails de chaque bourse sont en espagnol."},
+    ofertas:{en:" The calls are in Spanish.",it:" I bandi sono in spagnolo.",fr:" Les détails de chaque bourse sont en espagnol."},
     formulario:{en:" The names of campuses and countries are in Spanish.",it:" I nomi delle sedi e dei Paesi sono in spagnolo.",fr:" Les noms des campus et des pays sont en espagnol."}
   };
   const NOTA=l=>PIE[l]?PIE[l]+((NOTAS[document.getElementById("idiomaNota").dataset.n]||{})[l]||""):"";
@@ -37,12 +37,12 @@
   const txt=new WeakMap(), atr=new WeakMap();
   function nodo(n){ const g=txt.get(n), es=g&&g.p===n.data?g.es:n.data, p=en(es,idioma); txt.set(n,{es,p}); if(n.data!==p) n.data=p; }
   function atrs(e){ const g=atr.get(e)||{}; A.forEach(a=>{ const v=e.getAttribute(a); if(v==null) return; const h=g[a], es=h&&h.p===v?h.es:v, p=en(es,idioma); g[a]={es,p}; if(p!==v) e.setAttribute(a,p); }); atr.set(e,g); }
-  const fuera=e=>!e||e.closest("script,style,#idiomas select,#idiomaNota,textarea");
+  const fuera=e=>!e||e.closest("script,style,#idiomas select,#idiomaNota,textarea,.t-card");
   function rama(r){
     if(r.nodeType===3){ if(!fuera(r.parentElement)) nodo(r); return; }
     if(r.nodeType!==1||fuera(r)) return;
     const w=document.createTreeWalker(r,NodeFilter.SHOW_TEXT); let n; while(n=w.nextNode()) if(!fuera(n.parentElement)) nodo(n);
-    [r,...r.querySelectorAll("[aria-label],[placeholder],[alt],[title]")].forEach(atrs);
+    [r,...r.querySelectorAll("[aria-label],[placeholder],[alt],[title]")].forEach(e=>{ if(!e.closest(".t-card")) atrs(e); });
   }
   const mo=new MutationObserver(ms=>ms.forEach(m=>{ if(m.type==="childList") m.addedNodes.forEach(rama); else if(m.type==="characterData"){ if(!fuera(m.target.parentElement)) nodo(m.target); } else atrs(m.target); }));
   let mira=false;
@@ -51,6 +51,8 @@
     rama(document.body);
     document.querySelectorAll(".tm-frase,.tm-mas p,.conv-t,.conv-m,.dest h3,.dest p,#organismos a").forEach(e=>{ if(idioma==="es"||(txt.get(e.firstChild)||{}).es!==(e.firstChild||{}).data) e.removeAttribute("lang"); else e.lang="es"; });
     sel.value=idioma;
+    const ue=document.querySelector('footer img[src*="ue-cofinanciado"]');  // emblema de la UE en cada idioma
+    if(ue){ const [f,w,h]={es:["-es",350,85],en:["",761,151],it:["-it",853,151]}[idioma]; ue.width=w; ue.height=h; ue.src=DATOS.replace(/data\/$/,"img/")+"ue-cofinanciado"+f+".png"; }
     const N=document.getElementById("idiomaNota"); N.hidden=idioma==="es"; N.textContent=NOTA(idioma); document.title=en(titulo,idioma);
     if(!mira){ mira=true; mo.observe(document.body,{childList:true,characterData:true,subtree:true,attributes:true,attributeFilter:A}); }
     document.dispatchEvent(new Event("idioma"));

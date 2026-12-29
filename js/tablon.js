@@ -43,7 +43,7 @@
     lista.forEach(o=>L.append(tarjeta(o)));
   }
   function tarjeta(o){
-    const c=el("article","t-card"); const vencida=o.fecha_limite && o.fecha_limite<hoyISO;
+    const c=el("article","t-card"); c.lang="es"; const vencida=o.fecha_limite && o.fecha_limite<hoyISO;
     if(vencida) c.classList.add("vencida");
     const top=el("div","t-top");
     top.append(el("span","t-tipo",o.tipo||"Oferta"));
